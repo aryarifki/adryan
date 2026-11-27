@@ -8,23 +8,23 @@
           <span class="brand-name">avenia<span class="brand-accent">.id</span></span>
         </div>
         <p class="footer-desc">
-          Platform riset kuantitatif dan intelijen pasar saham independen yang dirancang untuk investor dan trader bursa Indonesia (BEI). Menyajikan sinyal algoritmik, pelacakan bandarmologi, radar arus modal asing (foreign flow), dan pemetaan graf kepemilikan saham berbasis dataset resmi terverifikasi.
+          Halo, saya Adryan. avenia.id adalah rumah untuk semua proyek yang saya bangun sendiri — ada terminal data pasar modal, mesin redaksi AI, bot otomasi, sampai perkakas data publik. Halaman ini etalasenya; setiap proyeknya live dan bisa kamu coba.
         </p>
       </div>
 
       <!-- Col 2: Platform Directory -->
       <div class="footer-col-nav">
-        <span class="footer-heading">Platform &amp; Legal</span>
+        <span class="footer-heading">Jelajahi Situs</span>
         <ul class="footer-menu">
           <li><a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer">Portal Investowl Live &nearr;</a></li>
           <li><a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer">Terminal Avenia Live &nearr;</a></li>
           <li><a href="https://gapuramedia.my.id/" target="_blank" rel="noopener noreferrer">Gapura Media Engine &nearr;</a></li>
-          <li><a href="/#overview">[01] Platform Overview</a></li>
-          <li><a href="/#values">[02] Core Foundation</a></li>
-          <li><a href="/#projects">[03] Product &amp; Ecosystem</a></li>
-          <li><a href="/#radar">[04] Radar Data</a></li>
-          <li><a href="/#insights">[05] Riset &amp; Jurnalisme Data</a></li>
-          <li><a href="/#dispatch">[06] Data Dispatch</a></li>
+          <li><a href="/#overview">[01] Sambutan</a></li>
+          <li><a href="/#values">[02] Prinsip Saya</a></li>
+          <li><a href="/#projects">[03] Proyek &amp; Ekosistem</a></li>
+          <li><a href="/#radar">[04] Sorotan Proyek</a></li>
+          <li><a href="/#insights">[05] Catatan &amp; Riset</a></li>
+          <li><a href="/#dispatch">[06] Kabar Terbaru</a></li>
           <li><a href="/privacy/">[07] Kebijakan Privasi (Privacy) &rarr;</a></li>
         </ul>
       </div>
@@ -60,7 +60,7 @@
     <div class="footer-bottom-bar">
       <div class="footer-bottom-info">
         <p class="footer-copyright">
-          &copy; {{ site.year }} {{ site.name }} (Investowl). Hak cipta dilindungi undang-undang. Seluruh dataset disediakan untuk kepentingan riset &amp; edukasi publik.
+          &copy; {{ site.year }} {{ site.name }} — dibangun &amp; dirawat oleh Adryan. Sebagian dataset disediakan terbuka untuk kepentingan riset &amp; edukasi publik.
         </p>
         <div class="footer-legal-bar">
           <a href="/privacy/" class="footer-legal-link">Kebijakan Privasi (Privacy Policy)</a>

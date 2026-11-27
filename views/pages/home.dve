@@ -1,5 +1,5 @@
 {{< layouts/main.dve}}
-{{#block title}}{{ site.name }} — Quantitative Market Intelligence &amp; Telemetry{{/block}}
+{{#block title}}{{ site.name }} — Proyek-Proyek Adryan: Data, Media &amp; Otomasi{{/block}}
 {{#block body}}
 
 {{!-- ══════════════════════════════════════════════════════════════════════
@@ -11,63 +11,64 @@
       <span class="hero-eyebrow mono">&lt;/&gt; {{ site.brandKicker }}</span>
       <span class="status-badge">
         <span class="status-dot" aria-hidden="true"></span>
-        <span>KSEI &amp; BEI DATA PIPELINE ONLINE</span>
+        <span>HALO! SEMUA SISTEM SAYA ONLINE</span>
       </span>
     </div>
 
     <h1 id="hero-title" class="hero-headline reveal">
-      Membaca pasar modal Indonesia <span class="headline-accent">lewat data</span>, bukan rumor.
+      Halo, saya Adryan. Ini <span class="headline-accent">semua proyek</span> yang saya bangun.
     </h1>
 
     <p class="hero-one-liner reveal">
-      avenia.id adalah platform analitik kuantitatif independen: pelacakan smart-money (bandarmologi),
-      pemetaan kepemilikan saham BEI, dan jurnalisme data berbasis dataset resmi yang bisa diaudit siapa pun.
+      Selamat datang di avenia.id — satu atap untuk semua yang saya kembangkan. Ada terminal data pasar modal,
+      mesin redaksi AI yang menerbitkan berita sendiri setiap hari, bot Telegram, sampai perayap data hukum.
+      Bidangnya beda-beda, tapi semuanya saya bangun, saya jalankan, dan saya rawat sendiri. Silakan berkeliling — semuanya live dan bisa kamu coba.
     </p>
 
     <div class="hero-cta-group reveal">
-      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Buka Platform Investowl (Live Web App)">
-        <span>Luncurkan Platform Live</span>
-        <span aria-hidden="true">&nearr;</span>
+      <a href="#projects" class="btn-primary" aria-label="Jelajahi proyek-proyek Adryan">
+        <span>Jelajahi Proyek Saya</span>
+        <span aria-hidden="true">&darr;</span>
       </a>
-      <a href="#projects" class="btn-secondary-link">
-        <span>Jelajahi proyek &amp; riset &darr;</span>
+      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">
+        <span>Andalan saya: Terminal Avenia &nearr;</span>
       </a>
     </div>
 
     <!-- Strip statistik: angka besar bergaya bukti sosial, animasi count-up -->
-    <div class="stats-strip reveal" aria-label="Statistik cakupan data avenia.id">
+    <div class="stats-strip reveal" aria-label="Proyek-proyek Adryan dalam angka">
+      <div class="stat-cell">
+        <span class="stat-val mono"><span data-count="7">0</span></span>
+        <span class="stat-lbl">Proyek Saya Bangun &amp; Jalankan</span>
+      </div>
+      <div class="stat-cell">
+        <span class="stat-val mono"><span data-count="4">0</span></span>
+        <span class="stat-lbl">Bidang yang Saya Garap</span>
+      </div>
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="890">0</span>+</span>
         <span class="stat-lbl">Emiten BEI Terindeks</span>
       </div>
       <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="2400">0</span>+</span>
-        <span class="stat-lbl">Putusan Hukum &amp; Regulasi</span>
-      </div>
-      <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="7">0</span></span>
-        <span class="stat-lbl">Platform &amp; Tools Dibangun</span>
-      </div>
-      <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="100">0</span>%</span>
-        <span class="stat-lbl">Data Empiris Terbuka</span>
+        <span class="stat-val mono"><span data-count="6">0</span></span>
+        <span class="stat-lbl">Publikasi Otomatis per Hari</span>
       </div>
     </div>
 
     <!-- Terminal radar: kartu visual khas avenia -->
-    <div class="hero-visual-card reveal" aria-label="Visualisasi Radar Telemetri Pasar">
+    <div class="hero-visual-card reveal" aria-label="Tangkapan layar Terminal Avenia — proyek andalan saya">
       <div class="telemetry-header-bar">
         <div class="terminal-dots" aria-hidden="true">
           <div class="terminal-dot"></div>
           <div class="terminal-dot"></div>
           <div class="terminal-dot"></div>
         </div>
-        <span class="mono">RADAR_TELEMETRY_LIVE.IDX</span>
+        <span class="mono">TERMINAL_AVENIA.LIVE</span>
         <span class="telemetry-live mono">LIVE_STREAM</span>
       </div>
 
       <div class="hero-img-container">
-        <img src="/assets/resources/hero-foreign-flow.svg" alt="Grafik candlestick BBCA dan aliran dana asing kumulatif (cumulative foreign flow) 100 hari terakhir — Investowl" width="1080" height="930" loading="eager">
+        <img src="/assets/resources/hero-foreign-flow.svg" alt="Tangkapan layar Terminal Avenia: grafik candlestick BBCA dan aliran dana asing kumulatif 100 hari terakhir" width="1080" height="930" loading="eager">
       </div>
 
       <div class="telemetry-ticker-grid">
@@ -95,8 +96,8 @@
 <!-- Pita berjalan: kosakata ekosistem -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span class="marquee-chunk mono">BANDARMOLOGI ✦ WYCKOFF PHASE ✦ KSEI MUTATION ✦ FOREIGN FLOW ✦ UBO GRAPH ✦ SMART MONEY ✦ HMM REGIME ✦ VWAP FLOW ✦ DATA JOURNALISM ✦ OPEN DATASET ✦&nbsp;</span>
-    <span class="marquee-chunk mono">BANDARMOLOGI ✦ WYCKOFF PHASE ✦ KSEI MUTATION ✦ FOREIGN FLOW ✦ UBO GRAPH ✦ SMART MONEY ✦ HMM REGIME ✦ VWAP FLOW ✦ DATA JOURNALISM ✦ OPEN DATASET ✦&nbsp;</span>
+    <span class="marquee-chunk mono">BANDARMOLOGI ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ SMART MONEY ✦ BOT TELEGRAM ✦ DATA HUKUM ✦ FOREIGN FLOW ✦ OTOMASI ✦ KSEI MUTATION ✦ SISTEM OTONOM ✦&nbsp;</span>
+    <span class="marquee-chunk mono">BANDARMOLOGI ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ SMART MONEY ✦ BOT TELEGRAM ✦ DATA HUKUM ✦ FOREIGN FLOW ✦ OTOMASI ✦ KSEI MUTATION ✦ SISTEM OTONOM ✦&nbsp;</span>
   </div>
 </div>
 
@@ -107,10 +108,10 @@
 <section class="section values-section" id="values" aria-labelledby="values-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-eyebrow mono">&lt;/&gt; Fondasi</span>
-      <h2 id="values-heading" class="section-title">Dibangun di atas bukti, bukan opini</h2>
+      <span class="section-eyebrow mono">&lt;/&gt; Prinsip Saya</span>
+      <h2 id="values-heading" class="section-title">Tiga prinsip yang selalu saya pegang</h2>
       <p class="section-desc">
-        Tiga prinsip yang menjaga setiap angka, grafik, dan kesimpulan di avenia.id tetap bisa diuji ulang oleh siapa pun.
+        Apa pun bidang proyeknya — data, media, otomasi — cara saya bekerja selalu berangkat dari tiga prinsip ini.
       </p>
     </div>
 
@@ -133,10 +134,10 @@
 <section class="section products-section" id="projects" aria-labelledby="products-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-eyebrow mono">&lt;/&gt; Showcase</span>
+      <span class="section-eyebrow mono">&lt;/&gt; Proyek Saya</span>
       <h2 id="products-heading" class="section-title">Katanya analisis doang, tapi karyanya jadi</h2>
       <p class="section-desc">
-        Tujuh platform, pipeline, dan bot otomasi yang aktif beroperasi di ekosistem Avenia — sebagian besar live dan berkode sumber terbuka. Saring berdasarkan kategori untuk menjelajah.
+        Tujuh proyek yang saya bangun dan saya jalankan sendiri. Dua yang pertama adalah andalan saya, tapi jangan lewatkan sisanya — semuanya live, dan sebagian besar berkode sumber terbuka. Saring berdasarkan bidang untuk menjelajah.
       </p>
     </div>
 
@@ -238,7 +239,7 @@
         </div>
         <div>
           <h4 class="source-banner-title">Kode Sumber Landing Page Ini</h4>
-          <p class="source-banner-desc">Halaman avenia.my.id dibangun &amp; dikompilasi statis dengan DVE (Deserve View Engine) tanpa runtime framework berat di sisi klien.</p>
+          <p class="source-banner-desc">Halaman yang sedang kamu baca ini pun saya bangun sendiri — dikompilasi statis dengan DVE (Deserve View Engine), tanpa runtime framework berat di sisi klien.</p>
         </div>
       </div>
       <a href="https://github.com/aryarifki/aryarifki.github.io" target="_blank" rel="noopener noreferrer" class="btn-source-link">
@@ -256,11 +257,11 @@
 <section class="section radar-section" id="radar" aria-labelledby="radar-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-eyebrow mono">&lt;/&gt; Radar Data</span>
+      <span class="section-eyebrow mono">&lt;/&gt; Sorotan Proyek</span>
       <h2 id="radar-heading" class="section-title">Lihat sendiri mutasinya, jangan katanya</h2>
       <p class="section-desc">
-        Cuplikan radar mutasi kepemilikan KSEI: indeks kustodian sentral dipetakan ke jaringan penerima manfaat akhir (UBO).
-        Ketik nama entitas atau tipe untuk menyaring tabelnya langsung.
+        Ini cuplikan dari proyek andalan saya, The Invest Owl: radar mutasi kepemilikan KSEI yang memetakan indeks kustodian sentral ke jaringan penerima manfaat akhir (UBO).
+        Ketik nama entitas atau tipe untuk menyaring tabelnya langsung — silakan coba sendiri.
       </p>
     </div>
 
@@ -348,10 +349,10 @@
 <section class="section insights-section" id="insights" aria-labelledby="insights-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-eyebrow mono">&lt;/&gt; Riset Terbaru</span>
+      <span class="section-eyebrow mono">&lt;/&gt; Catatan &amp; Riset</span>
       <h2 id="insights-heading" class="section-title">Kajian yang bisa kamu audit sendiri</h2>
       <p class="section-desc">
-        Setiap kajian bertolak dari dataset resmi yang terbuka — terbebas dari bias sensasi dan clickbait pasar.
+        Sesekali saya menulis bedah data — kebanyakan soal pasar modal, bidang proyek pertama saya. Setiap kajian bertolak dari dataset resmi yang terbuka, jadi silakan periksa dan audit sendiri.
       </p>
     </div>
 
@@ -399,7 +400,7 @@
 <section class="section section-dark-cta" id="dispatch" aria-labelledby="dispatch-heading">
   <div class="container">
     <div class="dark-cta-card reveal">
-      <span class="dark-cta-kicker mono">&lt;/&gt; Data Dispatch Mingguan</span>
+      <span class="dark-cta-kicker mono">&lt;/&gt; Kabar dari Saya</span>
       <h2 id="dispatch-heading" class="dark-cta-title">{{ newsletter.heading }}</h2>
       <p class="dark-cta-sub">{{ newsletter.sub }}</p>
 

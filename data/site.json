@@ -3,9 +3,9 @@
     "domain": "avenia.my.id",
     "url": "https://avenia.my.id",
     "name": "avenia.id",
-    "fullName": "avenia.id — Riset Data & Visualisasi Realita",
-    "tagline": "Quantitative Market Intelligence & Smart Money Telemetry",
-    "brandKicker": "Independent Data Journalism & Public Quant Analytics",
+    "fullName": "avenia.id — Rumah Proyek-Proyek Adryan",
+    "tagline": "Semua proyek yang saya bangun, dalam satu atap",
+    "brandKicker": "Satu Atap untuk Semua Proyek Saya",
     "themeColor": "#fdf8f1",
     "repoUrl": "https://github.com/aryarifki/aryarifki.github.io",
     "year": 2026
@@ -63,24 +63,24 @@
   ],
   "telemetry": [
     {
-      "value": "890+",
-      "label": "Emiten BEI Terindeks",
-      "sub": "Sinkronisasi T+1 & HMM Regimes"
+      "value": "7",
+      "label": "Proyek Aktif",
+      "sub": "Semuanya live, silakan dibuka"
     },
     {
-      "value": "2.400+",
-      "label": "Putusan Hukum & Regulasi",
-      "sub": "MA, MK, & Peraturan Resmi"
+      "value": "4",
+      "label": "Bidang Garapan",
+      "sub": "Data, media, otomasi, hukum"
     },
     {
-      "value": "< 0.5ms",
-      "label": "Latensi L1/L2 Cache",
-      "sub": "In-Memory RAM + Redis Cluster"
+      "value": "6/hari",
+      "label": "Publikasi Otomatis Gapura",
+      "sub": "Terbit sendiri, tanpa saya sentuh"
     },
     {
-      "value": "100%",
-      "label": "Data Empiris Terbuka",
-      "sub": "Dataset KSEI, IDX, & MA Teraudit"
+      "value": "24/7",
+      "label": "Sistem Berjalan Sendiri",
+      "sub": "Tetap bekerja saat saya tidur"
     }
   ],
   "categories": [
@@ -91,17 +91,17 @@
     },
     {
       "key": "quant",
-      "label": "Pasar Modal & Quant",
+      "label": "Data & Pasar Modal",
       "count": 3
     },
     {
       "key": "legal",
-      "label": "Legal AI & Ingestion",
+      "label": "Data Publik & AI Hukum",
       "count": 2
     },
     {
       "key": "platform",
-      "label": "Platform & Automation",
+      "label": "Media & Otomasi",
       "count": 2
     }
   ],
@@ -109,31 +109,31 @@
     {
       "id": "methodology",
       "size": "large",
-      "badge": "Fondasi Empiris",
-      "title": "Pedoman Data Tanpa Kompromi",
-      "desc": "Setiap investigasi, grafik, dan artikel bertolak dari dataset resmi (KSEI, IDX, BPS, Mahkamah Agung) yang teraudit, dapat diverifikasi, dan terbuka untuk diunduh publik.",
-      "stat": "100%",
-      "statLabel": "Open Verifiable Data",
+      "badge": "Prinsip Saya",
+      "title": "Bukan Sekadar Demo",
+      "desc": "Setiap proyek di sini benar-benar berjalan dan dipakai: terminal yang dibaca tiap pagi, redaksi yang terbit tiap hari, bot yang menjawab tiap jam.",
+      "stat": "7",
+      "statLabel": "Proyek Live Saat Ini",
       "icon": "database"
     },
     {
       "id": "viz",
       "size": "medium",
-      "badge": "M3 Expressive Viz",
-      "title": "Visualisasi Realita Tajam",
-      "desc": "Bukan sekadar chart statis. Visualisasi dinamis mengungkap dinamika konsentrasi modal, zona perangkap ritel, dan anomali regulasi secara intuitif.",
-      "stat": "T+10",
-      "statLabel": "Real Microstructure Sync",
+      "badge": "Di Balik Layar",
+      "title": "Satu Atap, Saling Terhubung",
+      "desc": "Proyek-proyek ini berbagi infrastruktur yang sama — server, tunnel, dan penjaga otomatis — jadi semuanya tetap hidup tanpa perlu saya awasi terus-menerus.",
+      "stat": "24/7",
+      "statLabel": "Berjalan Tanpa Pengawasan",
       "icon": "chart"
     },
     {
       "id": "ethics",
       "size": "small",
-      "badge": "Objektivitas Murni",
-      "title": "Tanpa Sensasi, Tanpa Afiliasi",
-      "desc": "Bebas dari clickbait finansial dan spekulasi emosional. Riset kami murni berpijak pada matematika, kalkulasi inferensial, dan fakta hukum.",
-      "stat": "0%",
-      "statLabel": "Sponsored Noise",
+      "badge": "Transparansi",
+      "title": "Silakan Periksa Sendiri",
+      "desc": "Dataset resmi untuk riset saya, repositori publik untuk perkakas saya. Tidak ada yang perlu dipercaya begitu saja — semuanya bisa diaudit oleh siapa pun.",
+      "stat": "100%",
+      "statLabel": "Kode & Data Terbuka",
       "icon": "shield"
     }
   ],
@@ -160,7 +160,7 @@
       "badge": "Flagship Platform",
       "featured": true,
       "tag": "Pasar Modal & BEI",
-      "summary": "Platform riset institusional kuantitatif menganalisis Bandarmologi (Smart Money Flow) dan Foreign Flow saham BEI dengan model Gaussian HMM dan Impulse Response Functions.",
+      "summary": "Proyek andalan saya di bidang pasar modal: platform analitik untuk membaca pergerakan smart money di BEI — bandarmologi, mutasi kepemilikan KSEI, dan arus dana asing, semuanya dari dataset resmi yang bisa kamu audit juga.",
       "en": "Institutional-grade quantitative analytics platform tracking Smart Money and Foreign Flow across Indonesian equities using HMM and econometric models."
     },
     {
@@ -184,7 +184,7 @@
       "badge": "Flagship Terminal",
       "featured": true,
       "tag": "Market Maker & Flow",
-      "summary": "Platform intelijen mikrostruktur pasar saham IDX universe penuh (900+ emiten) membedah Foreign Flow, akumulasi/distribusi broker, dan screener konglomerasi secara deterministik.",
+      "summary": "Terminal data yang saya bangun untuk memantau pasar secara real-time: aliran dana asing, aktivitas broker, sampai peta grup konglomerasi BEI, tersaji dalam satu layar yang ringan dan cepat.",
       "en": "Full-universe market microstructure intelligence suite analyzing Foreign Flow, Market Maker accumulation, and conglomerate networks across 900+ IDX equities."
     },
     {
@@ -207,7 +207,7 @@
       "badge": "High-Speed Ingestion",
       "featured": true,
       "tag": "Big Data & Legal",
-      "summary": "Engine ingestion regulasi hukum berkekuatan tinggi melahap peraturan.go.id, putusan Mahkamah Agung, dan Mahkamah Konstitusi RI dengan TLS impersonation dan GUI modern.",
+      "summary": "Mesin perayap yang saya buat untuk menelan data publik berskala besar: jutaan putusan hukum dan regulasi resmi dari berbagai sumber saya kumpulkan, bersihkan, dan buat bisa dicari.",
       "en": "High-speed legal data ingestion engine crawling statutory regulations and supreme court rulings with anti-WAF TLS impersonation and real-time GUI."
     },
     {
@@ -230,7 +230,7 @@
       "badge": "Quantitative Engine",
       "featured": false,
       "tag": "Bandarmology & AI",
-      "summary": "Pipeline data kuantitatif mengaudit akumulasi smart-money, menjalankan Wyckoff scanner otomatis, dan self-healing database 5 pilar dengan asisten bot Telegram.",
+      "summary": "Mesin kuantitatif di balik layar proyek-proyek data saya: melacak akumulasi dan distribusi bandar dengan model statistik, lalu menyuplai skornya ke platform-platform lain yang kamu lihat di halaman ini.",
       "en": "End-to-end data engineering pipeline auditing smart-money accumulation to statistically evaluate price trajectories with automated Telegram alerts."
     },
     {
@@ -253,7 +253,7 @@
       "badge": "Agentic Intelligence",
       "featured": false,
       "tag": "Informatika Hukum",
-      "summary": "Agen kecerdasan hukum otonom untuk penalaran hierarki perundang-undangan Indonesia, penelusuran yurisprudensi MA/MK, dan audit kepatuhan regulasi.",
+      "summary": "Asisten AI untuk dunia hukum yang sedang saya kembangkan: agen AI yang membaca, menalar, dan merangkum hierarki peraturan serta putusan hukum Indonesia, supaya riset hukum tidak lagi serba manual.",
       "en": "Autonomous legal intelligence agentic AI for Indonesian statutory law reasoning, jurisprudence retrieval, and automated legal compliance analysis."
     },
     {
@@ -276,7 +276,7 @@
       "badge": "Active Telegram Bot",
       "featured": false,
       "tag": "Bot & Automation",
-      "summary": "Asisten bot Telegram cerdas dan sistem orkestrasi worker untuk otomatisasi operasional, telemetri server, dan manajemen layanan komputasi ekosistem Avenia.",
+      "summary": "Bot Telegram yang jadi tangan kanan saya sehari-hari: mengorkestrasi worker, memantau kesehatan server, dan mengotomasi pekerjaan operasional seluruh ekosistem Avenia.",
       "en": "Intelligent Telegram bot assistant and worker orchestration system for operational automation, server telemetry, and service management."
     },
     {
@@ -302,7 +302,7 @@
       "badge": "Newsroom AI Automation",
       "featured": false,
       "tag": "Editorial AI & Instagram",
-      "summary": "Platform otomasi ruang redaksi modern untuk akun Instagram @gapuramedia dengan 6 agen AI otonom, workflow n8n, dan render deterministik SVG-to-PNG.",
+      "summary": "Ruang redaksi AI yang saya bangun untuk @gapuramedia: setiap hari ia meneliti topik, menulis, merender carousel, lalu menerbitkannya ke Instagram dan Facebook secara otomatis — artikel lengkapnya tayang di gapuramedia.my.id.",
       "en": "Modern autonomous newsroom editorial automation platform producing quantitative market & legal regulation Instagram content with multi-agent AI and SVG-to-PNG rendering."
     }
   ],
@@ -357,76 +357,76 @@
     }
   ],
   "newsletter": {
-    "heading": "Dapatkan Laporan Riset Mingguan Langsung di Inbox Anda",
-    "sub": "Bukan spam. Tanpa sensasi. Hanya visualisasi data tajam, kajian inferensial pasar modal, dan ringkasan hukum yang siap diuji.",
-    "cta": "Langganan Data Dispatch",
-    "microcopy": "Gratis setiap Senin pagi. Berhenti langganan kapan saja."
+    "heading": "Mau saya kabari kalau ada yang baru?",
+    "sub": "Kalau ada proyek baru, fitur baru, atau riset baru, saya kirim ringkasannya langsung ke inbox kamu. Tidak sering-sering — hanya saat memang ada yang layak dibagikan.",
+    "cta": "Kabari Saya",
+    "microcopy": "Gratis. Berhenti langganan kapan saja."
   },
   "i18n": {
     "en": {
       "lang": "id",
       "htmlLang": "id",
-      "title": "avenia.id — Quantitative Market Intelligence & Telemetry",
-      "description": "Platform analitik kuantitatif, pelacakan smart-money (bandarmologi), dan pemetaan kepemilikan saham bursa Indonesia (BEI) berbasis matematika inferensial & data empiris terbuka.",
+      "title": "avenia.id — Proyek-Proyek Adryan: Data, Media & Otomasi",
+      "description": "Halo, saya Adryan. Di halaman ini saya memamerkan proyek-proyek yang saya bangun dan jalankan sendiri: terminal data pasar modal, mesin redaksi AI Gapura Media, bot otomasi, sampai perkakas data publik. Semuanya live — silakan jelajahi.",
       "nav": {
         "overview": "[01] OVERVIEW",
-        "values": "[02] VALUES",
-        "projects": "[03] PRODUCTS",
-        "telemetry": "[04] TELEMETRY",
+        "values": "[02] PRINSIP",
+        "projects": "[03] PROYEK",
+        "telemetry": "[04] SOROTAN",
         "ownership": "[05] STRUCTURE",
-        "insights": "[06] RISET DATA",
-        "cta": "Buka Investowl ↗"
+        "insights": "[06] CATATAN & RISET",
+        "cta": "Lihat Proyek Saya ↓"
       },
       "hero": {
-        "badge": "OPEN EMPIRICAL DATA • PUBLIC RESEARCH",
-        "headlinePre": "Melihat Realita,",
-        "headlineHighlight": "Dipandu oleh Data.",
-        "sub": "Platform riset data independen, analitik pasar modal institusional, dan mesin kecerdasan regulasi hukum. Membedah fenomena nyata tanpa sensasi spekulatif.",
-        "ctaPrimary": "Lihat 7 Proyek Unggulan",
-        "ctaSecondary": "Metodologi Empiris"
+        "badge": "7 PROYEK • 4 BIDANG • SEMUANYA LIVE",
+        "headlinePre": "Halo, saya Adryan.",
+        "headlineHighlight": "Ini semua proyek yang saya bangun.",
+        "sub": "Selamat datang di avenia.id — satu atap untuk semua yang saya kembangkan. Ada terminal data pasar modal, mesin redaksi AI yang menerbitkan berita sendiri setiap hari, bot Telegram, sampai perayap data hukum. Bidangnya beda-beda, tapi semuanya saya bangun, saya jalankan, dan saya rawat sendiri. Silakan berkeliling — semuanya live dan bisa kamu coba.",
+        "ctaPrimary": "Jelajahi Proyek Saya",
+        "ctaSecondary": "Andalan Saya: Terminal Avenia"
       },
       "bento": {
-        "heading": "The Avenia Way",
-        "sub": "Tiga pilar metodologi yang membedakan analisis Avenia dari spekulasi pasar konvensional."
+        "heading": "Cara Saya Bekerja",
+        "sub": "Tiga hal yang selalu saya pegang setiap kali membangun sesuatu — apa pun bidang proyeknya."
       },
       "telemetry": {
-        "kicker": "Ekosistem & Arsitektur Inti",
-        "heading": "Sinergi Data Pipeline, Microservices & Edge Security",
-        "sub": "Integrasi menyeluruh dari pengikisan data anti-WAF, penyimpanan multi-tier terdistribusi, hingga antarmuka analitik Next.js 16 berkecepatan tinggi."
+        "kicker": "Di Balik Layar",
+        "heading": "Infrastruktur yang Menjaga Dirinya Sendiri",
+        "sub": "Server, tunnel, dan penjaga otomatis yang sama menopang semua proyek saya — jadi semuanya tetap hidup tanpa saya awasi terus."
       },
       "projects": {
-        "kicker": "Karya Rekayasa Nyata",
-        "heading": "Proyek Unggulan & Ekosistem",
-        "sub": "Aplikasi web berkinerja tinggi, pipeline kuantitatif, dan bot otomasi yang aktif beroperasi di ekosistem Avenia."
+        "kicker": "Proyek Saya",
+        "heading": "Proyek-Proyek yang Saya Bangun",
+        "sub": "Terminal data, mesin redaksi AI, bot otomasi, dan perkakas data publik — semuanya aktif beroperasi dan bisa kamu coba."
       },
       "insights": {
-        "kicker": "Laporan Investigasi Kuantitatif",
-        "heading": "Featured Insights & Riset Terbuka",
-        "sub": "Kajian mendalam berbasis dataset resmi yang dapat diaudit publik, terbebas dari bias sensasi pasar."
+        "kicker": "Catatan & Riset",
+        "heading": "Sesekali Saya Menulis Bedah Data",
+        "sub": "Kajian berbasis dataset resmi yang terbuka — silakan periksa dan audit sendiri."
       },
       "footer": {
-        "tagline": "Melihat realita berdasarkan pedoman data empiris yang objektif.",
-        "rights": "Hak cipta dilindungi undang-undang. Seluruh dataset disediakan untuk kepentingan riset & edukasi publik."
+        "tagline": "Semua proyek saya, dalam satu atap.",
+        "rights": "Dibangun dan dirawat oleh Adryan. Sebagian dataset disediakan terbuka untuk kepentingan riset & edukasi publik."
       }
     }
   },
   "values": [
     {
       "num": "// VALUE_01",
-      "title": "Quantitative Rigor",
-      "desc": "Kalkulasi algoritmik, model statistik matematika, dan batasan risiko deterministik mengeliminasi bias emosional subyektif dalam analisis pasar modal.",
+      "title": "Yang Dipamerkan, yang Asli",
+      "desc": "Semua proyek di halaman ini adalah sistem beneran yang sedang berjalan dan dipakai orang — bukan mockup, bukan tangkapan layar konsep. Klik saja dan buktikan sendiri.",
       "icon": "shield"
     },
     {
       "num": "// VALUE_02",
-      "title": "Data Transparency",
-      "desc": "Visibilitas tanpa filter terhadap transaksi broker, mutasi kepemilikan KSEI, dan parameter volume foreign flow tanpa heuristik tersembunyi.",
+      "title": "Dibangun untuk Berjalan Sendiri",
+      "desc": "Saya merancang sistem yang menjaga dirinya sendiri: bot yang bangun lagi setelah server restart, tunnel yang pulih sendiri, redaksi yang terbit tanpa disentuh. Sekali saya bangun, ia bekerja terus.",
       "icon": "database"
     },
     {
       "num": "// VALUE_03",
-      "title": "Market Intelligence",
-      "desc": "Pelacakan institusi tingkat lanjut, pemetaan fase struktural Wyckoff, dan pengungkapan jejaring graf kepemilikan penerima manfaat akhir (UBO).",
+      "title": "Terbuka untuk Diperiksa",
+      "desc": "Kode sumber, dataset, dan metodologi saya buka untuk publik. Kalau ada angka atau kesimpulan yang meragukan, kamu bisa menelusurinya sampai ke sumbernya sendiri.",
       "icon": "cpu"
     }
   ],
