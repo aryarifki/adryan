@@ -70,7 +70,7 @@ export function build({ quiet = false } = {}) {
   const privacyT = {
     ...t,
     title: `Kebijakan Privasi (Privacy Policy) — ${data.site.name}`,
-    description: `Kebijakan Privasi resmi platform avenia.id (Investowl) — transparansi telemetri, komitmen privasi pengguna, dan kepatuhan UU Pelindungan Data Pribadi (UU PDP).`
+    description: `Kebijakan Privasi resmi avenia.id — rumah proyek-proyek Adryan: transparansi telemetri, komitmen privasi pengguna, dan kepatuhan UU Pelindungan Data Pribadi (UU PDP).`
   }
 
   const privacyHtml = dve.render(
