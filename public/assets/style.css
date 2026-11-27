@@ -1971,3 +1971,17 @@ body::before {
 .status-badge { background: rgba(11, 157, 108, 0.1); }
 
 .telemetry-header-bar, .data-card-header { letter-spacing: 0.08em; }
+
+/* ── HERO COLLAGE — tiga proyek dalam satu kartu (Fase 3) ── */
+.hero-collage { display: grid; grid-template-columns: 1.5fr 1fr; gap: 12px; padding: 12px; height: 540px; }
+.hero-collage .collage-panel { position: relative; overflow: hidden; border-radius: 12px; min-height: 0; }
+.hero-collage .collage-panel img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-collage .collage-gapura img { object-position: top center; }
+.hero-collage .collage-side { display: grid; grid-template-rows: 1fr 1fr; gap: 12px; min-height: 0; }
+.collage-chip { position: absolute; left: 10px; bottom: 10px; z-index: 2; background: rgba(13, 27, 42, 0.85); color: #f5efe4; font-size: 0.66rem; letter-spacing: 0.1em; padding: 5px 10px; border-radius: 999px; }
+@media (max-width: 768px) {
+  .hero-collage { grid-template-columns: 1fr; height: auto; }
+  .hero-collage .collage-main { height: 240px; }
+  .hero-collage .collage-side { grid-template-rows: none; }
+  .hero-collage .collage-side .collage-panel { height: 210px; }
+}

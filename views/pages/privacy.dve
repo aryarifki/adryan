@@ -23,11 +23,11 @@
         Kebijakan Privasi
       </h1>
       <p class="legal-subhead">
-        Privacy Policy &bull; avenia.id (Investowl)
+        Privacy Policy &bull; avenia.id
       </p>
 
       <p class="legal-lead">
-        Standar resmi perlindungan privasi pengunjung, transparansi pemrosesan telemetri sistem, serta komitmen tata kelola data di seluruh platform riset kuantitatif dan intelijen pasar <strong>avenia.id</strong>.
+        Standar resmi perlindungan privasi pengunjung, transparansi pemrosesan telemetri sistem, serta komitmen tata kelola data di seluruh proyek dan layanan <strong>avenia.id</strong>.
       </p>
 
       <!-- Document Metadata Bar -->
@@ -127,7 +127,7 @@
         </div>
         <div class="legal-prose">
           <p>
-            Selamat datang di <strong>avenia.id</strong> (dikelola melalui domain utama <code>https://avenia.my.id</code>). Kami menghargai hak privasi setiap individu yang mengunjungi situs web kami, berinteraksi dengan visualisasi data, membaca riset data empiris, maupun memanfaatkan produk-produk intelijen kuantitatif kami.
+            Selamat datang di <strong>avenia.id</strong> (dikelola melalui domain utama <code>https://avenia.my.id</code>). Kami menghargai hak privasi setiap individu yang mengunjungi situs web kami, berinteraksi dengan visualisasi data, membaca catatan dan riset, maupun memanfaatkan proyek-proyek digital kami.
           </p>
           <p>
             Dokumen Kebijakan Privasi ini menjelaskan secara komprehensif dan transparan mengenai kebijakan kami dalam menghimpun, memproses, menyimpan, dan melindungi informasi pengunjung saat mengakses ekosistem <strong>avenia.id</strong>. Kebijakan ini disusun berdasarkan komitmen etika teknologi terbuka dan tunduk pada peraturan perundang-undangan yang berlaku di Republik Indonesia, khususnya <strong>Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)</strong>.
@@ -185,7 +185,7 @@
             Jika Anda memutuskan untuk berinteraksi lebih lanjut dengan kami:
           </p>
           <ul>
-            <li><strong>Data Langganan Dispatch:</strong> Alamat surel (email) yang Anda masukkan secara sukarela pada formulir <em>Data Dispatch</em> mingguan untuk menerima ringkasan riset pasar modal.</li>
+            <li><strong>Data Langganan Kabar:</strong> Alamat surel (email) yang Anda masukkan secara sukarela pada formulir kabar berkala untuk menerima kabar proyek dan ringkasan riset.</li>
             <li><strong>Komunikasi Dukungan &amp; Masukan:</strong> Nama/alias, akun Telegram, atau pesan korespondensi yang Anda kirimkan ketika menghubungi tim pengembang atau bergabung dalam komunitas riset Telegram.</li>
           </ul>
 
@@ -209,7 +209,7 @@
             Berdasarkan Pasal 20 UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi, pemrosesan data oleh Avenia dilakukan berdasarkan persetujuan yang sah (consent) dan kepentingan yang sah (legitimate interests), dengan tujuan:
           </p>
           <ol>
-            <li><strong>Penyajian Layanan Informasi:</strong> Menyampaikan visualisasi antarmuka dan komputasi intelijen pasar modal yang cepat, responsif, dan akurat.</li>
+            <li><strong>Penyajian Layanan Informasi:</strong> Menyampaikan layanan informasi, visualisasi data, dan otomasi dari proyek-proyek Avenia secara cepat, responsif, dan akurat.</li>
             <li><strong>Keamanan Sistem &amp; Integritas Infrastruktur:</strong> Mendeteksi, menganalisis, dan memitigasi anomali lalu lintas, serangan siber (seperti DoS/DDoS), injeksi kode, atau eksploitasi perayapan (scraping) yang berlebihan.</li>
             <li><strong>Pengiriman Publikasi Riset:</strong> Mengirimkan materi ulasan berkala kepada pengguna yang telah mendaftarkan alamat surel mereka secara sadar.</li>
             <li><strong>Evaluasi &amp; Peningkatan Produk:</strong> Mengetahui tren performa teknis (Core Web Vitals) untuk mengoptimalkan pengalaman pengguna tanpa melacak profil individu secara invasif.</li>
@@ -307,7 +307,7 @@
         </div>
         <div class="legal-prose">
           <p>
-            Layanan riset kuantitatif dan intelijen pasar modal Avenia ditujukan untuk investor, analis pasar modal, peneliti, dan masyarakat umum yang telah memiliki kecakapan hukum. Kami tidak secara sengaja menghimpun atau meminta data pribadi dari individu yang berusia di bawah 17 (tujuh belas) tahun atau di bawah batas kedewasaan menurut hukum yang berlaku di Indonesia.
+            Proyek dan layanan Avenia — termasuk riset kuantitatif dan intelijen pasar modal — ditujukan untuk masyarakat umum, termasuk investor, analis, dan peneliti, yang telah memiliki kecakapan hukum. Kami tidak secara sengaja menghimpun atau meminta data pribadi dari individu yang berusia di bawah 17 (tujuh belas) tahun atau di bawah batas kedewasaan menurut hukum yang berlaku di Indonesia.
           </p>
           <p>
             Apabila Anda adalah orang tua atau wali dan mengetahui bahwa anak di bawah pengawasan Anda telah memberikan data pribadi kepada kami tanpa persetujuan Anda, mohon segera hubungi kami agar kami dapat menghapus data tersebut dari sistem kami.

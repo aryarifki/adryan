@@ -56,37 +56,52 @@
     </div>
 
     <!-- Terminal radar: kartu visual khas avenia -->
-    <div class="hero-visual-card reveal" aria-label="Tangkapan layar Terminal Avenia — proyek andalan saya">
+    <div class="hero-visual-card reveal" aria-label="Kolase tiga proyek Adryan: Terminal Avenia, Gapura Media, dan Avenia Workers">
       <div class="telemetry-header-bar">
         <div class="terminal-dots" aria-hidden="true">
           <div class="terminal-dot"></div>
           <div class="terminal-dot"></div>
           <div class="terminal-dot"></div>
         </div>
-        <span class="mono">TERMINAL_AVENIA.LIVE</span>
+        <span class="mono">AVENIA_PROJECTS.LIVE</span>
         <span class="telemetry-live mono">LIVE_STREAM</span>
       </div>
 
       <div class="hero-img-container">
-        <img src="/assets/resources/hero-foreign-flow.svg" alt="Tangkapan layar Terminal Avenia: grafik candlestick BBCA dan aliran dana asing kumulatif 100 hari terakhir" width="1080" height="930" loading="eager">
+        <div class="hero-collage">
+          <div class="collage-panel collage-main">
+            <img src="/assets/resources/hero-foreign-flow.svg" alt="Tangkapan layar Terminal Avenia: grafik candlestick BBCA dan aliran dana asing kumulatif 100 hari terakhir" width="1080" height="930" loading="eager">
+            <span class="collage-chip mono">TERMINAL AVENIA</span>
+          </div>
+          <div class="collage-side">
+            <div class="collage-panel collage-gapura">
+              <img src="/assets/resources/gapura-cover.svg" alt="Sampul carousel Gapura Media: Prabowo perintahkan transformasi total Garuda Indonesia" width="720" height="900" loading="lazy">
+              <span class="collage-chip mono">GAPURA MEDIA</span>
+            </div>
+            <div class="collage-panel">
+              <img src="/assets/resources/bot-chat.svg" alt="Ilustrasi percakapan bot Telegram Avenia Workers yang melaporkan status server" width="720" height="440" loading="lazy">
+              <span class="collage-chip mono">AVENIA WORKERS</span>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="telemetry-ticker-grid">
         <div class="ticker-item">
-          <span>SMART_MONEY</span>
-          <span class="ticker-bull">+12.4B ACC</span>
+          <span>TERMINAL AVENIA</span>
+          <span class="ticker-bull">LIVE</span>
         </div>
         <div class="ticker-item">
-          <span>FOREIGN_FLOW</span>
-          <span class="ticker-bull">+84.2M NET</span>
+          <span>GAPURA MEDIA</span>
+          <span class="ticker-bull">TERBIT OTOMATIS</span>
         </div>
         <div class="ticker-item">
-          <span>DOMESTIC_ACC</span>
-          <span class="ticker-bear">-32.1M DIST</span>
+          <span>BOT WORKERS</span>
+          <span class="ticker-neutral">ONLINE 24/7</span>
         </div>
         <div class="ticker-item">
-          <span>REGIME_STATE</span>
-          <span class="ticker-neutral">ACCUMULATION</span>
+          <span>INFRASTRUKTUR</span>
+          <span class="ticker-neutral">PULIH SENDIRI</span>
         </div>
       </div>
     </div>
