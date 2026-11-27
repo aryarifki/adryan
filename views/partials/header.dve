@@ -23,7 +23,7 @@
 
     <!-- Header Right Actions: Live Launch CTA on desktop & Hamburger on mobile -->
     <div class="header-right">
-      <a href="https://investowl.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-header-action" aria-label="Buka Platform Investowl (Live)">
+      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-header-action" aria-label="Buka Platform Investowl (Live)">
         <span>Buka Investowl</span>
         <span aria-hidden="true">&nearr;</span>
       </a>

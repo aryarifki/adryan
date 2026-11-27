@@ -148,7 +148,7 @@
           <p>Kebijakan Privasi ini berlaku untuk:</p>
           <ul>
             <li>Situs web utama: <code>https://avenia.my.id</code></li>
-            <li>Subdomain dan platform terkait, termasuk namun tidak terbatas pada Portal Investowl (<code>https://investowl.avenia.my.id</code>), Terminal Avenia (<code>https://terminal.avenia.my.id</code>), Gapura Media Engine (<code>https://gapura.avenia.my.id</code>), dan O-Crawler Portal (<code>https://ocrawler.avenia.my.id</code>).</li>
+            <li>Subdomain dan platform terkait, termasuk namun tidak terbatas pada Portal Terpadu Investowl &amp; Terminal Avenia (<code>https://terminal.avenia.my.id</code>), Gapura Media Engine (<code>https://gapura.avenia.my.id</code>), dan O-Crawler Portal (<code>https://ocrawler.avenia.my.id</code>).</li>
             <li>Layanan otomasi telemetri publik dan bot komunitas resmi (@theinvestowl_id, @avaworkers_bot).</li>
           </ul>
           <p>
@@ -384,7 +384,7 @@
       <a href="/" class="btn-primary" aria-label="Kembali ke Halaman Beranda Avenia">
         <span>&larr; Kembali ke Beranda</span>
       </a>
-      <a href="https://investowl.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link" aria-label="Buka Platform Investowl Live">
+      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link" aria-label="Buka Platform Investowl Live">
         <span>Luncurkan Platform Investowl Live &nearr;</span>
       </a>
     </div>

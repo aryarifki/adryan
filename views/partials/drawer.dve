@@ -26,7 +26,7 @@
     </nav>
 
     <div class="mobile-nav-footer">
-      <a class="btn-primary-full" href="https://investowl.avenia.my.id/" target="_blank" rel="noopener noreferrer">
+      <a class="btn-primary-full" href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer">
         <span>Luncurkan Web App Live</span>
         <span aria-hidden="true">&nearr;</span>
       </a>

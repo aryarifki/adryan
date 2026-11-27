@@ -25,7 +25,7 @@
     </p>
 
     <div class="hero-cta-group reveal">
-      <a href="https://investowl.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Buka Platform Investowl (Live Web App)">
+      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Buka Platform Investowl (Live Web App)">
         <span>Luncurkan Platform Live</span>
         <span aria-hidden="true">&nearr;</span>
       </a>

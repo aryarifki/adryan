@@ -20,7 +20,7 @@
     },
     {
       "label": "The Investowl",
-      "url": "https://investowl.avenia.my.id/",
+      "url": "https://terminal.avenia.my.id/",
       "handle": "investowl",
       "icon": "trending-up",
       "iconSvg": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"23 6 13.5 15.5 8.5 10.5 1 18\"></polyline><polyline points=\"17 6 23 6 23 12\"></polyline></svg>"
@@ -143,10 +143,10 @@
       "slug": "investowl",
       "category": "quant",
       "isDeployed": true,
-      "liveUrl": "https://investowl.avenia.my.id/",
+      "liveUrl": "https://terminal.avenia.my.id/",
       "communityUrl": "https://t.me/theinvestowl_id",
       "repoUrl": "https://github.com/aryarifki/investowl",
-      "targetUrl": "https://investowl.avenia.my.id/",
+      "targetUrl": "https://terminal.avenia.my.id/",
       "actionText": "Luncurkan Web App",
       "stack": [
         "Next.js 16",

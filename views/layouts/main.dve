@@ -53,7 +53,7 @@
         "logo": "{{ site.url }}/assets/resources/investowl-logo-v2.png",
         "sameAs": [
           "https://github.com/aryarifki",
-          "https://investowl.avenia.my.id",
+          "https://terminal.avenia.my.id",
           "https://t.me/theinvestowl_id"
         ]
       },
