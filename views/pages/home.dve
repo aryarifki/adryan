@@ -1,5 +1,5 @@
 {{< layouts/main.dve}}
-{{#block title}}{{ site.name }} — Proyek-Proyek Adryan: Data, Media &amp; Otomasi{{/block}}
+{{#block title}}{{ site.name }}: Projects by Adryan across Data, Media, and Automation{{/block}}
 {{#block body}}
 
 {{!-- ══════════════════════════════════════════════════════════════════════
@@ -7,56 +7,48 @@
      ══════════════════════════════════════════════════════════════════════ --}}
 <section class="hero-section" id="overview" aria-labelledby="hero-title">
   <div class="container">
-    <div class="hero-top reveal">
-      <span class="hero-eyebrow mono">&lt;/&gt; {{ site.brandKicker }}</span>
-      <span class="status-badge">
-        <span class="status-dot" aria-hidden="true"></span>
-        <span>HALO! SEMUA SISTEM SAYA ONLINE</span>
-      </span>
-    </div>
-
     <h1 id="hero-title" class="hero-headline reveal">
-      Halo, saya Adryan. Ini <span class="headline-accent">semua proyek</span> yang saya bangun.
+      Hello, I am Adryan. These are <span class="headline-accent">all the projects</span> I have built.
     </h1>
 
     <p class="hero-one-liner reveal">
-      Selamat datang di avenia.id — satu atap untuk semua yang saya kembangkan. Ada terminal data pasar modal,
-      mesin redaksi AI yang menerbitkan berita sendiri setiap hari, bot Telegram, sampai perayap data hukum.
-      Bidangnya beda-beda, tapi semuanya saya bangun, saya jalankan, dan saya rawat sendiri. Silakan berkeliling — semuanya live dan bisa kamu coba.
+      Welcome to avenia.id, one roof for everything I have developed. Inside you will find a capital market data terminal,
+      an AI newsroom that publishes news on its own every day, a Telegram bot, and a legal data crawler.
+      The fields differ, but all of them share one thing in common: I built them, I run them, and I maintain them myself. Please have a look around. Everything is live and open for you to try.
     </p>
 
     <div class="hero-cta-group reveal">
-      <a href="#projects" class="btn-primary" aria-label="Jelajahi proyek-proyek Adryan">
-        <span>Jelajahi Proyek Saya</span>
+      <a href="#projects" class="btn-primary" aria-label="Explore the projects by Adryan">
+        <span>Explore My Projects</span>
         <span aria-hidden="true">&darr;</span>
       </a>
       <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">
-        <span>Andalan saya: Terminal Avenia &nearr;</span>
+        <span>My flagship: Terminal Avenia &nearr;</span>
       </a>
     </div>
 
     <!-- Strip statistik: angka besar bergaya bukti sosial, animasi count-up -->
-    <div class="stats-strip reveal" aria-label="Proyek-proyek Adryan dalam angka">
+    <div class="stats-strip reveal" aria-label="Adryan’s projects in numbers">
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="7">0</span></span>
-        <span class="stat-lbl">Proyek Saya Bangun &amp; Jalankan</span>
+        <span class="stat-lbl">Projects I Built and Run</span>
       </div>
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="4">0</span></span>
-        <span class="stat-lbl">Bidang yang Saya Garap</span>
+        <span class="stat-lbl">Fields I Work In</span>
       </div>
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="890">0</span>+</span>
-        <span class="stat-lbl">Emiten BEI Terindeks</span>
+        <span class="stat-lbl">IDX Issuers Indexed</span>
       </div>
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="6">0</span></span>
-        <span class="stat-lbl">Publikasi Otomatis per Hari</span>
+        <span class="stat-lbl">Automated Publications per Day</span>
       </div>
     </div>
 
     <!-- Terminal radar: kartu visual khas avenia -->
-    <div class="hero-visual-card reveal" aria-label="Kolase tiga proyek Adryan: Terminal Avenia, Gapura Media, dan Avenia Workers">
+    <div class="hero-visual-card reveal" aria-label="A collage of three of Adryan’s projects: Terminal Avenia, Gapura Media, and Avenia Workers">
       <div class="telemetry-header-bar">
         <div class="terminal-dots" aria-hidden="true">
           <div class="terminal-dot"></div>
@@ -70,16 +62,16 @@
       <div class="hero-img-container">
         <div class="hero-collage">
           <div class="collage-panel collage-main">
-            <img src="/assets/resources/hero-foreign-flow.svg" alt="Tangkapan layar Terminal Avenia: grafik candlestick BBCA dan aliran dana asing kumulatif 100 hari terakhir" width="1080" height="930" loading="eager">
+            <img src="/assets/resources/hero-foreign-flow.svg" alt="A screenshot of Terminal Avenia: a BBCA candlestick chart and the cumulative foreign flow of the last 100 days" width="1080" height="930" loading="eager">
             <span class="collage-chip mono">TERMINAL AVENIA</span>
           </div>
           <div class="collage-side">
             <div class="collage-panel collage-gapura">
-              <img src="/assets/resources/gapura-cover.svg" alt="Sampul carousel Gapura Media: Prabowo perintahkan transformasi total Garuda Indonesia" width="720" height="900" loading="lazy">
+              <img src="/assets/resources/gapura-cover.svg" alt="A Gapura Media carousel cover: Prabowo orders a total transformation of Garuda Indonesia" width="720" height="900" loading="lazy">
               <span class="collage-chip mono">GAPURA MEDIA</span>
             </div>
             <div class="collage-panel">
-              <img src="/assets/resources/bot-chat.svg" alt="Ilustrasi percakapan bot Telegram Avenia Workers yang melaporkan status server" width="720" height="440" loading="lazy">
+              <img src="/assets/resources/bot-chat.svg" alt="An illustration of a Telegram chat with the Avenia Workers bot reporting server status" width="720" height="440" loading="lazy">
               <span class="collage-chip mono">AVENIA WORKERS</span>
             </div>
           </div>
@@ -111,8 +103,8 @@
 <!-- Pita berjalan: kosakata ekosistem -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span class="marquee-chunk mono">BANDARMOLOGI ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ SMART MONEY ✦ BOT TELEGRAM ✦ DATA HUKUM ✦ FOREIGN FLOW ✦ OTOMASI ✦ KSEI MUTATION ✦ SISTEM OTONOM ✦&nbsp;</span>
-    <span class="marquee-chunk mono">BANDARMOLOGI ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ SMART MONEY ✦ BOT TELEGRAM ✦ DATA HUKUM ✦ FOREIGN FLOW ✦ OTOMASI ✦ KSEI MUTATION ✦ SISTEM OTONOM ✦&nbsp;</span>
+    <span class="marquee-chunk mono">BANDARMOLOGI ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ SMART MONEY ✦ TELEGRAM BOTS ✦ LEGAL DATA ✦ FOREIGN FLOW ✦ AUTOMATION ✦ KSEI MUTATION ✦ AUTONOMOUS SYSTEMS ✦&nbsp;</span>
+    <span class="marquee-chunk mono">BANDARMOLOGI ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ SMART MONEY ✦ TELEGRAM BOTS ✦ LEGAL DATA ✦ FOREIGN FLOW ✦ AUTOMATION ✦ KSEI MUTATION ✦ AUTONOMOUS SYSTEMS ✦&nbsp;</span>
   </div>
 </div>
 
@@ -123,10 +115,10 @@
 <section class="section values-section" id="values" aria-labelledby="values-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-eyebrow mono">&lt;/&gt; Prinsip Saya</span>
-      <h2 id="values-heading" class="section-title">Tiga prinsip yang selalu saya pegang</h2>
+      <span class="section-eyebrow mono">&lt;/&gt; My Principles</span>
+      <h2 id="values-heading" class="section-title">Three principles I always hold to</h2>
       <p class="section-desc">
-        Apa pun bidang proyeknya — data, media, otomasi — cara saya bekerja selalu berangkat dari tiga prinsip ini.
+        Whatever the field of the project, whether data, media, or automation, the way I work always begins with these three principles.
       </p>
     </div>
 
@@ -149,15 +141,15 @@
 <section class="section products-section" id="projects" aria-labelledby="products-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-eyebrow mono">&lt;/&gt; Proyek Saya</span>
-      <h2 id="products-heading" class="section-title">Katanya analisis doang, tapi karyanya jadi</h2>
+      <span class="section-eyebrow mono">&lt;/&gt; My Projects</span>
+      <h2 id="products-heading" class="section-title">More than analysis: real work, fully built</h2>
       <p class="section-desc">
-        Tujuh proyek yang saya bangun dan saya jalankan sendiri. Dua yang pertama adalah andalan saya, tapi jangan lewatkan sisanya — semuanya live, dan sebagian besar berkode sumber terbuka. Saring berdasarkan bidang untuk menjelajah.
+        Seven projects that I built and run myself. The first two are my flagships, but please do not overlook the rest. All of them are live, and most of them are open source. Filter by field to explore.
       </p>
     </div>
 
     <!-- Category Filter Tabs -->
-    <div class="project-filter-bar reveal" role="tablist" aria-label="Filter kategori modul">
+    <div class="project-filter-bar reveal" role="tablist" aria-label="Project category filter">
       {{#each categories as cat~}}
       <button
         type="button"
@@ -180,12 +172,12 @@
           <div class="product-tag-bar">
             <span class="product-code mono">{{ p.tag }} // {{ p.year }}</span>
             {{#if p.isDeployed}}
-            <span class="product-status-pill status-live" title="Layanan aktif dan dapat diakses">
+            <span class="product-status-pill status-live" title="The service is active and accessible">
               <span class="status-dot" aria-hidden="true"></span>
               <span>LIVE</span>
             </span>
             {{else}}
-            <span class="product-status-pill status-source" title="Kode sumber aktif di GitHub">
+            <span class="product-status-pill status-source" title="The source code is active on GitHub">
               <span>SOURCE CODE</span>
             </span>
             {{/if}}
@@ -201,7 +193,7 @@
             {{ p.summary }}
           </p>
 
-          <div class="product-stack-list" aria-label="Teknologi yang digunakan">
+          <div class="product-stack-list" aria-label="Technologies used">
             {{#each p.stack as s~}}
             <span class="stack-tag">{{ s }}</span>
             {{~/each}}
@@ -209,14 +201,14 @@
         </div>
 
         <div class="product-card-footer">
-          <a href="{{ p.targetUrl }}" target="_blank" rel="noopener noreferrer" class="product-main-btn" aria-label="Akses {{ p.name }}">
+          <a href="{{ p.targetUrl }}" target="_blank" rel="noopener noreferrer" class="product-main-btn" aria-label="Access {{ p.name }}">
             {{#if p.actionText}}
               <span>{{ p.actionText }}</span>
             {{else}}
               {{#if p.isDeployed}}
-                <span>Luncurkan Web App</span>
+                <span>Launch the Web App</span>
               {{else}}
-                <span>Periksa Source Code</span>
+                <span>View the Source Code</span>
               {{/if}}
             {{/if}}
             <span aria-hidden="true">&nearr;</span>
@@ -224,19 +216,19 @@
 
           <div class="product-links-group">
             {{#if p.communityUrl}}
-            <a href="{{ p.communityUrl }}" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Gabung Komunitas Telegram" aria-label="Komunitas Telegram">
+            <a href="{{ p.communityUrl }}" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Join the Telegram Community" aria-label="Telegram Community">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
             </a>
             {{/if}}
 
             {{#if p.instagramUrl}}
-            <a href="{{ p.instagramUrl }}" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Kunjungi Akun Instagram Resmi" aria-label="Instagram Resmi">
+            <a href="{{ p.instagramUrl }}" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Visit the Official Instagram Account" aria-label="Official Instagram">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
             </a>
             {{/if}}
 
             {{#if p.repoUrl}}
-            <a href="{{ p.repoUrl }}" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Buka Repositori GitHub" aria-label="Kode Sumber GitHub">
+            <a href="{{ p.repoUrl }}" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Open the GitHub Repository" aria-label="GitHub Source Code">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
             </a>
             {{/if}}
@@ -253,12 +245,12 @@
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
         </div>
         <div>
-          <h4 class="source-banner-title">Kode Sumber Landing Page Ini</h4>
-          <p class="source-banner-desc">Halaman yang sedang kamu baca ini pun saya bangun sendiri — dikompilasi statis dengan DVE (Deserve View Engine), tanpa runtime framework berat di sisi klien.</p>
+          <h4 class="source-banner-title">The Source Code of This Landing Page</h4>
+          <p class="source-banner-desc">The page you are reading was also built by me. It is compiled statically with DVE (Deserve View Engine), without a heavy framework runtime on the client side.</p>
         </div>
       </div>
       <a href="https://github.com/aryarifki/aryarifki.github.io" target="_blank" rel="noopener noreferrer" class="btn-source-link">
-        <span>Buka Repositori di GitHub</span>
+        <span>Open the Repository on GitHub</span>
         <span aria-hidden="true">&nearr;</span>
       </a>
     </div>
@@ -272,15 +264,15 @@
 <section class="section radar-section" id="radar" aria-labelledby="radar-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-eyebrow mono">&lt;/&gt; Sorotan Proyek</span>
-      <h2 id="radar-heading" class="section-title">Lihat sendiri mutasinya, jangan katanya</h2>
+      <span class="section-eyebrow mono">&lt;/&gt; Project Spotlight</span>
+      <h2 id="radar-heading" class="section-title">See the mutations for yourself, not by hearsay</h2>
       <p class="section-desc">
-        Ini cuplikan dari proyek andalan saya, The Invest Owl: radar mutasi kepemilikan KSEI yang memetakan indeks kustodian sentral ke jaringan penerima manfaat akhir (UBO).
-        Ketik nama entitas atau tipe untuk menyaring tabelnya langsung — silakan coba sendiri.
+        This is a glimpse of my flagship project, The Invest Owl: a KSEI ownership mutation radar that maps the central custodian index to ultimate beneficial owner (UBO) networks.
+        Type an entity name or a type to filter the table directly. Please try it yourself.
       </p>
     </div>
 
-    <div class="telemetry-strip reveal" aria-label="Cakupan telemetri avenia.id">
+    <div class="telemetry-strip reveal" aria-label="Adryan’s projects in figures">
       {{#each telemetry as tm~}}
       <div class="telemetry-cell">
         <span class="telemetry-val mono">{{ tm.value }}</span>
@@ -290,15 +282,15 @@
       {{~/each}}
     </div>
 
-    <div class="data-card reveal" aria-label="Radar Mutasi KSEI (sampel data)">
+    <div class="data-card reveal" aria-label="KSEI Mutation Radar (sample data)">
       <div class="data-card-header">
         <span class="mono">SAMPLE_KSEI_MUTATION_RADAR</span>
         <span class="mono data-card-live">LIVE_STREAM</span>
       </div>
 
       <div class="radar-tools">
-        <label class="radar-search-label" for="radar-search">Saring entitas</label>
-        <input type="search" id="radar-search" class="radar-search" placeholder="Coba: foreign, accum, ubo…" autocomplete="off">
+        <label class="radar-search-label" for="radar-search">Filter entities</label>
+        <input type="search" id="radar-search" class="radar-search" placeholder="Try: foreign, accum, ubo…" autocomplete="off">
         <span class="radar-count mono" id="radar-count" role="status"></span>
       </div>
 
@@ -324,10 +316,10 @@
           </tbody>
         </table>
       </div>
-      <p class="radar-empty" id="radar-empty" hidden>Tidak ada entitas yang cocok. Coba kata kunci lain.</p>
+      <p class="radar-empty" id="radar-empty" hidden>No entity matches. Please try another keyword.</p>
 
       <div class="network-graph-card">
-        <img src="/assets/resources/top10-grup-mtd.svg" alt="Peringkat Top 10 grup konglomerasi BEI berdasarkan rata-rata MTD — Hashim, Happy Hapsoro, SSI Group, Low Tuck Kwong, Lo Kheng Hong, MNC, Provident, Panin, Danantara, Astra" width="1080" height="632" loading="lazy">
+        <img src="/assets/resources/top10-grup-mtd.svg" alt="The top 10 conglomerate groups on the IDX ranked by average MTD: Hashim, Happy Hapsoro, SSI Group, Low Tuck Kwong, Lo Kheng Hong, MNC, Provident, Panin, Danantara, Astra" width="1080" height="632" loading="lazy">
       </div>
     </div>
 
@@ -336,21 +328,21 @@
         <span class="telemetry-icon mono">[01]</span>
         <div>
           <h4 class="telemetry-item-title">Bandarmology Accumulation Matrix</h4>
-          <p class="telemetry-item-text">Skor akumulasi institusi dari pelacakan broker tertimbang volume (VWAP flow) dan deteksi anomali transfer crossing.</p>
+          <p class="telemetry-item-text">Institutional accumulation scores derived from volume weighted broker tracking (VWAP flow) and the detection of anomalous crossing transfers.</p>
         </div>
       </li>
       <li class="telemetry-item">
         <span class="telemetry-icon mono">[02]</span>
         <div>
           <h4 class="telemetry-item-title">Wyckoff Phase Recognition</h4>
-          <p class="telemetry-item-text">Pemetaan siklus struktural pasar otomatis — dari fase akumulasi awal, spring, hingga breakout markup bervolume tinggi.</p>
+          <p class="telemetry-item-text">Automatic mapping of market structure cycles, from early accumulation phases and springs to high volume markup breakouts.</p>
         </div>
       </li>
       <li class="telemetry-item">
         <span class="telemetry-icon mono">[03]</span>
         <div>
           <h4 class="telemetry-item-title">Foreign Flow Shock Analysis</h4>
-          <p class="telemetry-item-text">Identifikasi lonjakan arus dana asing signifikan, memisahkan posisi institusi global dari transaksi ritel jangka pendek.</p>
+          <p class="telemetry-item-text">Identification of significant foreign fund flow surges, separating global institutional positions from short term retail transactions.</p>
         </div>
       </li>
     </ul>
@@ -364,10 +356,10 @@
 <section class="section insights-section" id="insights" aria-labelledby="insights-heading">
   <div class="container">
     <div class="section-header reveal">
-      <span class="section-eyebrow mono">&lt;/&gt; Catatan &amp; Riset</span>
-      <h2 id="insights-heading" class="section-title">Kajian yang bisa kamu audit sendiri</h2>
+      <span class="section-eyebrow mono">&lt;/&gt; Notes and Research</span>
+      <h2 id="insights-heading" class="section-title">Studies that you can audit yourself</h2>
       <p class="section-desc">
-        Sesekali saya menulis bedah data — kebanyakan soal pasar modal, bidang proyek pertama saya. Setiap kajian bertolak dari dataset resmi yang terbuka, jadi silakan periksa dan audit sendiri.
+        From time to time I write data analyses, mostly about the capital market, the field of my first project. Every study is based on open official datasets, so please examine and audit them yourself.
       </p>
     </div>
 
@@ -400,7 +392,7 @@
 
         <div class="insight-footer">
           <span>{{ i.date }} &bull; {{ i.readTime }}</span>
-          <span class="insight-action-text">Kajian Lengkap &rarr;</span>
+          <span class="insight-action-text">Full Study &rarr;</span>
         </div>
       </article>
       {{~/each}}
@@ -415,13 +407,13 @@
 <section class="section section-dark-cta" id="dispatch" aria-labelledby="dispatch-heading">
   <div class="container">
     <div class="dark-cta-card reveal">
-      <span class="dark-cta-kicker mono">&lt;/&gt; Kabar dari Saya</span>
+      <span class="dark-cta-kicker mono">&lt;/&gt; News from Me</span>
       <h2 id="dispatch-heading" class="dark-cta-title">{{ newsletter.heading }}</h2>
       <p class="dark-cta-sub">{{ newsletter.sub }}</p>
 
       <form class="dark-cta-form" id="newsletter-form">
         <div class="form-input-group">
-          <input type="email" class="dark-cta-input" placeholder="Masukkan alamat email Anda..." required aria-label="Alamat Email untuk Langganan">
+          <input type="email" class="dark-cta-input" placeholder="Enter your email address..." required aria-label="Email Address for Subscription">
           <button type="submit" class="dark-cta-submit-btn">
             <span>{{ newsletter.cta }}</span>
             <span aria-hidden="true">&rarr;</span>

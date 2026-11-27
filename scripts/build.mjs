@@ -69,8 +69,8 @@ export function build({ quiet = false } = {}) {
   // 2. Render Kebijakan Privasi -> dist/privacy/index.html & dist/privacy.html
   const privacyT = {
     ...t,
-    title: `Kebijakan Privasi (Privacy Policy) — ${data.site.name}`,
-    description: `Kebijakan Privasi resmi avenia.id — rumah proyek-proyek Adryan: transparansi telemetri, komitmen privasi pengguna, dan kepatuhan UU Pelindungan Data Pribadi (UU PDP).`
+    title: `Privacy Policy | ${data.site.name}`,
+    description: `The official Privacy Policy of avenia.id, the home of projects by Adryan: telemetry transparency, a commitment to user privacy, and compliance with the Indonesian Personal Data Protection Law (PDP Law).`
   }
 
   const privacyHtml = dve.render(

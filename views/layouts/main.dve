@@ -11,7 +11,7 @@
   <meta name="theme-color" content="{{ site.themeColor }}">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="{{ canonical }}">
-  <link rel="alternate" hreflang="id" href="{{ site.url }}/">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}/">
   <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
   
   <!-- Open Graph / Social Media -->
@@ -21,7 +21,7 @@
   <meta property="og:description" content="{{ t.description }}">
   <meta property="og:url" content="{{ canonical }}">
   <meta property="og:image" content="{{ site.url }}/assets/resources/hero-matrix.png">
-  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale" content="en_US">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
@@ -70,7 +70,7 @@
   </script>
 </head>
 <body class="theme-obsidian">
-  <a class="skip-to-content" href="#main">Menuju konten utama</a>
+  <a class="skip-to-content" href="#main">Skip to main content</a>
 
   {{> partials/header.dve}}
 

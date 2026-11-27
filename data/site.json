@@ -3,9 +3,9 @@
     "domain": "avenia.my.id",
     "url": "https://avenia.my.id",
     "name": "avenia.id",
-    "fullName": "avenia.id — Rumah Proyek-Proyek Adryan",
-    "tagline": "Semua proyek yang saya bangun, dalam satu atap",
-    "brandKicker": "Satu Atap untuk Semua Proyek Saya",
+    "fullName": "avenia.id: The Home of Adryan’s Projects",
+    "tagline": "Every project I have built, under one roof",
+    "brandKicker": "One Roof for All of My Projects",
     "themeColor": "#fdf8f1",
     "repoUrl": "https://github.com/aryarifki/aryarifki.github.io",
     "year": 2026
@@ -64,44 +64,44 @@
   "telemetry": [
     {
       "value": "7",
-      "label": "Proyek Aktif",
-      "sub": "Semuanya live, silakan dibuka"
+      "label": "Active Projects",
+      "sub": "All live and open for you to explore"
     },
     {
       "value": "4",
-      "label": "Bidang Garapan",
-      "sub": "Data, media, otomasi, hukum"
+      "label": "Fields of Work",
+      "sub": "Data, media, automation, and law"
     },
     {
-      "value": "6/hari",
-      "label": "Publikasi Otomatis Gapura",
-      "sub": "Terbit sendiri, tanpa saya sentuh"
+      "value": "6/day",
+      "label": "Automated Gapura Publications",
+      "sub": "Published on their own, without my intervention"
     },
     {
       "value": "24/7",
-      "label": "Sistem Berjalan Sendiri",
-      "sub": "Tetap bekerja saat saya tidur"
+      "label": "Systems That Run Themselves",
+      "sub": "Continuing to work even while I sleep"
     }
   ],
   "categories": [
     {
       "key": "all",
-      "label": "Semua Proyek",
+      "label": "All Projects",
       "count": 7
     },
     {
       "key": "quant",
-      "label": "Data & Pasar Modal",
+      "label": "Data and Capital Markets",
       "count": 3
     },
     {
       "key": "legal",
-      "label": "Data Publik & AI Hukum",
+      "label": "Public Data and Legal AI",
       "count": 2
     },
     {
       "key": "platform",
-      "label": "Media & Otomasi",
+      "label": "Media and Automation",
       "count": 2
     }
   ],
@@ -109,31 +109,31 @@
     {
       "id": "methodology",
       "size": "large",
-      "badge": "Prinsip Saya",
-      "title": "Bukan Sekadar Demo",
-      "desc": "Setiap proyek di sini benar-benar berjalan dan dipakai: terminal yang dibaca tiap pagi, redaksi yang terbit tiap hari, bot yang menjawab tiap jam.",
+      "badge": "My Principles",
+      "title": "Not Merely a Demo",
+      "desc": "Every project here genuinely runs and is used: a terminal that is read every morning, a newsroom that publishes every day, and a bot that responds every hour.",
       "stat": "7",
-      "statLabel": "Proyek Live Saat Ini",
+      "statLabel": "Projects Live at Present",
       "icon": "database"
     },
     {
       "id": "viz",
       "size": "medium",
-      "badge": "Di Balik Layar",
-      "title": "Satu Atap, Saling Terhubung",
-      "desc": "Proyek-proyek ini berbagi infrastruktur yang sama — server, tunnel, dan penjaga otomatis — jadi semuanya tetap hidup tanpa perlu saya awasi terus-menerus.",
+      "badge": "Behind the Scenes",
+      "title": "One Roof, All Connected",
+      "desc": "These projects share the same infrastructure, namely servers, tunnels, and automatic guardians, so all of them stay alive without constant supervision from me.",
       "stat": "24/7",
-      "statLabel": "Berjalan Tanpa Pengawasan",
+      "statLabel": "Running Without Supervision",
       "icon": "chart"
     },
     {
       "id": "ethics",
       "size": "small",
-      "badge": "Transparansi",
-      "title": "Silakan Periksa Sendiri",
-      "desc": "Dataset resmi untuk riset saya, repositori publik untuk perkakas saya. Tidak ada yang perlu dipercaya begitu saja — semuanya bisa diaudit oleh siapa pun.",
+      "badge": "Transparency",
+      "title": "Please Inspect Them Yourself",
+      "desc": "Official datasets support my research, and public repositories hold my tools. Nothing needs to be taken on faith, because everything can be audited by anyone.",
       "stat": "100%",
-      "statLabel": "Kode & Data Terbuka",
+      "statLabel": "Open Code and Data",
       "icon": "shield"
     }
   ],
@@ -147,7 +147,7 @@
       "communityUrl": "https://t.me/theinvestowl_id",
       "repoUrl": "https://github.com/aryarifki/investowl",
       "targetUrl": "https://terminal.avenia.my.id/",
-      "actionText": "Luncurkan Web App",
+      "actionText": "Launch the Web App",
       "stack": [
         "Next.js 16",
         "FastAPI",
@@ -159,9 +159,9 @@
       "year": "2026",
       "badge": "Flagship Platform",
       "featured": true,
-      "tag": "Pasar Modal & BEI",
-      "summary": "Proyek andalan saya di bidang pasar modal: platform analitik untuk membaca pergerakan smart money di BEI — bandarmologi, mutasi kepemilikan KSEI, dan arus dana asing, semuanya dari dataset resmi yang bisa kamu audit juga.",
-      "en": "Institutional-grade quantitative analytics platform tracking Smart Money and Foreign Flow across Indonesian equities using HMM and econometric models."
+      "tag": "Capital Markets and the IDX",
+      "summary": "My flagship project in the capital markets: an analytics platform for reading smart money movements on the Indonesia Stock Exchange, covering bandarmology, KSEI ownership mutations, and foreign fund flows, all drawn from official datasets that you can audit as well.",
+      "en": "My flagship project in the capital markets: an analytics platform for reading smart money movements on the Indonesia Stock Exchange, covering bandarmology, KSEI ownership mutations, and foreign fund flows, all drawn from official datasets that you can audit as well."
     },
     {
       "name": "Terminal Avenia",
@@ -172,7 +172,7 @@
       "communityUrl": "https://t.me/theinvestowl_id",
       "repoUrl": "https://github.com/aryarifki/Avenium",
       "targetUrl": "https://terminal.avenia.my.id/",
-      "actionText": "Luncurkan Terminal Avenia",
+      "actionText": "Launch Terminal Avenia",
       "stack": [
         "Next.js 16",
         "FastAPI",
@@ -184,8 +184,8 @@
       "badge": "Flagship Terminal",
       "featured": true,
       "tag": "Market Maker & Flow",
-      "summary": "Terminal data yang saya bangun untuk memantau pasar secara real-time: aliran dana asing, aktivitas broker, sampai peta grup konglomerasi BEI, tersaji dalam satu layar yang ringan dan cepat.",
-      "en": "Full-universe market microstructure intelligence suite analyzing Foreign Flow, Market Maker accumulation, and conglomerate networks across 900+ IDX equities."
+      "summary": "A data terminal I built to monitor the market in real time: foreign fund flows, broker activity, and a map of conglomerate groups on the Exchange, presented in a single lightweight and fast screen.",
+      "en": "A data terminal I built to monitor the market in real time: foreign fund flows, broker activity, and a map of conglomerate groups on the Exchange, presented in a single lightweight and fast screen."
     },
     {
       "name": "O-Crawler",
@@ -195,7 +195,7 @@
       "liveUrl": "https://ocrawler.avenia.my.id/",
       "repoUrl": "https://github.com/aryarifki/O-Crawler",
       "targetUrl": "https://ocrawler.avenia.my.id/",
-      "actionText": "Buka Portal O-Crawler",
+      "actionText": "Open the O-Crawler Portal",
       "stack": [
         "FastAPI",
         "PostgreSQL",
@@ -204,11 +204,11 @@
         "WebSocket GUI"
       ],
       "year": "2026",
-      "badge": "High-Speed Ingestion",
+      "badge": "Rapid Ingestion",
       "featured": true,
       "tag": "Big Data & Legal",
-      "summary": "Mesin perayap yang saya buat untuk menelan data publik berskala besar: jutaan putusan hukum dan regulasi resmi dari berbagai sumber saya kumpulkan, bersihkan, dan buat bisa dicari.",
-      "en": "High-speed legal data ingestion engine crawling statutory regulations and supreme court rulings with anti-WAF TLS impersonation and real-time GUI."
+      "summary": "A crawling engine I built to ingest public data at a large scale: millions of court decisions and official regulations from many sources, which I collect, clean, and make searchable.",
+      "en": "A crawling engine I built to ingest public data at a large scale: millions of court decisions and official regulations from many sources, which I collect, clean, and make searchable."
     },
     {
       "name": "SMtracker (BandarAI)",
@@ -218,7 +218,7 @@
       "liveUrl": null,
       "repoUrl": "https://github.com/aryarifki/SMtracker",
       "targetUrl": "https://github.com/aryarifki/SMtracker",
-      "actionText": "Periksa Source Code",
+      "actionText": "View the Source Code",
       "stack": [
         "Python 3.10+",
         "Playwright",
@@ -230,8 +230,8 @@
       "badge": "Quantitative Engine",
       "featured": false,
       "tag": "Bandarmology & AI",
-      "summary": "Mesin kuantitatif di balik layar proyek-proyek data saya: melacak akumulasi dan distribusi bandar dengan model statistik, lalu menyuplai skornya ke platform-platform lain yang kamu lihat di halaman ini.",
-      "en": "End-to-end data engineering pipeline auditing smart-money accumulation to statistically evaluate price trajectories with automated Telegram alerts."
+      "summary": "The quantitative engine behind my data projects: it tracks accumulation and distribution by major market participants using statistical models, then supplies its scores to the other platforms you see on this page.",
+      "en": "The quantitative engine behind my data projects: it tracks accumulation and distribution by major market participants using statistical models, then supplies its scores to the other platforms you see on this page."
     },
     {
       "name": "OWLEXIA Legal AI",
@@ -241,7 +241,7 @@
       "liveUrl": "https://owlexia.avenia.my.id/",
       "repoUrl": "https://github.com/aryarifki/owlexia",
       "targetUrl": "https://github.com/aryarifki/owlexia",
-      "actionText": "Spesifikasi & Kode Sumber",
+      "actionText": "Specifications and Source Code",
       "stack": [
         "Python",
         "LLM Reasoner",
@@ -252,9 +252,9 @@
       "year": "2026",
       "badge": "Agentic Intelligence",
       "featured": false,
-      "tag": "Informatika Hukum",
-      "summary": "Asisten AI untuk dunia hukum yang sedang saya kembangkan: agen AI yang membaca, menalar, dan merangkum hierarki peraturan serta putusan hukum Indonesia, supaya riset hukum tidak lagi serba manual.",
-      "en": "Autonomous legal intelligence agentic AI for Indonesian statutory law reasoning, jurisprudence retrieval, and automated legal compliance analysis."
+      "tag": "Legal Informatics",
+      "summary": "An AI assistant for the legal field that I am currently developing: AI agents that read, reason over, and summarize the hierarchy of Indonesian laws and court decisions, so that legal research no longer has to be entirely manual.",
+      "en": "An AI assistant for the legal field that I am currently developing: AI agents that read, reason over, and summarize the hierarchy of Indonesian laws and court decisions, so that legal research no longer has to be entirely manual."
     },
     {
       "name": "Avenia Workers",
@@ -264,7 +264,7 @@
       "liveUrl": "https://t.me/avaworkers_bot",
       "repoUrl": "https://github.com/aryarifki/OSX",
       "targetUrl": "https://t.me/avaworkers_bot",
-      "actionText": "Buka Bot Telegram (@avaworkers_bot)",
+      "actionText": "Open the Telegram Bot (@avaworkers_bot)",
       "stack": [
         "Telegram Bot API",
         "Cloudflare Workers",
@@ -275,9 +275,9 @@
       "year": "2026",
       "badge": "Active Telegram Bot",
       "featured": false,
-      "tag": "Bot & Automation",
-      "summary": "Bot Telegram yang jadi tangan kanan saya sehari-hari: mengorkestrasi worker, memantau kesehatan server, dan mengotomasi pekerjaan operasional seluruh ekosistem Avenia.",
-      "en": "Intelligent Telegram bot assistant and worker orchestration system for operational automation, server telemetry, and service management."
+      "tag": "Bots and Automation",
+      "summary": "A Telegram bot that serves as my right hand every day: it orchestrates workers, monitors server health, and automates the operational work of the entire Avenia ecosystem.",
+      "en": "A Telegram bot that serves as my right hand every day: it orchestrates workers, monitors server health, and automates the operational work of the entire Avenia ecosystem."
     },
     {
       "name": "Gapura Media Engine",
@@ -289,7 +289,7 @@
       "instagramUrl": "https://instagram.com/gapuramedia",
       "repoUrl": "https://github.com/aryarifki/gapura",
       "targetUrl": "https://gapuramedia.my.id/",
-      "actionText": "Kunjungi Website Gapura",
+      "actionText": "Visit the Gapura Website",
       "stack": [
         "Node.js",
         "Express",
@@ -302,19 +302,19 @@
       "badge": "Newsroom AI Automation",
       "featured": false,
       "tag": "Editorial AI & Instagram",
-      "summary": "Ruang redaksi AI yang saya bangun untuk @gapuramedia: setiap hari ia meneliti topik, menulis, merender carousel, lalu menerbitkannya ke Instagram dan Facebook secara otomatis — artikel lengkapnya tayang di gapuramedia.my.id.",
-      "en": "Modern autonomous newsroom editorial automation platform producing quantitative market & legal regulation Instagram content with multi-agent AI and SVG-to-PNG rendering."
+      "summary": "An AI newsroom I built for @gapuramedia: every day it researches topics, writes, renders carousels, and publishes them to Instagram and Facebook automatically. The full articles appear at gapuramedia.my.id.",
+      "en": "An AI newsroom I built for @gapuramedia: every day it researches topics, writes, renders carousels, and publishes them to Instagram and Facebook automatically. The full articles appear at gapuramedia.my.id."
     }
   ],
   "insights": [
     {
-      "title": "Anatomi Perangkap Modal Ritel BEI: Di Balik Fenomena 'Pahlawan Bursa'",
+      "title": "The Anatomy of Retail Capital Traps on the IDX: Behind the 'Market Hero' Phenomenon",
       "slug": "anatomi-perangkap-modal-ritel",
-      "category": "Pasar Modal",
-      "date": "Oktober 2026",
-      "readTime": "6 menit baca",
-      "badge": "Dataset Tersedia",
-      "summary": "Analisis inferensial terhadap 464 ribu SID di saham-saham likuid: Bagaimana rotasi dari akun nominee asing ke ritel domestik membentuk zona underwater yang persisten.",
+      "category": "Capital Markets",
+      "date": "October 2026",
+      "readTime": "6 min read",
+      "badge": "Dataset Available",
+      "summary": "An inferential analysis of 464 thousand single investor identifications in liquid stocks: how the rotation from foreign nominee accounts to domestic retail accounts forms persistent underwater zones.",
       "sparkline": [
         74,
         68,
@@ -324,13 +324,13 @@
       ]
     },
     {
-      "title": "Pemetaan Big Data Regulasi: Mengukur Disharmoni Regulasi di Indonesia",
+      "title": "Big Data Mapping of Regulation: Measuring Regulatory Disharmony in Indonesia",
       "slug": "disharmoni-regulasi-usaha",
-      "category": "Hukum & Tata Kelola",
+      "category": "Law and Governance",
       "date": "September 2026",
-      "readTime": "8 menit baca",
-      "badge": "Corpus MA & MK",
-      "summary": "Mengurai relasi antara 2.400+ teks putusan judicial review (MK & MA) dengan tumpang tindih dalam 34.000 korpus peraturan daerah dan sektoral pusat.",
+      "readTime": "8 min read",
+      "badge": "Supreme Court and Constitutional Court Corpus",
+      "summary": "Untangling the relations between more than 2,400 judicial review decision texts of the Constitutional Court and the Supreme Court and the overlaps within a corpus of 34,000 regional and central sectoral regulations.",
       "sparkline": [
         22,
         29,
@@ -340,13 +340,13 @@
       ]
     },
     {
-      "title": "Smart Money Flow: Mengapa Saham Defensif BUMN Menjadi Shelter Kuartal III",
+      "title": "Smart Money Flow: Why Defensive State Owned Stocks Became a Shelter in the Third Quarter",
       "slug": "smart-money-shelter-bumn",
-      "category": "Makroekonomi",
-      "date": "Agustus 2026",
-      "readTime": "5 menit baca",
-      "badge": "Data Flow KSEI",
-      "summary": "Membedah likuiditas perbankan dan rotasi institusional asing saat volatilitas pasar regional memuncak menjelang akhir tahun fiskal.",
+      "category": "Macroeconomics",
+      "date": "August 2026",
+      "readTime": "5 min read",
+      "badge": "KSEI Flow Data",
+      "summary": "Dissecting banking liquidity and foreign institutional rotation as regional market volatility peaked toward the end of the fiscal year.",
       "sparkline": [
         40,
         48,
@@ -357,76 +357,76 @@
     }
   ],
   "newsletter": {
-    "heading": "Mau saya kabari kalau ada yang baru?",
-    "sub": "Kalau ada proyek baru, fitur baru, atau riset baru, saya kirim ringkasannya langsung ke inbox kamu. Tidak sering-sering — hanya saat memang ada yang layak dibagikan.",
-    "cta": "Kabari Saya",
-    "microcopy": "Gratis. Berhenti langganan kapan saja."
+    "heading": "Would You Like Me to Keep You Posted?",
+    "sub": "Whenever there is a new project, a new feature, or a new piece of research, I will send a short summary to your inbox. Not very often, and only when there is something genuinely worth sharing.",
+    "cta": "Keep Me Posted",
+    "microcopy": "Free of charge. You may unsubscribe at any time."
   },
   "i18n": {
     "en": {
-      "lang": "id",
-      "htmlLang": "id",
-      "title": "avenia.id — Proyek-Proyek Adryan: Data, Media & Otomasi",
-      "description": "Halo, saya Adryan. Di halaman ini saya memamerkan proyek-proyek yang saya bangun dan jalankan sendiri: terminal data pasar modal, mesin redaksi AI Gapura Media, bot otomasi, sampai perkakas data publik. Semuanya live — silakan jelajahi.",
+      "lang": "en",
+      "htmlLang": "en",
+      "title": "avenia.id: Projects by Adryan across Data, Media, and Automation",
+      "description": "Allow me to introduce myself. I am Adryan, and this page showcases the projects I have built and continue to run myself: a capital market data terminal, the Gapura Media AI newsroom, automation bots, and public data tools. Everything is live, so please feel free to explore.",
       "nav": {
         "overview": "[01] OVERVIEW",
-        "values": "[02] PRINSIP",
-        "projects": "[03] PROYEK",
-        "telemetry": "[04] SOROTAN",
+        "values": "[02] PRINCIPLES",
+        "projects": "[03] PROJECTS",
+        "telemetry": "[04] SPOTLIGHT",
         "ownership": "[05] STRUCTURE",
-        "insights": "[06] CATATAN & RISET",
-        "cta": "Lihat Proyek Saya ↓"
+        "insights": "[06] NOTES AND RESEARCH",
+        "cta": "View My Projects ↓"
       },
       "hero": {
-        "badge": "7 PROYEK • 4 BIDANG • SEMUANYA LIVE",
-        "headlinePre": "Halo, saya Adryan.",
-        "headlineHighlight": "Ini semua proyek yang saya bangun.",
-        "sub": "Selamat datang di avenia.id — satu atap untuk semua yang saya kembangkan. Ada terminal data pasar modal, mesin redaksi AI yang menerbitkan berita sendiri setiap hari, bot Telegram, sampai perayap data hukum. Bidangnya beda-beda, tapi semuanya saya bangun, saya jalankan, dan saya rawat sendiri. Silakan berkeliling — semuanya live dan bisa kamu coba.",
-        "ctaPrimary": "Jelajahi Proyek Saya",
-        "ctaSecondary": "Andalan Saya: Terminal Avenia"
+        "badge": "7 PROJECTS • 4 FIELDS • ALL LIVE",
+        "headlinePre": "Hello, I am Adryan.",
+        "headlineHighlight": "These are all the projects I have built.",
+        "sub": "Welcome to avenia.id, one roof for everything I have developed. Inside you will find a capital market data terminal, an AI newsroom that publishes news on its own every day, a Telegram bot, and a legal data crawler. The fields differ, but all of them share one thing in common: I built them, I run them, and I maintain them myself. Please have a look around. Everything is live and open for you to try.",
+        "ctaPrimary": "Explore My Projects",
+        "ctaSecondary": "My Flagship: Terminal Avenia"
       },
       "bento": {
-        "heading": "Cara Saya Bekerja",
-        "sub": "Tiga hal yang selalu saya pegang setiap kali membangun sesuatu — apa pun bidang proyeknya."
+        "heading": "How I Work",
+        "sub": "Three things I hold to in everything I build, whatever the field of the project."
       },
       "telemetry": {
-        "kicker": "Di Balik Layar",
-        "heading": "Infrastruktur yang Menjaga Dirinya Sendiri",
-        "sub": "Server, tunnel, dan penjaga otomatis yang sama menopang semua proyek saya — jadi semuanya tetap hidup tanpa saya awasi terus."
+        "kicker": "Behind the Scenes",
+        "heading": "Infrastructure That Looks After Itself",
+        "sub": "The same servers, tunnels, and automatic guardians support all of my projects, so everything stays alive without constant supervision."
       },
       "projects": {
-        "kicker": "Proyek Saya",
-        "heading": "Proyek-Proyek yang Saya Bangun",
-        "sub": "Terminal data, mesin redaksi AI, bot otomasi, dan perkakas data publik — semuanya aktif beroperasi dan bisa kamu coba."
+        "kicker": "My Projects",
+        "heading": "The Projects I Have Built",
+        "sub": "A data terminal, an AI newsroom, automation bots, and public data tools. All of them are in active operation and open for you to try."
       },
       "insights": {
-        "kicker": "Catatan & Riset",
-        "heading": "Sesekali Saya Menulis Bedah Data",
-        "sub": "Kajian berbasis dataset resmi yang terbuka — silakan periksa dan audit sendiri."
+        "kicker": "Notes and Research",
+        "heading": "Occasionally, I Write Data Analyses",
+        "sub": "Studies based on open official datasets. Please feel free to examine and audit them yourself."
       },
       "footer": {
-        "tagline": "Semua proyek saya, dalam satu atap.",
-        "rights": "Dibangun dan dirawat oleh Adryan. Sebagian dataset disediakan terbuka untuk kepentingan riset & edukasi publik."
+        "tagline": "All of my projects, under one roof.",
+        "rights": "Built and maintained by Adryan. Selected datasets are provided openly for research and educational purposes."
       }
     }
   },
   "values": [
     {
       "num": "// VALUE_01",
-      "title": "Yang Dipamerkan, yang Asli",
-      "desc": "Semua proyek di halaman ini adalah sistem beneran yang sedang berjalan dan dipakai orang — bukan mockup, bukan tangkapan layar konsep. Klik saja dan buktikan sendiri.",
+      "title": "What Is Showcased Is Real",
+      "desc": "Every project on this page is a genuine system that is currently running and in use. Nothing here is a mockup or a concept screenshot. You are welcome to click through and verify that for yourself.",
       "icon": "shield"
     },
     {
       "num": "// VALUE_02",
-      "title": "Dibangun untuk Berjalan Sendiri",
-      "desc": "Saya merancang sistem yang menjaga dirinya sendiri: bot yang bangun lagi setelah server restart, tunnel yang pulih sendiri, redaksi yang terbit tanpa disentuh. Sekali saya bangun, ia bekerja terus.",
+      "title": "Built to Run on Their Own",
+      "desc": "I design systems that look after themselves: a bot that restarts after a server reboot, a tunnel that recovers on its own, and a newsroom that publishes without being touched. Once I build them, they keep working.",
       "icon": "database"
     },
     {
       "num": "// VALUE_03",
-      "title": "Terbuka untuk Diperiksa",
-      "desc": "Kode sumber, dataset, dan metodologi saya buka untuk publik. Kalau ada angka atau kesimpulan yang meragukan, kamu bisa menelusurinya sampai ke sumbernya sendiri.",
+      "title": "Open for Anyone to Inspect",
+      "desc": "I keep the source code, the datasets, and the methodology open to the public. If any figure or conclusion seems doubtful, you can trace it back to its source yourself.",
       "icon": "cpu"
     }
   ],

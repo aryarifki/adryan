@@ -1,35 +1,35 @@
 <header class="site-header" id="site-header">
   <div class="container header-container">
     <!-- Brand Identity (Avenia.id) -->
-    <a class="brand-logo-link" href="{{ base }}" aria-label="Avenia.id Halaman Utama">
+    <a class="brand-logo-link" href="{{ base }}" aria-label="Avenia.id Home Page">
       <img src="/assets/resources/investowl-logo-v2.png" alt="Avenia logo" class="brand-logo-img" width="44" height="44">
       <div class="brand-text">
         <span class="brand-name">avenia<span class="brand-accent">.id</span></span>
-        <span class="brand-tag">Proyek-Proyek Adryan</span>
+        <span class="brand-tag">Projects by Adryan</span>
       </div>
     </a>
 
     <!-- Desktop Technical Navigation -->
-    <nav class="desktop-nav" aria-label="Navigasi Utama">
+    <nav class="desktop-nav" aria-label="Main Navigation">
       <ul class="nav-menu">
         <li><a class="nav-link" href="/#overview">[01] OVERVIEW</a></li>
-        <li><a class="nav-link" href="/#values">[02] PRINSIP</a></li>
+        <li><a class="nav-link" href="/#values">[02] PRINCIPLES</a></li>
         <li><a class="nav-link" href="/#projects">[03] PROYEK</a></li>
-        <li><a class="nav-link" href="/#radar">[04] SOROTAN</a></li>
-        <li><a class="nav-link" href="/#insights">[05] CATATAN</a></li>
-        <li><a class="nav-link" href="/#dispatch">[06] KABAR</a></li>
+        <li><a class="nav-link" href="/#radar">[04] SPOTLIGHT</a></li>
+        <li><a class="nav-link" href="/#insights">[05] NOTES</a></li>
+        <li><a class="nav-link" href="/#dispatch">[06] NEWS</a></li>
       </ul>
     </nav>
 
     <!-- Header Right Actions: Live Launch CTA on desktop & Hamburger on mobile -->
     <div class="header-right">
-      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-header-action" aria-label="Buka Terminal Avenia (proyek andalan Adryan)">
+      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-header-action" aria-label="Open Terminal Avenia, the flagship project of Adryan">
         <span>Terminal Avenia</span>
         <span aria-hidden="true">&nearr;</span>
       </a>
 
       <!-- Hamburger Toggle Button (Mobile & Tablet) -->
-      <button type="button" class="mobile-toggle-btn" id="mobile-toggle-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav-drawer">
+      <button type="button" class="mobile-toggle-btn" id="mobile-toggle-btn" aria-label="Open the navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
         <span class="burger-bar" aria-hidden="true"></span>
         <span class="burger-bar" aria-hidden="true"></span>
         <span class="burger-bar" aria-hidden="true"></span>

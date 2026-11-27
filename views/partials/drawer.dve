@@ -1,13 +1,13 @@
 <!-- Mobile & Tablet Navigation Drawer (Rendered outside header to prevent backdrop-filter containment) -->
 <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
   <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" aria-hidden="true"></div>
-  <div class="mobile-nav-content" role="dialog" aria-modal="true" aria-label="Menu navigasi mobile">
+  <div class="mobile-nav-content" role="dialog" aria-modal="true" aria-label="Mobile navigation menu">
     <div class="mobile-nav-header">
       <div class="brand-logo-link">
         <img src="/assets/resources/investowl-logo-v2.png" alt="Avenia logo" class="brand-logo-img" width="40" height="40">
         <span class="mobile-brand-title">avenia<span class="brand-accent">.id</span></span>
       </div>
-      <button type="button" class="mobile-close-btn" id="mobile-close-btn" aria-label="Tutup menu navigasi">
+      <button type="button" class="mobile-close-btn" id="mobile-close-btn" aria-label="Close the navigation menu">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <line x1="18" y1="6" x2="6" y2="18"></line>
           <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -17,17 +17,17 @@
 
     <nav class="mobile-nav-links" aria-label="Menu Mobile Links">
       <a class="mobile-nav-link" href="/#overview"><span>[01] OVERVIEW</span><span aria-hidden="true">&rarr;</span></a>
-      <a class="mobile-nav-link" href="/#values"><span>[02] PRINSIP</span><span aria-hidden="true">&rarr;</span></a>
-      <a class="mobile-nav-link" href="/#projects"><span>[03] PROYEK &amp; REPO</span><span aria-hidden="true">&rarr;</span></a>
-      <a class="mobile-nav-link" href="/#radar"><span>[04] SOROTAN PROYEK</span><span aria-hidden="true">&rarr;</span></a>
-      <a class="mobile-nav-link" href="/#insights"><span>[05] CATATAN &amp; RISET</span><span aria-hidden="true">&rarr;</span></a>
-      <a class="mobile-nav-link" href="/#dispatch"><span>[06] KABAR TERBARU</span><span aria-hidden="true">&rarr;</span></a>
-      <a class="mobile-nav-link" href="/privacy/"><span>[07] KEBIJAKAN PRIVASI</span><span aria-hidden="true">&rarr;</span></a>
+      <a class="mobile-nav-link" href="/#values"><span>[02] PRINCIPLES</span><span aria-hidden="true">&rarr;</span></a>
+      <a class="mobile-nav-link" href="/#projects"><span>[03] PROJECTS AND REPOS</span><span aria-hidden="true">&rarr;</span></a>
+      <a class="mobile-nav-link" href="/#radar"><span>[04] PROJECT SPOTLIGHT</span><span aria-hidden="true">&rarr;</span></a>
+      <a class="mobile-nav-link" href="/#insights"><span>[05] NOTES AND RESEARCH</span><span aria-hidden="true">&rarr;</span></a>
+      <a class="mobile-nav-link" href="/#dispatch"><span>[06] LATEST NEWS</span><span aria-hidden="true">&rarr;</span></a>
+      <a class="mobile-nav-link" href="/privacy/"><span>[07] PRIVACY POLICY</span><span aria-hidden="true">&rarr;</span></a>
     </nav>
 
     <div class="mobile-nav-footer">
       <a class="btn-primary-full" href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer">
-        <span>Buka Terminal Avenia</span>
+        <span>Open Terminal Avenia</span>
         <span aria-hidden="true">&nearr;</span>
       </a>
       <a class="btn-secondary-full" href="https://github.com/aryarifki/aryarifki.github.io" target="_blank" rel="noopener noreferrer">

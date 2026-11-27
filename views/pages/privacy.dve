@@ -1,5 +1,5 @@
 {{< layouts/main.dve}}
-{{#block title}}Kebijakan Privasi (Privacy Policy) — {{ site.name }}{{/block}}
+{{#block title}}Privacy Policy | {{ site.name }}{{/block}}
 {{#block body}}
 
 <article class="privacy-page-wrapper" id="privacy-policy" aria-labelledby="privacy-heading">
@@ -7,9 +7,9 @@
     
     <!-- Breadcrumb & Back Navigation -->
     <nav class="legal-breadcrumb" aria-label="Breadcrumb">
-      <a href="/" class="breadcrumb-link">&larr; Kembali ke Beranda</a>
+      <a href="/" class="breadcrumb-link">&larr; Back to Home</a>
       <span class="breadcrumb-sep" aria-hidden="true">/</span>
-      <span class="breadcrumb-current" aria-current="page">Kebijakan Privasi</span>
+      <span class="breadcrumb-current" aria-current="page">Privacy Policy</span>
     </nav>
 
     <!-- Header Section -->
@@ -20,46 +20,46 @@
       </div>
 
       <h1 id="privacy-heading" class="legal-headline">
-        Kebijakan Privasi
+        Privacy Policy
       </h1>
       <p class="legal-subhead">
         Privacy Policy &bull; avenia.id
       </p>
 
       <p class="legal-lead">
-        Standar resmi perlindungan privasi pengunjung, transparansi pemrosesan telemetri sistem, serta komitmen tata kelola data di seluruh proyek dan layanan <strong>avenia.id</strong>.
+        The official standard for the protection of visitor privacy, transparency in system telemetry processing, and a commitment to data governance across all projects and services of <strong>avenia.id</strong>.
       </p>
 
       <!-- Document Metadata Bar -->
-      <div class="legal-meta-ribbon" aria-label="Informasi Dokumen Hukum">
+      <div class="legal-meta-ribbon" aria-label="Legal Document Information">
         <div class="meta-pill">
-          <span class="meta-label">Tanggal Efektif:</span>
+          <span class="meta-label">Effective Date:</span>
           <span class="meta-value mono">18 November 2026</span>
         </div>
         <div class="meta-pill">
-          <span class="meta-label">Versi:</span>
-          <span class="meta-value mono">v1.1 (Terbaru)</span>
+          <span class="meta-label">Version:</span>
+          <span class="meta-value mono">v1.1 (Latest)</span>
         </div>
         <div class="meta-pill">
-          <span class="meta-label">Yurisdiksi Utama:</span>
-          <span class="meta-value">Republik Indonesia (UU PDP No. 27/2022)</span>
+          <span class="meta-label">Primary Jurisdiction:</span>
+          <span class="meta-value">Republic of Indonesia (PDP Law No. 27 of 2022)</span>
         </div>
         <div class="meta-pill">
-          <span class="meta-label">Domain Layanan:</span>
+          <span class="meta-label">Service Domain:</span>
           <span class="meta-value mono">avenia.my.id</span>
         </div>
       </div>
     </header>
 
     <!-- Key Principles Ribbon (Bento-style summary cards) -->
-    <section class="legal-principles-grid" aria-label="Prinsip Utama Privasi Kami">
+    <section class="legal-principles-grid" aria-label="Our Key Privacy Principles">
       <div class="principle-card">
         <div class="principle-icon" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
         </div>
         <div class="principle-content">
-          <h2 class="principle-title">Nol Penjualan Data</h2>
-          <p class="principle-desc">Kami tidak pernah menjual, menyewakan, atau memperdagangkan data pribadi pengunjung ke pihak ketiga atau broker periklanan manapun.</p>
+          <h2 class="principle-title">Zero Data Sales</h2>
+          <p class="principle-desc">We never sell, rent, or trade the personal data of visitors to any third party or advertising broker.</p>
         </div>
       </div>
 
@@ -68,8 +68,8 @@
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
         </div>
         <div class="principle-content">
-          <h2 class="principle-title">Data Pasar Publik</h2>
-          <p class="principle-desc">Dataset emiten BEI dan mutasi KSEI yang dianalisis adalah data keterbukaan informasi publik resmi, bukan data privat individu.</p>
+          <h2 class="principle-title">Public Market Data</h2>
+          <p class="principle-desc">The IDX issuer datasets and KSEI mutation data that we analyze are official public information disclosures, not private individual data.</p>
         </div>
       </div>
 
@@ -78,8 +78,8 @@
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>
         </div>
         <div class="principle-content">
-          <h2 class="principle-title">Bebas Pelacak Invasif</h2>
-          <p class="principle-desc">Tanpa cookie iklan pihak ketiga, tanpa pixel pelacak lintas situs. Penyimpanan lokal hanya untuk preferensi antarmuka pengguna.</p>
+          <h2 class="principle-title">Free of Invasive Trackers</h2>
+          <p class="principle-desc">No advertising cookies from third parties and no tracking pixels across sites. Local storage is used only for user interface preferences.</p>
         </div>
       </div>
 
@@ -88,31 +88,31 @@
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
         </div>
         <div class="principle-content">
-          <h2 class="principle-title">Enkripsi Penuh (TLS)</h2>
-          <p class="principle-desc">Seluruh koneksi ke avenia.my.id dienkripsi secara end-to-end via HTTPS/TLS modern dan arsitektur statis edge yang aman.</p>
+          <h2 class="principle-title">Full Encryption (TLS)</h2>
+          <p class="principle-desc">Every connection to avenia.my.id is encrypted throughout via modern HTTPS and TLS, served from a secure static edge architecture.</p>
         </div>
       </div>
     </section>
 
     <!-- Table of Contents (Quick Navigation Box) -->
-    <nav class="legal-toc-card" aria-label="Daftar Isi Kebijakan Privasi">
+    <nav class="legal-toc-card" aria-label="Privacy Policy Table of Contents">
       <div class="toc-header">
         <span class="toc-icon" aria-hidden="true">&equiv;</span>
-        <span class="toc-heading">Daftar Isi Kebijakan Privasi</span>
+        <span class="toc-heading">Privacy Policy Contents</span>
       </div>
       <ol class="toc-list">
-        <li><a href="#section-1">[01] Pendahuluan &amp; Identitas Pengelola</a></li>
-        <li><a href="#section-2">[02] Ruang Lingkup Layanan</a></li>
-        <li><a href="#section-3">[03] Jenis Data yang Dikumpulkan &amp; Cara Pengumpulannya</a></li>
-        <li><a href="#section-4">[04] Tujuan &amp; Dasar Hukum Pemrosesan Data (UU PDP)</a></li>
-        <li><a href="#section-5">[05] Penggunaan Cookie &amp; Penyimpanan Lokal (Local Storage)</a></li>
-        <li><a href="#section-6">[06] Penyimpanan, Keamanan &amp; Retensi Data</a></li>
-        <li><a href="#section-7">[07] Penyedia Layanan Pihak Ketiga &amp; Infrastruktur</a></li>
-        <li><a href="#section-8">[08] Hak-Hak Anda sebagai Pemilik Data Pribadi</a></li>
-        <li><a href="#section-9">[09] Kebijakan Privasi Perlindungan Terhadap Anak</a></li>
-        <li><a href="#section-10">[10] Tautan ke Situs &amp; Layanan Eksternal</a></li>
-        <li><a href="#section-11">[11] Pembaruan &amp; Riwayat Perubahan Kebijakan</a></li>
-        <li><a href="#section-12">[12] Saluran Komunikasi &amp; Informasi Kontak</a></li>
+        <li><a href="#section-1">[01] Introduction and Identity of the Operator</a></li>
+        <li><a href="#section-2">[02] Scope of the Services</a></li>
+        <li><a href="#section-3">[03] Types of Data Collected and How They Are Collected</a></li>
+        <li><a href="#section-4">[04] Purposes and Legal Bases of Data Processing (PDP Law)</a></li>
+        <li><a href="#section-5">[05] Use of Cookies and Local Storage</a></li>
+        <li><a href="#section-6">[06] Data Storage, Security, and Retention</a></li>
+        <li><a href="#section-7">[07] Third Party Service Providers and Infrastructure</a></li>
+        <li><a href="#section-8">[08] Your Rights as a Personal Data Subject</a></li>
+        <li><a href="#section-9">[09] Privacy Policy for the Protection of Children</a></li>
+        <li><a href="#section-10">[10] Links to External Sites and Services</a></li>
+        <li><a href="#section-11">[11] Updates and the History of Changes to This Policy</a></li>
+        <li><a href="#section-12">[12] Communication Channels and Contact Information</a></li>
       </ol>
     </nav>
 
@@ -123,17 +123,17 @@
       <section class="legal-block" id="section-1" aria-labelledby="heading-s1">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[01]</span>
-          <h2 id="heading-s1" class="legal-sec-title">Pendahuluan &amp; Identitas Pengelola</h2>
+          <h2 id="heading-s1" class="legal-sec-title">Introduction and Identity of the Operator</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Selamat datang di <strong>avenia.id</strong> (dikelola melalui domain utama <code>https://avenia.my.id</code>). Kami menghargai hak privasi setiap individu yang mengunjungi situs web kami, berinteraksi dengan visualisasi data, membaca catatan dan riset, maupun memanfaatkan proyek-proyek digital kami.
+            Welcome to <strong>avenia.id</strong> (operated through the main domain <code>https://avenia.my.id</code>). We respect the privacy rights of every individual who visits our website, interacts with data visualizations, reads notes and research, or uses our digital projects.
           </p>
           <p>
-            Dokumen Kebijakan Privasi ini menjelaskan secara komprehensif dan transparan mengenai kebijakan kami dalam menghimpun, memproses, menyimpan, dan melindungi informasi pengunjung saat mengakses ekosistem <strong>avenia.id</strong>. Kebijakan ini disusun berdasarkan komitmen etika teknologi terbuka dan tunduk pada peraturan perundang-undangan yang berlaku di Republik Indonesia, khususnya <strong>Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)</strong>.
+            This Privacy Policy document explains, comprehensively and transparently, our policies for collecting, processing, storing, and protecting visitor information when accessing the <strong>avenia.id</strong> ecosystem. This policy is prepared on the basis of a commitment to open technology ethics and is subject to the laws and regulations in force in the Republic of Indonesia, in particular <strong>Law Number 27 of 2022 on Personal Data Protection (the PDP Law)</strong>.
           </p>
           <p>
-            Dengan mengakses dan menggunakan situs ini, Anda mengakui bahwa Anda telah membaca, memahami, dan menyetujui praktik penanganan data yang diuraikan dalam Kebijakan Privasi ini.
+            By accessing and using this site, you acknowledge that you have read, understood, and agreed to the data handling practices described in this Privacy Policy.
           </p>
         </div>
       </section>
@@ -142,17 +142,17 @@
       <section class="legal-block" id="section-2" aria-labelledby="heading-s2">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[02]</span>
-          <h2 id="heading-s2" class="legal-sec-title">Ruang Lingkup Layanan</h2>
+          <h2 id="heading-s2" class="legal-sec-title">Scope of the Services</h2>
         </div>
         <div class="legal-prose">
-          <p>Kebijakan Privasi ini berlaku untuk:</p>
+          <p>This Privacy Policy applies to:</p>
           <ul>
-            <li>Situs web utama: <code>https://avenia.my.id</code></li>
-            <li>Subdomain dan platform terkait, termasuk namun tidak terbatas pada Portal Terpadu Investowl &amp; Terminal Avenia (<code>https://terminal.avenia.my.id</code>), Gapura Media Engine (<code>https://gapuramedia.my.id</code>), dan O-Crawler Portal (<code>https://ocrawler.avenia.my.id</code>).</li>
-            <li>Layanan otomasi telemetri publik dan bot komunitas resmi (@theinvestowl_id, @avaworkers_bot).</li>
+            <li>The main website: <code>https://avenia.my.id</code></li>
+            <li>Related subdomains and platforms, including but not limited to the Investowl Portal and Terminal Avenia (<code>https://terminal.avenia.my.id</code>), the Gapura Media Engine (<code>https://gapuramedia.my.id</code>), and the O-Crawler Portal (<code>https://ocrawler.avenia.my.id</code>).</li>
+            <li>Public telemetry automation services and the official community bots (@theinvestowl_id, @avaworkers_bot).</li>
           </ul>
           <p>
-            Kebijakan ini tidak berlaku untuk situs web, layanan pihak ketiga, atau tautan eksternal yang berada di luar kendali langsung operasional Avenia.
+            This policy does not apply to websites, services of third parties, or external links that are beyond the direct operational control of Avenia.
           </p>
         </div>
       </section>
@@ -161,38 +161,38 @@
       <section class="legal-block" id="section-3" aria-labelledby="heading-s3">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[03]</span>
-          <h2 id="heading-s3" class="legal-sec-title">Jenis Data yang Dikumpulkan &amp; Cara Pengumpulannya</h2>
+          <h2 id="heading-s3" class="legal-sec-title">Types of Data Collected and How They Are Collected</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Kami menerapkan prinsip <em>data minimization</em> (pembatasan data), di mana kami hanya memproses data yang mutlak diperlukan untuk mengoperasikan platform:
+            We apply the principle of <em>data minimization</em>, under which we process only the data that is strictly necessary to operate the platform:
           </p>
 
-          <h3>A. Data Teknis &amp; Telemetri Akses (Dihimpun Otomatis)</h3>
+          <h3>A. Technical Data and Access Telemetry (Collected Automatically)</h3>
           <p>
-            Saat Anda memuat halaman situs ini, infrastruktur hosting kami (GitHub Pages dan penyedia jaringan edge) secara otomatis merekam catatan log teknis standar peramban, yang meliputi:
+            When you load a page of this site, our hosting infrastructure (GitHub Pages and edge network providers) automatically records standard technical browser log entries, which include:
           </p>
           <ul>
-            <li>Alamat Protokol Internet (IP Address) dalam format anonim/terpotong.</li>
-            <li>Informasi peramban web (User-Agent string, nama dan versi browser).</li>
-            <li>Sistem operasi perangkat (misal: Linux, Windows, macOS, Android, iOS).</li>
-            <li>Alamat URL halaman yang Anda minta beserta cap waktu (timestamp) akses.</li>
-            <li>Halaman perujuk (HTTP Referrer Header).</li>
+            <li>Internet Protocol (IP) addresses in anonymized or truncated form.</li>
+            <li>Web browser information (the User Agent string, and the name and version of the browser).</li>
+            <li>The operating system of the device (for example Linux, Windows, macOS, Android, or iOS).</li>
+            <li>The URL address of the page you requested, together with the timestamp of access.</li>
+            <li>The referring page (the HTTP Referrer header).</li>
           </ul>
 
-          <h3>B. Data Interaksi Sukarela (Diberikan oleh Pengguna)</h3>
+          <h3>B. Voluntary Interaction Data (Provided by Users)</h3>
           <p>
-            Jika Anda memutuskan untuk berinteraksi lebih lanjut dengan kami:
+            If you decide to interact further with us:
           </p>
           <ul>
-            <li><strong>Data Langganan Kabar:</strong> Alamat surel (email) yang Anda masukkan secara sukarela pada formulir kabar berkala untuk menerima kabar proyek dan ringkasan riset.</li>
-            <li><strong>Komunikasi Dukungan &amp; Masukan:</strong> Nama/alias, akun Telegram, atau pesan korespondensi yang Anda kirimkan ketika menghubungi tim pengembang atau bergabung dalam komunitas riset Telegram.</li>
+            <li><strong>Subscription Data:</strong> The email address that you voluntarily enter in the periodic news form to receive project news and research summaries.</li>
+            <li><strong>Support Communications and Feedback:</strong> A name or alias, a Telegram account, or correspondence messages that you send when you contact the development team or join the Telegram research community.</li>
           </ul>
 
           <div class="legal-callout">
-            <div class="callout-badge">PENEGASAN KHUSUS DATA PASAR MODAL</div>
+            <div class="callout-badge">IMPORTANT NOTE ON CAPITAL MARKET DATA</div>
             <p>
-              Seluruh dataset pasar modal yang ditampilkan di situs ini (termasuk emiten Bursa Efek Indonesia, mutasi kepemilikan saham harian KSEI di atas 5%, analisis Wyckoff, dan radar arus modal asing) adalah hasil kalkulasi matematis terhadap <strong>informasi publik resmi</strong> yang dirilis oleh regulator (BEI &amp; KSEI). Dataset tersebut <strong>bukan merupakan data pribadi perorangan</strong> dan tidak memuat informasi rahasia perbankan nasabah.
+              All capital market datasets displayed on this site (including issuers of the Indonesia Stock Exchange, daily KSEI share ownership mutations above 5 percent, Wyckoff analysis, and the foreign capital flow radar) are the result of mathematical calculations on <strong>official public information</strong> released by the regulators (IDX and KSEI). These datasets <strong>do not constitute the personal data of any individual</strong> and contain no confidential customer banking information.
             </p>
           </div>
         </div>
@@ -202,17 +202,17 @@
       <section class="legal-block" id="section-4" aria-labelledby="heading-s4">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[04]</span>
-          <h2 id="heading-s4" class="legal-sec-title">Tujuan &amp; Dasar Hukum Pemrosesan Data (UU PDP)</h2>
+          <h2 id="heading-s4" class="legal-sec-title">Purposes and Legal Bases of Data Processing (PDP Law)</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Berdasarkan Pasal 20 UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi, pemrosesan data oleh Avenia dilakukan berdasarkan persetujuan yang sah (consent) dan kepentingan yang sah (legitimate interests), dengan tujuan:
+            Pursuant to Article 20 of Law No. 27 of 2022 on Personal Data Protection, data processing by Avenia is carried out on the basis of valid consent and legitimate interests, for the following purposes:
           </p>
           <ol>
-            <li><strong>Penyajian Layanan Informasi:</strong> Menyampaikan layanan informasi, visualisasi data, dan otomasi dari proyek-proyek Avenia secara cepat, responsif, dan akurat.</li>
-            <li><strong>Keamanan Sistem &amp; Integritas Infrastruktur:</strong> Mendeteksi, menganalisis, dan memitigasi anomali lalu lintas, serangan siber (seperti DoS/DDoS), injeksi kode, atau eksploitasi perayapan (scraping) yang berlebihan.</li>
-            <li><strong>Pengiriman Publikasi Riset:</strong> Mengirimkan materi ulasan berkala kepada pengguna yang telah mendaftarkan alamat surel mereka secara sadar.</li>
-            <li><strong>Evaluasi &amp; Peningkatan Produk:</strong> Mengetahui tren performa teknis (Core Web Vitals) untuk mengoptimalkan pengalaman pengguna tanpa melacak profil individu secara invasif.</li>
+            <li><strong>Provision of Information Services:</strong> To deliver information services, data visualizations, and automation from the Avenia projects in a fast, responsive, and accurate manner.</li>
+            <li><strong>System Security and Infrastructure Integrity:</strong> To detect, analyze, and mitigate traffic anomalies, cyber attacks (such as DoS and DDoS), code injection, or excessive scraping exploitation.</li>
+            <li><strong>Delivery of Research Publications:</strong> To send periodic review materials to users who have consciously registered their email addresses.</li>
+            <li><strong>Product Evaluation and Improvement:</strong> To understand technical performance trends (Core Web Vitals) in order to optimize the user experience without invasively tracking individual profiles.</li>
           </ol>
         </div>
       </section>
@@ -221,18 +221,18 @@
       <section class="legal-block" id="section-5" aria-labelledby="heading-s5">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[05]</span>
-          <h2 id="heading-s5" class="legal-sec-title">Penggunaan Cookie &amp; Penyimpanan Lokal (Local Storage)</h2>
+          <h2 id="heading-s5" class="legal-sec-title">Use of Cookies and Local Storage</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Situs <strong>avenia.my.id</strong> dirancang dengan arsitektur statis yang menghargai privasi secara default (<em>privacy by design</em>):
+            The <strong>avenia.my.id</strong> site is designed with a static architecture that respects privacy by default (<em>privacy by design</em>):
           </p>
           <ul>
-            <li><strong>Tanpa Cookie Pihak Ketiga:</strong> Kami tidak menyematkan cookie pelacak periklanan pihak ketiga, cookie retargeting, atau cookie analitik profil dari jejaring sosial.</li>
-            <li><strong>Penyimpanan Lokal (Web LocalStorage):</strong> Kami hanya menggunakan mekanisme penyimpanan lokal peramban Anda untuk menyimpan status teknis sementara, seperti status penutupan laci navigasi mobile, filter tab proyek yang sedang aktif, atau preferensi kontras tinggi. Data ini sepenuhnya tersimpan di peramban Anda dan tidak dikirimkan ke server kami.</li>
+            <li><strong>No Cookies from Third Parties:</strong> We do not embed advertising tracking cookies from third parties, retargeting cookies, or profile analytics cookies from social networks.</li>
+            <li><strong>Local Storage (Web LocalStorage):</strong> We use the local storage mechanism of your browser only to store temporary technical states, such as the closed state of the mobile navigation drawer, the currently active project tab filter, or high contrast preferences. This data is stored entirely in your browser and is not transmitted to our servers.</li>
           </ul>
           <p>
-            Anda dapat menghapus atau menonaktifkan Local Storage kapan saja melalui pengaturan peramban web (browser settings) Anda tanpa memengaruhi fungsionalitas membaca konten riset utama.
+            You may delete or disable Local Storage at any time through your web browser settings without affecting your ability to read the main research content.
           </p>
         </div>
       </section>
@@ -241,16 +241,16 @@
       <section class="legal-block" id="section-6" aria-labelledby="heading-s6">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[06]</span>
-          <h2 id="heading-s6" class="legal-sec-title">Penyimpanan, Keamanan &amp; Retensi Data</h2>
+          <h2 id="heading-s6" class="legal-sec-title">Data Storage, Security, and Retention</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Kami menerapkan langkah-langkah keamanan teknis dan organisasional yang proporsional untuk melindungi setiap data dari akses yang tidak sah, pengungkapan tanpa izin, manipulasi, atau kehancuran:
+            We implement proportionate technical and organizational security measures to protect all data against unauthorized access, unauthorized disclosure, manipulation, or destruction:
           </p>
           <ul>
-            <li><strong>Enkripsi Transit:</strong> Seluruh komunikasi antara peramban Anda dan situs kami diwajibkan menggunakan enkripsi SSL/TLS (HTTPS) modern dengan sertifikat terverifikasi.</li>
-            <li><strong>Arsitektur Statis Terisolasi:</strong> Situs ini dikompilasi menjadi berkas statis (HTML/CSS/JS) murni tanpa basis data transaksi langsung yang dapat diakses publik, sehingga meminimalkan risiko kebocoran data.</li>
-            <li><strong>Retensi Data:</strong> Alamat surel pelanggan buletin disimpan hanya selama Anda memilih untuk tetap berlangganan. Anda dapat berhenti berlangganan kapan saja melalui tautan berhenti berlangganan atau dengan mengirimkan permohonan ke narahubung kami. Log server GitHub Pages disimpan sesuai dengan jadwal retensi standar penyedia infrastruktur untuk keperluan keamanan.</li>
+            <li><strong>Encryption in Transit:</strong> All communication between your browser and our site is required to use modern SSL and TLS encryption (HTTPS) with verified certificates.</li>
+            <li><strong>Isolated Static Architecture:</strong> This site is compiled into purely static files (HTML, CSS, and JS) without a transactional database that is directly accessible to the public, which minimizes the risk of data leakage.</li>
+            <li><strong>Data Retention:</strong> The email addresses of newsletter subscribers are stored only for as long as you choose to remain subscribed. You may unsubscribe at any time through the unsubscribe link or by sending a request to our contact. GitHub Pages server logs are stored in accordance with the standard retention schedule of the infrastructure provider for security purposes.</li>
           </ul>
         </div>
       </section>
@@ -259,19 +259,19 @@
       <section class="legal-block" id="section-7" aria-labelledby="heading-s7">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[07]</span>
-          <h2 id="heading-s7" class="legal-sec-title">Penyedia Layanan Pihak Ketiga &amp; Infrastruktur</h2>
+          <h2 id="heading-s7" class="legal-sec-title">Third Party Service Providers and Infrastructure</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Untuk memastikan keandalan operasional, situs kami didukung oleh mitra infrastruktur terpercaya yang memiliki standar keamanan industri tinggi:
+            To ensure operational reliability, our site is supported by trusted infrastructure partners that maintain high industry security standards:
           </p>
           <ul>
-            <li><strong>GitHub, Inc. (GitHub Pages):</strong> Menyediakan jaringan distribusi konten dan infrastruktur hosting berkas web statis. Kebijakan privasi GitHub berlaku untuk tingkat server hosting (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement &nearr;</a>).</li>
-            <li><strong>Google Fonts:</strong> Digunakan untuk menyajikan tipografi web berkualitas tinggi (Inter &amp; JetBrains Mono) secara efisien dan terenkripsi.</li>
-            <li><strong>Telegram FZ-LLC:</strong> Platform eksternal yang digunakan sebagai kanal komunitas terbuka (@theinvestowl_id) dan peladen telemetri bot (@avaworkers_bot).</li>
+            <li><strong>GitHub, Inc. (GitHub Pages):</strong> Provides the content distribution network and the hosting infrastructure for static web files. The GitHub privacy policy applies at the hosting server level (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement &nearr;</a>).</li>
+            <li><strong>Google Fonts:</strong> Used to serve high quality web typography (Inter and JetBrains Mono) efficiently and in encrypted form.</li>
+            <li><strong>Telegram FZ-LLC:</strong> An external platform used as an open community channel (@theinvestowl_id) and as the host of the telemetry bot (@avaworkers_bot).</li>
           </ul>
           <p>
-            Kami menegaskan kembali bahwa kami tidak membagikan, menjual, atau memperdagangkan data Anda kepada mitra periklanan atau pemasar pihak ketiga.
+            We reaffirm that we do not share, sell, or trade your data to advertising partners or to marketers of any third party.
           </p>
         </div>
       </section>
@@ -280,21 +280,21 @@
       <section class="legal-block" id="section-8" aria-labelledby="heading-s8">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[08]</span>
-          <h2 id="heading-s8" class="legal-sec-title">Hak-Hak Anda sebagai Pemilik Data Pribadi</h2>
+          <h2 id="heading-s8" class="legal-sec-title">Your Rights as a Personal Data Subject</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Sesuai dengan ketentuan Bab IV Undang-Undang Pelindungan Data Pribadi (UU PDP), Anda memiliki hak-hak fundamental berikut:
+            In accordance with Chapter IV of the Personal Data Protection Law (PDP Law), you hold the following fundamental rights:
           </p>
           <ol>
-            <li><strong>Hak atas Informasi:</strong> Mengetahui kejelasan identitas, dasar hukum, dan tujuan pemrosesan data pribadi Anda.</li>
-            <li><strong>Hak Akses &amp; Salinan:</strong> Meminta konfirmasi dan salinan data pribadi yang pernah Anda berikan kepada kami.</li>
-            <li><strong>Hak Pembaruan &amp; Koreksi:</strong> Meminta perbaikan data pribadi Anda jika terdapat kekeliruan atau ketidakakuratan.</li>
-            <li><strong>Hak Penghapusan (Right to Erasure):</strong> Meminta penghapusan alamat surel Anda dari daftar buletin atau rekaman komunikasi.</li>
-            <li><strong>Hak Penarikan Persetujuan:</strong> Menarik kembali persetujuan pemrosesan data pribadi yang sebelumnya telah Anda berikan kepada kami kapan saja.</li>
+            <li><strong>Right to Information:</strong> To know the identity, the legal basis, and the purposes of the processing of your personal data.</li>
+            <li><strong>Right of Access and Copies:</strong> To request confirmation and a copy of the personal data that you have provided to us.</li>
+            <li><strong>Right to Updating and Correction:</strong> To request the correction of your personal data if there is any error or inaccuracy.</li>
+            <li><strong>Right to Erasure:</strong> To request the deletion of your email address from the newsletter list or from communication records.</li>
+            <li><strong>Right to Withdraw Consent:</strong> To withdraw, at any time, the consent to the processing of personal data that you previously gave to us.</li>
           </ol>
           <p>
-            Untuk mengajukan permohonan pelaksanaan hak-hak tersebut di atas, silakan hubungi kami melalui saluran resmi yang tertera pada Bagian [12]. Kami akan memproses permohonan Anda selambat-lambatnya dalam waktu 3 x 24 jam kerja sesuai ketentuan yang berlaku.
+            To submit a request to exercise the rights above, please contact us through the official channels listed in Section [12]. We will process your request no later than 3 x 24 working hours, in accordance with the applicable provisions.
           </p>
         </div>
       </section>
@@ -303,14 +303,14 @@
       <section class="legal-block" id="section-9" aria-labelledby="heading-s9">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[09]</span>
-          <h2 id="heading-s9" class="legal-sec-title">Kebijakan Privasi Perlindungan Terhadap Anak</h2>
+          <h2 id="heading-s9" class="legal-sec-title">Privacy Policy for the Protection of Children</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Proyek dan layanan Avenia — termasuk riset kuantitatif dan intelijen pasar modal — ditujukan untuk masyarakat umum, termasuk investor, analis, dan peneliti, yang telah memiliki kecakapan hukum. Kami tidak secara sengaja menghimpun atau meminta data pribadi dari individu yang berusia di bawah 17 (tujuh belas) tahun atau di bawah batas kedewasaan menurut hukum yang berlaku di Indonesia.
+            The projects and services of Avenia, including quantitative research and capital market intelligence, are intended for the general public, including investors, analysts, and researchers, who possess legal capacity. We do not knowingly collect or request personal data from individuals under 17 (seventeen) years of age or under the age of majority under the laws in force in Indonesia.
           </p>
           <p>
-            Apabila Anda adalah orang tua atau wali dan mengetahui bahwa anak di bawah pengawasan Anda telah memberikan data pribadi kepada kami tanpa persetujuan Anda, mohon segera hubungi kami agar kami dapat menghapus data tersebut dari sistem kami.
+            If you are a parent or a guardian and you become aware that a child under your supervision has provided personal data to us without your consent, please contact us promptly so that we can remove that data from our systems.
           </p>
         </div>
       </section>
@@ -319,14 +319,14 @@
       <section class="legal-block" id="section-10" aria-labelledby="heading-s10">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[10]</span>
-          <h2 id="heading-s10" class="legal-sec-title">Tautan ke Situs &amp; Layanan Eksternal</h2>
+          <h2 id="heading-s10" class="legal-sec-title">Links to External Sites and Services</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Situs kami memuat tautan menuju situs web atau layanan eksternal independen, seperti repositori GitHub (<code>github.com</code>), portal Bursa Efek Indonesia (<code>idx.co.id</code>), Kustodian Sentral Efek Indonesia (<code>ksei.co.id</code>), maupun jejaring media sosial.
+            Our site contains links to independent external websites or services, such as GitHub repositories (<code>github.com</code>), the Indonesia Stock Exchange portal (<code>idx.co.id</code>), the Indonesian Central Securities Depository (<code>ksei.co.id</code>), and social media networks.
           </p>
           <p>
-            Kami tidak bertanggung jawab atas praktik privasi, syarat dan ketentuan, maupun konten dari situs eksternal tersebut. Kami sangat menganjurkan Anda untuk meninjau secara saksama kebijakan privasi masing-masing situs pihak ketiga yang Anda kunjungi.
+            We are not responsible for the privacy practices, the terms and conditions, or the content of those external sites. We strongly encourage you to review carefully the privacy policy of each third party site that you visit.
           </p>
         </div>
       </section>
@@ -335,14 +335,14 @@
       <section class="legal-block" id="section-11" aria-labelledby="heading-s11">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[11]</span>
-          <h2 id="heading-s11" class="legal-sec-title">Pembaruan &amp; Riwayat Perubahan Kebijakan</h2>
+          <h2 id="heading-s11" class="legal-sec-title">Updates and the History of Changes to This Policy</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Kami dapat memperbarui atau memodifikasi Kebijakan Privasi ini dari waktu ke waktu demi mencerminkan pembaruan fitur teknologi, peningkatan infrastruktur, atau penyesuaian terhadap regulasi perundang-undangan yang baru.
+            We may update or modify this Privacy Policy from time to time to reflect updates to technology features, improvements to infrastructure, or adjustments to new laws and regulations.
           </p>
           <p>
-            Setiap kali perubahan dilakukan, kami akan memperbarui tanggal "Tanggal Efektif" dan nomor versi di bagian atas dokumen ini. Perubahan yang bersifat material akan kami umumkan melalui notifikasi pada halaman muka situs atau melalui kanal buletin resmi. Anda disarankan untuk memeriksa halaman ini secara berkala.
+            Whenever a change is made, we will update the Effective Date and the version number at the top of this document. Material changes will be announced through a notification on the front page of the site or through the official newsletter channel. You are advised to review this page periodically.
           </p>
         </div>
       </section>
@@ -351,20 +351,20 @@
       <section class="legal-block" id="section-12" aria-labelledby="heading-s12">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[12]</span>
-          <h2 id="heading-s12" class="legal-sec-title">Saluran Komunikasi &amp; Informasi Kontak</h2>
+          <h2 id="heading-s12" class="legal-sec-title">Communication Channels and Contact Information</h2>
         </div>
         <div class="legal-prose">
           <p>
-            Jika Anda memiliki pertanyaan, saran, keluhan, atau permohonan pelaksanaan hak data pribadi sehubungan dengan Kebijakan Privasi ini, silakan menghubungi kami melalui saluran resmi berikut:
+            If you have any questions, suggestions, complaints, or requests to exercise personal data rights in connection with this Privacy Policy, please contact us through the following official channels:
           </p>
           <ul class="contact-methods-list">
             <li>
-              <strong>Repositori &amp; Issue Publik:</strong>
+              <strong>Repository and Public Issues:</strong>
               <a href="https://github.com/aryarifki/adryan" target="_blank" rel="noopener noreferrer">github.com/aryarifki/adryan &nearr;</a>
             </li>
             <li>
-              <strong>Komunitas Riset Telegram:</strong>
-              <a href="https://t.me/theinvestowl_id" target="_blank" rel="noopener noreferrer">@theinvestowl_id (Komunitas Investowl) &nearr;</a>
+              <strong>Telegram Research Community:</strong>
+              <a href="https://t.me/theinvestowl_id" target="_blank" rel="noopener noreferrer">@theinvestowl_id (Investowl Community) &nearr;</a>
             </li>
             <li>
               <strong>Platform Hub:</strong>
@@ -372,7 +372,7 @@
             </li>
           </ul>
           <p>
-            Kami berkomitmen untuk menanggapi setiap komunikasi secara bertanggung jawab, transparan, dan profesional.
+            We are committed to responding to every communication responsibly, transparently, and professionally.
           </p>
         </div>
       </section>
@@ -381,11 +381,11 @@
 
     <!-- Bottom Action Bar (Back to Home) -->
     <div class="legal-action-bar">
-      <a href="/" class="btn-primary" aria-label="Kembali ke Halaman Beranda Avenia">
-        <span>&larr; Kembali ke Beranda</span>
+      <a href="/" class="btn-primary" aria-label="Back to the Avenia Home Page">
+        <span>&larr; Back to Home</span>
       </a>
-      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link" aria-label="Buka Platform Investowl Live">
-        <span>Luncurkan Platform Investowl Live &nearr;</span>
+      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link" aria-label="Open the Investowl Platform Live">
+        <span>Launch the Investowl Platform Live &nearr;</span>
       </a>
     </div>
 

@@ -248,7 +248,7 @@
 
     function updateRadarCount(visible) {
       if (radarCount) {
-        radarCount.textContent = visible + '/' + radarRows.length + ' entitas';
+        radarCount.textContent = visible + '/' + radarRows.length + ' entities';
       }
       if (radarEmpty) {
         radarEmpty.hidden = visible !== 0;
