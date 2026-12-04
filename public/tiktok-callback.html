@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Authorization | Wealthnest Publisher</title>
+<style>
+  body { margin: 0; background: #F9EDE1; color: #1E1A17; font-family: Georgia, "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; text-align: center; }
+  h1 { font-size: 28px; margin: 0 0 12px; }
+  p { font-size: 16px; line-height: 1.7; }
+  code { display: block; margin: 24px auto; padding: 16px; background: #FFFFFF; border: 1px solid #D7C2B4; border-radius: 8px; font-size: 15px; word-break: break-all; max-width: 620px; }
+  .muted { color: #4E453F; }
+</style>
+</head>
+<body>
+<main>
+<h1>Wealthnest Publisher Authorization</h1>
+<p id="status">Reading the authorization result.</p>
+<code id="codebox" hidden></code>
+<p class="muted" id="hint" hidden>Copy the code above and send it to the owner assistant to complete the connection. The code is valid for a short time only.</p>
+<script>
+  var params = new URLSearchParams(window.location.search);
+  var code = params.get("code");
+  var error = params.get("error");
+  var status = document.getElementById("status");
+  var box = document.getElementById("codebox");
+  var hint = document.getElementById("hint");
+  if (code) {
+    status.textContent = "Authorization approved. Your authorization code is:";
+    box.textContent = code;
+    box.hidden = false;
+    hint.hidden = false;
+  } else if (error) {
+    status.textContent = "Authorization was not completed. TikTok returned the following message:";
+    box.textContent = error + " " + (params.get("error_description") || "");
+    box.hidden = false;
+  } else {
+    status.textContent = "This page is the return address for the Wealthnest Publisher authorization flow. There is nothing to do here without an authorization in progress.";
+  }
+</script>
+</main>
+</body>
+</html>
