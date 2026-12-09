@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Aplikasi &amp; Subdomain — avenia.my.id</title>
+  <meta name="description" content="Direktori statis aplikasi dan subdomain avenia.my.id (Terminal Avenia, LazyTrader, InvestOwl, Gapura Media, O-Crawler, OWLEXIA, n8n, Hamsa, Solo) lengkap dengan status koneksi dan halaman informasi gangguan DNS/Cloudflare.">
+  <meta name="theme-color" content="#070b14">
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: rgba(15, 23, 42, 0.88);
+      --surface-soft: rgba(30, 41, 59, 0.55);
+      --border: rgba(255, 255, 255, 0.1);
+      --border-amber: rgba(245, 158, 11, 0.35);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+      --amber: #f59e0b;
+      --emerald: #10b981;
+      --rose: #f43f5e;
+      --sky: #38bdf8;
+      --indigo: #818cf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(at 10% 10%, rgba(56, 189, 248, 0.09) 0px, transparent 48%),
+        radial-gradient(at 90% 15%, rgba(245, 158, 11, 0.08) 0px, transparent 45%),
+        radial-gradient(at 50% 90%, rgba(99, 102, 241, 0.09) 0px, transparent 50%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.5rem 1.15rem 3.5rem;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.85rem 1.1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 1.5rem;
+      backdrop-filter: blur(14px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: #070b14;
+      font-size: 1rem;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--subtle);
+    }
+
+    .topbar-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .clock-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: #67e8f9;
+      background: rgba(8, 145, 178, 0.14);
+      border: 1px solid rgba(103, 232, 249, 0.28);
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
+
+    .btn-amber {
+      background: var(--amber);
+      color: #0f172a;
+    }
+
+    .btn-amber:hover { background: #fbbf24; }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 2rem 1.5rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #38bdf8, #818cf8, #f59e0b, #10b981);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--sky);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.45rem, 3vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.65rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 78ch;
+      font-size: 0.96rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .summary-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.85rem;
+      margin-top: 1.4rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .summary-item {
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.75rem 0.9rem;
+    }
+
+    .summary-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .summary-lbl {
+      font-size: 0.76rem;
+      color: var(--subtle);
+    }
+
+    .offline-banner {
+      display: none;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid var(--border-amber);
+      border-left: 4px solid var(--amber);
+      border-radius: 16px;
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .offline-banner.visible { display: block; }
+
+    .offline-banner-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .offline-banner-title {
+      font-weight: 700;
+      color: #fde68a;
+      font-size: 1rem;
+    }
+
+    .offline-banner p {
+      font-size: 0.9rem;
+      color: #e2e8f0;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-btn {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.42rem 0.9rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: rgba(56, 189, 248, 0.16);
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .app-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .app-card:hover {
+      border-color: rgba(255, 255, 255, 0.22);
+      transform: translateY(-2px);
+    }
+
+    .app-card.hidden { display: none; }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .cat-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--indigo);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+    }
+
+    .status-checking { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; }
+    .status-checking .status-dot { background: #94a3b8; }
+
+    .status-online { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }
+    .status-online .status-dot { background: var(--emerald); }
+
+    .status-offline { background: rgba(244, 63, 94, 0.16); color: #fda4af; }
+    .status-offline .status-dot { background: var(--rose); }
+
+    .status-ssh { background: rgba(56, 189, 248, 0.14); color: #7dd3fc; }
+    .status-ssh .status-dot { background: var(--sky); }
+
+    .app-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0.35rem 0 0.25rem;
+    }
+
+    .host-line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: #7dd3fc;
+      word-break: break-all;
+      margin-bottom: 0.55rem;
+    }
+
+    .app-desc {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .card-footer {
+      display: flex;
+      gap: 0.55rem;
+      align-items: center;
+    }
+
+    .card-footer .btn {
+      flex: 1;
+      padding: 0.55rem 0.8rem;
+      font-size: 0.82rem;
+    }
+
+    .donation-panel {
+      background: var(--surface);
+      border: 1px solid var(--border-amber);
+      border-radius: 22px;
+      padding: 1.75rem 1.4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .donation-panel::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #f59e0b, #ee4d2d, #f7931a, #00aed6);
+    }
+
+    .mandated-copy {
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--amber);
+      border-radius: 14px;
+      padding: 1.15rem;
+      margin: 1rem 0 1.35rem;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+    }
+
+    .mandated-copy .greeting {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #fde68a;
+      margin-bottom: 0.35rem;
+    }
+
+    .mandated-copy p + p { margin-top: 0.55rem; }
+
+    .donation-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 680px) {
+      .donation-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .donate-card {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.1rem 0.95rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.7rem;
+    }
+
+    .logo-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      color: inherit;
+      width: 100%;
+    }
+
+    .app-logo-wrap {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      transition: transform 0.15s ease;
+    }
+
+    .logo-link:hover .app-logo-wrap { transform: scale(1.06); }
+    .logo-gopay { background: linear-gradient(135deg, #00aed6, #0088a8); }
+    .logo-shopee { background: linear-gradient(135deg, #f53d2d, #ff6633); }
+    .logo-btc { background: linear-gradient(135deg, #f7931a, #d97706); }
+
+    .app-name { font-size: 0.9rem; font-weight: 700; color: #ffffff; }
+    .app-open-hint { font-size: 0.74rem; color: #93c5fd; }
+
+    .donate-text-block {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 0.6rem;
+      font-size: 0.78rem;
+      word-break: break-all;
+    }
+
+    .donate-text-label {
+      display: block;
+      color: var(--subtle);
+      font-size: 0.72rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .donate-text-value {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 700;
+      color: #f8fafc;
+      user-select: all;
+    }
+
+    .copy-btn {
+      margin-top: 0.45rem;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 0.38rem 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover { background: rgba(255, 255, 255, 0.16); }
+
+    /* Modal DNS/Cloudflare Error */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(8px);
+      z-index: 40;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      width: 100%;
+      max-width: 640px;
+      background: #0f172a;
+      border: 1px solid var(--border-amber);
+      border-radius: 20px;
+      padding: 1.6rem 1.35rem;
+      position: relative;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 0.9rem;
+      right: 0.9rem;
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.3rem 0.65rem;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .modal-host-badge {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: #fda4af;
+      background: rgba(244, 63, 94, 0.14);
+      border: 1px solid rgba(244, 63, 94, 0.3);
+      padding: 0.25rem 0.65rem;
+      border-radius: 8px;
+      margin-bottom: 0.75rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #10b981;
+      color: #052e16;
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 60;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    footer {
+      margin-top: 2rem;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--subtle);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a href="https://avenia.my.id/" class="brand">
+        <span class="brand-mark">A</span>
+        <span>
+          <span class="brand-title">avenia.my.id</span>
+          <span class="brand-sub">Portal Ekosistem &amp; Subdomain Terdeploy</span>
+        </span>
+      </a>
+      <div class="topbar-right">
+        <span id="wib-clock" class="clock-pill">--:-- WIB</span>
+        <button type="button" class="btn btn-ghost" onclick="runHealthChecks()">Cek Status Ulang</button>
+        <a href="https://avenia.my.id/" class="btn btn-amber">Beranda Utama &nearr;</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-eyebrow">Direktori Statis &bull; Seluruh Subdomain Avenia</div>
+      <h1>Ekosistem avenia.my.id &amp; Seluruh Subdomain Aplikasi</h1>
+      <p>
+        Halaman statis ini menampilkan ringkasan proyek di <strong>avenia.my.id</strong> beserta seluruh subdomain aplikasi yang terdeploy (Terminal Avenia / LazyTrader, InvestOwl, Gapura Media, O-Crawler, OWLEXIA, n8n, Hamsa, dan lainnya). Jika terjadi error DNS atau Cloudflare Tunnel sedang offline, halaman akan menampilkan informasi jam operasional (~22:00 WIB) dan saluran donasi.
+      </p>
+      <div class="hero-actions">
+        <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn btn-amber" data-app-link="terminal.avenia.my.id">Buka Terminal Avenia / LazyTrader &nearr;</a>
+        <button type="button" class="btn btn-ghost" onclick="openOfflineModal('*.avenia.my.id')">Lihat Info Offline &amp; Donasi</button>
+      </div>
+
+      <div class="summary-bar">
+        <div class="summary-item">
+          <div class="summary-val" id="count-total">11</div>
+          <div class="summary-lbl">Total Host &amp; Subdomain</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-val" id="count-online">-</div>
+          <div class="summary-lbl">Terdeteksi Online</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-val" id="count-offline">-</div>
+          <div class="summary-lbl">Offline / Error DNS/CF</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-val">~22:00 WIB</div>
+          <div class="summary-lbl">Estimasi Jam Aktif Malam</div>
+        </div>
+      </div>
+    </section>
+
+    <div id="offline-banner" class="offline-banner" role="alert">
+      <div class="offline-banner-head">
+        <span class="offline-banner-title">Sebagian Subdomain Sedang Tidak Dapat Diakses (DNS / Cloudflare Error)</span>
+        <button type="button" class="btn btn-amber" onclick="openOfflineModal('*.avenia.my.id')">Baca Informasi Lengkap</button>
+      </div>
+      <p>Hai, maaf ya! saat ini aplikasi sedang tidak bisa diakses karena keterbatasan resource pemilik, Kamu bisa mencobanya lagi di jam-jam malam sekitar pukul <strong>22:00 WIB</strong>.</p>
+    </div>
+
+    <div class="filter-bar" role="tablist" aria-label="Filter kategori subdomain">
+      <button type="button" class="filter-btn active" data-filter="all">Semua (11)</button>
+      <button type="button" class="filter-btn" data-filter="quant">Pasar Modal &amp; Quant</button>
+      <button type="button" class="filter-btn" data-filter="legal">Legal AI &amp; Data</button>
+      <button type="button" class="filter-btn" data-filter="media">Media &amp; Otomasi</button>
+      <button type="button" class="filter-btn" data-filter="infra">Keamanan &amp; Infrastruktur</button>
+    </div>
+
+    <section id="subdomain-grid" class="grid" aria-label="Daftar subdomain avenia.my.id"></section>
+
+    <section id="donasi" class="donation-panel" aria-label="Informasi Keterbatasan Resource dan Donasi">
+      <h2>Informasi Akses &amp; Donasi Pengembangan</h2>
+      <div class="mandated-copy">
+        <p class="greeting">Hai, maaf ya!</p>
+        <p>saat ini aplikasi sedang tidak bisa diakses karena keterbatasan resource pemilik, Kamu bisa mencobanya lagi di jam-jam malam sekitar pukul <strong>22:00 WIB</strong>.</p>
+        <p>Kamu bisa berdonasi untuk membantu aplikasi ini agar bisa online 24 Jam dan pengembangan lebih lanjut melalui:</p>
+      </div>
+
+      <div class="donation-grid" id="donation-cards-main"></div>
+    </section>
+
+    <footer>
+      &copy; 2026 avenia.my.id &bull; Static Portal (GitHub Pages) &amp; Cloudflare Worker Error Fallback
+    </footer>
+  </div>
+
+  <!-- Modal Info Error DNS / Cloudflare -->
+  <div id="offline-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="closeOfflineModal()" aria-label="Tutup">&times;</button>
+      <div class="modal-host-badge" id="modal-host">*.avenia.my.id &bull; Gangguan DNS / Cloudflare</div>
+      <h2 id="modal-title">Aplikasi Sedang Tidak Bisa Diakses</h2>
+      <div class="mandated-copy">
+        <p class="greeting">Hai, maaf ya!</p>
+        <p>saat ini aplikasi sedang tidak bisa diakses karena keterbatasan resource pemilik, Kamu bisa mencobanya lagi di jam-jam malam sekitar pukul <strong>22:00 WIB</strong>.</p>
+        <p>Kamu bisa berdonasi untuk membantu aplikasi ini agar bisa online 24 Jam dan pengembangan lebih lanjut melalui:</p>
+      </div>
+      <div class="donation-grid" id="donation-cards-modal"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const APPS = [
+      {
+        name: "Avenia Portal Utama",
+        host: "avenia.my.id",
+        url: "https://avenia.my.id/",
+        category: "infra",
+        categoryLabel: "Portal & Riset Data",
+        desc: "Halaman utama avenia.my.id (GitHub Pages, aktif 24 jam): profil proyek, riset kuantitatif, dan dokumentasi ekosistem.",
+        httpCheck: true
+      },
+      {
+        name: "Terminal Avenia / LazyTrader",
+        host: "terminal.avenia.my.id",
+        url: "https://terminal.avenia.my.id/",
+        category: "quant",
+        categoryLabel: "Pasar Modal & Quant",
+        desc: "Platform fusion LazyTrader + Avenium Terminal (Port 8099) untuk analitik smart-money, bandarmologi, dan telemetri pasar BEI.",
+        httpCheck: true
+      },
+      {
+        name: "InvestOwl",
+        host: "investowl.avenia.my.id",
+        url: "https://investowl.avenia.my.id/",
+        category: "quant",
+        categoryLabel: "Pasar Modal & Quant",
+        desc: "Endpoint InvestOwl pada fusion server (Port 8099) untuk pelacakan aliran dana asing dan mutasi kepemilikan KSEI.",
+        httpCheck: true
+      },
+      {
+        name: "The InvestOwl Web & API",
+        host: "theinvestowl.avenia.my.id",
+        url: "https://theinvestowl.avenia.my.id/",
+        category: "quant",
+        categoryLabel: "Pasar Modal & Quant",
+        desc: "Aplikasi web Next.js + FastAPI backend (Port 3000 / 8000) dengan autentikasi dan API analitik pasar modal.",
+        httpCheck: true
+      },
+      {
+        name: "Gapura Media Engine",
+        host: "gapura.avenia.my.id",
+        url: "https://gapura.avenia.my.id/",
+        category: "media",
+        categoryLabel: "Media & Otomasi",
+        desc: "Platform otomasi ruang redaksi AI & rendering konten grafis untuk Homeless Media / @gapuramedia (Port 3005).",
+        httpCheck: true
+      },
+      {
+        name: "O-Crawler",
+        host: "ocrawler.avenia.my.id",
+        url: "https://ocrawler.avenia.my.id/",
+        category: "legal",
+        categoryLabel: "Legal AI & Data",
+        desc: "Engine ingestion regulasi hukum Indonesia (peraturan.go.id, Mahkamah Agung, Mahkamah Konstitusi) di Port 8080.",
+        httpCheck: true
+      },
+      {
+        name: "OWLEXIA Legal AI",
+        host: "owlexia.avenia.my.id",
+        url: "https://owlexia.avenia.my.id/",
+        category: "legal",
+        categoryLabel: "Legal AI & Data",
+        desc: "Agen kecerdasan hukum untuk penalaran perundang-undangan dan penelusuran yurisprudensi (Port 8000).",
+        httpCheck: true
+      },
+      {
+        name: "n8n Workflow Studio",
+        host: "n8n.avenia.my.id",
+        url: "https://n8n.avenia.my.id/",
+        category: "media",
+        categoryLabel: "Media & Otomasi",
+        desc: "Orkestrator otomasi workflow untuk pipeline media, notifikasi, dan integrasi layanan (Port 5678).",
+        httpCheck: true
+      },
+      {
+        name: "Hamsa Security Suite",
+        host: "hamsa.avenia.my.id",
+        url: "https://hamsa.avenia.my.id/",
+        category: "infra",
+        categoryLabel: "Keamanan & Infrastruktur",
+        desc: "Antarmuka web HackingTool GUI (Port 3104) beserta web terminal ttyd pada jalur /terminal (Port 3103).",
+        httpCheck: true
+      },
+      {
+        name: "ARTEX / Solo Pentest Console",
+        host: "solo.avenia.my.id",
+        url: "https://solo.avenia.my.id/",
+        category: "infra",
+        categoryLabel: "Keamanan & Infrastruktur",
+        desc: "Konsol pengujian keamanan Project Arya / ARTEX (Port 8787).",
+        httpCheck: true
+      },
+      {
+        name: "SSH Remote Console",
+        host: "ssh.avenia.my.id",
+        url: null,
+        category: "infra",
+        categoryLabel: "Keamanan & Infrastruktur",
+        desc: "Akses SSH jarak jauh melalui Cloudflare Zero Trust Tunnel (ssh://localhost:22 — bukan layanan HTTP browser).",
+        httpCheck: false
+      }
+    ];
+
+    const DONATION_HTML = `
+      <div class="donate-card">
+        <a class="logo-link" href="gojek://gopay/transfer?phone=087882725845" onclick="handleAppOpen('GoPay', '087882725845')" aria-label="Buka GoPay untuk donasi 087882725845">
+          <div class="app-logo-wrap logo-gopay">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="4" stroke="#ffffff" stroke-width="2"/>
+              <circle cx="15.5" cy="12" r="2.2" fill="#ffffff"/>
+              <path d="M2 9.5h20" stroke="#ffffff" stroke-width="1.8" stroke-opacity="0.75"/>
+            </svg>
+          </div>
+          <span class="app-name">GoPay</span>
+          <span class="app-open-hint">Klik logo buka aplikasi &rarr;</span>
+        </a>
+        <div class="donate-text-block">
+          <span class="donate-text-label">Gopay :</span>
+          <span class="donate-text-value">087882725845</span>
+          <button type="button" class="copy-btn" onclick="copyText('087882725845', 'Nomor GoPay')">Salin Nomor</button>
+        </div>
+      </div>
+
+      <div class="donate-card">
+        <a class="logo-link" href="shopeeid://" onclick="handleAppOpen('Shopee', '087882725845')" aria-label="Buka Shopee untuk donasi 087882725845">
+          <div class="app-logo-wrap logo-shopee">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 8h12l-1 12H7L6 8z" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+              <path d="M13.6 11.4c-.4-.3-1-.5-1.6-.5-1 0-1.7.5-1.7 1.2 0 .8.8 1.1 1.8 1.3 1.1.2 1.8.6 1.8 1.5 0 .9-.8 1.5-2 1.5-.8 0-1.5-.2-2-.6" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="app-name">Shopee / ShopeePay</span>
+          <span class="app-open-hint">Klik logo buka aplikasi &rarr;</span>
+        </a>
+        <div class="donate-text-block">
+          <span class="donate-text-label">Shopee :</span>
+          <span class="donate-text-value">087882725845</span>
+          <button type="button" class="copy-btn" onclick="copyText('087882725845', 'Nomor Shopee')">Salin Nomor</button>
+        </div>
+      </div>
+
+      <div class="donate-card">
+        <a class="logo-link" href="bitcoin:bc1qr05l6j47wzdcf35xdpf3jemjd35hhyamwhqp2d" onclick="handleAppOpen('Dompet Bitcoin', 'bc1qr05l6j47wzdcf35xdpf3jemjd35hhyamwhqp2d')" aria-label="Buka dompet Bitcoin untuk donasi">
+          <div class="app-logo-wrap logo-btc">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" stroke="#ffffff" stroke-width="1.9"/>
+              <path d="M9.5 7.5h3.3a2.1 2.1 0 0 1 0 4.2H9.5V7.5zm0 4.2h3.7a2.2 2.2 0 0 1 0 4.4H9.5v-4.4z" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M11 5.8v1.7M13.2 5.8v1.7M11 16.1v2.1M13.2 16.1v2.1" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="app-name">Bitcoin (BTC)</span>
+          <span class="app-open-hint">Klik logo buka dompet &rarr;</span>
+        </a>
+        <div class="donate-text-block">
+          <span class="donate-text-label">Alamat Bitcoin untuk menerima:</span>
+          <span class="donate-text-value">bc1qr05l6j47wzdcf35xdpf3jemjd35hhyamwhqp2d</span>
+          <button type="button" class="copy-btn" onclick="copyText('bc1qr05l6j47wzdcf35xdpf3jemjd35hhyamwhqp2d', 'Alamat Bitcoin')">Salin Alamat BTC</button>
+        </div>
+      </div>
+    `;
+
+    document.getElementById('donation-cards-main').innerHTML = DONATION_HTML;
+    document.getElementById('donation-cards-modal').innerHTML = DONATION_HTML;
+
+    const statusMap = new Map();
+
+    function renderGrid(filter = 'all') {
+      const grid = document.getElementById('subdomain-grid');
+      grid.innerHTML = '';
+      APPS.forEach((app, idx) => {
+        if (filter !== 'all' && app.category !== filter) return;
+        const st = statusMap.get(app.host) || (app.httpCheck ? 'checking' : 'ssh');
+        const pillClass =
+          st === 'online' ? 'status-online' :
+          st === 'offline' ? 'status-offline' :
+          st === 'ssh' ? 'status-ssh' : 'status-checking';
+        const pillText =
+          st === 'online' ? 'Online' :
+          st === 'offline' ? 'Offline / Error' :
+          st === 'ssh' ? 'Zero Trust SSH' : 'Mengecek...';
+
+        const card = document.createElement('article');
+        card.className = 'app-card';
+        card.dataset.host = app.host;
+        card.innerHTML = `
+          <div>
+            <div class="card-top">
+              <span class="cat-tag">${app.categoryLabel}</span>
+              <span class="status-pill ${pillClass}" id="status-${idx}">
+                <span class="status-dot"></span>
+                <span>${pillText}</span>
+              </span>
+            </div>
+            <h3 class="app-title">${app.name}</h3>
+            <div class="host-line">${app.host}</div>
+            <p class="app-desc">${app.desc}</p>
+          </div>
+          <div class="card-footer">
+            ${
+              app.url
+                ? `<a href="${app.url}" target="_blank" rel="noopener noreferrer" class="btn btn-amber" onclick="return handleLaunchClick(event, '${app.host}')">Buka Aplikasi &nearr;</a>`
+                : `<button type="button" class="btn btn-ghost" onclick="copyText('ssh ${app.host}', 'Perintah SSH')">Salin Host SSH</button>`
+            }
+            <button type="button" class="btn btn-ghost" onclick="openOfflineModal('${app.host}')">Info / Donasi</button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    let currentFilter = 'all';
+    document.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        renderGrid(currentFilter);
+      });
+    });
+
+    async function checkHost(app) {
+      if (!app.httpCheck || !app.url) {
+        statusMap.set(app.host, 'ssh');
+        return;
+      }
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 5000);
+      try {
+        await fetch(app.url, { mode: 'no-cors', cache: 'no-store', signal: ctrl.signal });
+        statusMap.set(app.host, 'online');
+      } catch (e) {
+        statusMap.set(app.host, 'offline');
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function runHealthChecks() {
+      APPS.forEach((a) => {
+        if (a.httpCheck) statusMap.set(a.host, 'checking');
+      });
+      renderGrid(currentFilter);
+
+      await Promise.all(APPS.map((a) => checkHost(a)));
+      renderGrid(currentFilter);
+
+      let onlineCount = 0;
+      let offlineCount = 0;
+      APPS.forEach((a) => {
+        const s = statusMap.get(a.host);
+        if (s === 'online') onlineCount++;
+        if (s === 'offline') offlineCount++;
+      });
+
+      document.getElementById('count-online').textContent = String(onlineCount);
+      document.getElementById('count-offline').textContent = String(offlineCount);
+
+      const banner = document.getElementById('offline-banner');
+      if (offlineCount > 0) {
+        banner.classList.add('visible');
+      } else {
+        banner.classList.remove('visible');
+      }
+    }
+
+    function handleLaunchClick(event, host) {
+      if (statusMap.get(host) === 'offline') {
+        event.preventDefault();
+        openOfflineModal(host);
+        return false;
+      }
+      return true;
+    }
+
+    function openOfflineModal(host) {
+      document.getElementById('modal-host').textContent = host + ' • Gangguan DNS / Cloudflare';
+      document.getElementById('offline-modal').classList.add('open');
+    }
+
+    function closeOfflineModal() {
+      document.getElementById('offline-modal').classList.remove('open');
+    }
+
+    document.getElementById('offline-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'offline-modal') closeOfflineModal();
+    });
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+    }
+
+    function copyText(value, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).then(() => {
+          showToast(label + ' disalin: ' + value);
+        }).catch(() => fallbackCopy(value, label));
+      } else {
+        fallbackCopy(value, label);
+      }
+    }
+
+    function fallbackCopy(value, label) {
+      const ta = document.createElement('textarea');
+      ta.value = value;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(label + ' disalin: ' + value);
+      } catch (e) {
+        showToast('Silakan salin manual: ' + value);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function handleAppOpen(appName, value) {
+      copyText(value, appName);
+    }
+
+    function updateWibClock() {
+      try {
+        const now = new Date();
+        const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+        const wib = new Date(utc + (3600000 * 7));
+        const h = String(wib.getHours()).padStart(2, '0');
+        const m = String(wib.getMinutes()).padStart(2, '0');
+        document.getElementById('wib-clock').textContent = h + ':' + m + ' WIB';
+      } catch (e) {}
+    }
+
+    updateWibClock();
+    setInterval(updateWibClock, 30000);
+    renderGrid('all');
+    runHealthChecks();
+
+    try {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('offline') === '1') {
+        openOfflineModal(params.get('host') || '*.avenia.my.id');
+      }
+    } catch (e) {}
+  </script>
+</body>
+</html>
