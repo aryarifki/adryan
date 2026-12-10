@@ -1,5 +1,10 @@
 # Avenia.id — Progressive Engagement Portfolio Platform
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Stack-CSS-1E293B?style=flat-square&logo=css&logoColor=white" alt="Primary Stack: CSS" />
+  <a href="https://avenia.my.id"><img src="https://img.shields.io/badge/Live-avenia.my.id-0F766E?style=flat-square" alt="Live: avenia.my.id" /></a>
+</p>
+
 Landing page portofolio personal & platform jurnalisme data independen untuk domain [avenia.my.id](https://avenia.my.id), dikompilasi statis dengan [DVE (Deserve View Engine)](https://github.com/NeaByteLab/DVE) dan dideploy ke GitHub Pages via GitHub Actions.
 
 Dirancang dengan prinsip **Progressive Engagement**:
@@ -9,7 +14,14 @@ Dirancang dengan prinsip **Progressive Engagement**:
 
 ---
 
-## 📁 Struktur Direktori
+## Table of Contents
+
+- [Struktur Direktori](#struktur-direktori)
+- [Perintah Operasional](#perintah-operasional)
+- [Panduan Menambah atau Mengganti Proyek](#panduan-menambah-atau-mengganti-proyek)
+- [Deploy ke GitHub Pages](#deploy-ke-github-pages)
+
+## Struktur Direktori
 
 ```
 adryan/
@@ -40,7 +52,7 @@ adryan/
 
 ---
 
-## 🚀 Perintah Operasional
+## Perintah Operasional
 
 ### 1. Instalasi Dependensi
 ```bash
@@ -62,7 +74,7 @@ Hasil kompilasi akan diletakkan di direktori `dist/` (termasuk `dist/index.html`
 
 ---
 
-## 🛠️ Panduan Menambah atau Mengganti Proyek
+## Panduan Menambah atau Mengganti Proyek
 
 Semua data proyek disimpan secara terstruktur di dalam file [`data/site.json`](file:///root/adryan/data/site.json) pada bagian array `"projects"`.
 
@@ -100,8 +112,18 @@ Setelah mengedit `data/site.json`, jalankan `npm run build` untuk menerapkan per
 
 ---
 
-## 🌐 Deploy ke GitHub Pages
+## Deploy ke GitHub Pages
 
 Deploy otomatis telah dikonfigurasi melalui GitHub Actions:
 1. Pastikan repo GitHub Anda diatur: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 2. Setiap commit yang di-push ke branch `main` akan memicu workflow build otomatis yang menjalankan `npm run build` dan mempublikasikan folder `dist/` ke domain `avenia.my.id`.
+
+---
+
+## License
+
+All rights reserved unless otherwise noted in this repository.
+
+---
+
+<p align="center">Maintained by <a href="https://github.com/aryarifki">Arya Rifki</a> · <a href="https://avenia.my.id">avenia.my.id</a></p>
