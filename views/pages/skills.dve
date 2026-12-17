@@ -1,0 +1,39 @@
+{{< layouts/main.dve}}
+{{#block title}}Skills — Koleksi Skills Video & OpenCode | {{ site.name }}{{/block}}
+{{#block body}}
+<section class="pf-hero"><div class="container">
+  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / Skills</nav>
+  <span class="pf-eyebrow">Koleksi Skills Agen</span>
+  <h1 class="pf-title">Skills yang bisa kamu pasang dan pakai.</h1>
+  <p class="pf-lead">Koleksi skills untuk produksi video dan skills OpenCode/Antigravity yang Adryan publikasikan di GitHub. Sebagian karya sendiri, sebagian kurasi dari sumber terbuka; atribusi tiap koleksi dinyatakan terang-terangan di kartunya, lengkap dengan cara install-nya.</p>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <div class="pf-grid">
+    {{#each skillsCollections as s~}}
+    <article class="pf-card pf-wide">
+      <span class="pf-niche">{{ s.category }}</span>
+      <h3>{{ s.name }}</h3>
+      <p>{{ s.desc }}</p>
+      <p><strong>Atribusi:</strong> {{ s.attribution }}</p>
+      <p><strong>Lisensi:</strong> {{ s.license }}</p>
+      <ol class="pf-steps">
+        {{#each s.steps as step~}}<li>{{ step }}</li>{{~/each}}
+      </ol>
+      <div class="pf-foot"><span>{{ s.repoUrl }}</span><a href="{{ s.repoUrl }}" target="_blank" rel="noopener noreferrer">Buka repo &nearr;</a></div>
+    </article>
+    {{~/each}}
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">Stack yang Dipakai</span>
+  <h2>Skills pihak ketiga di dapur produksi</h2>
+  <p>Selain koleksi di atas, produksi harian Adryan memakai skills terbuka karya orang lain, antara lain Matt Pocock Skills, GStack, Superpowers, BMAD Method, Ponytail, Taste Skills, Impeccable, Humanizer, dan Marketing Skills. Itu karya para pembuatnya masing-masing dan tidak diklaim di sini; tautan sumbernya ada di repo masing-masing di GitHub.</p>
+  <div class="pf-actions">
+    <a class="pf-btn ghost" href="/tools/">Lihat tools terbuka &rarr;</a>
+    <a class="pf-btn ghost" href="/vexy/">Lihat studio Vexy &rarr;</a>
+  </div>
+</div></section>
+{{/block}}
+{{/}}

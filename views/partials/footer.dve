@@ -25,7 +25,13 @@
           <li><a href="/#radar">[04] Project Spotlight</a></li>
           <li><a href="/#insights">[05] Notes and Research</a></li>
           <li><a href="/#dispatch">[06] Latest News</a></li>
-          <li><a href="/privacy/">[07] Privacy Policy &rarr;</a></li>
+          <li><a href="/proyek/">[07] Proyek & Portofolio &rarr;</a></li>
+          <li><a href="/vexy/">[08] Vexy — 6 Kanal Niche &rarr;</a></li>
+          <li><a href="/jaritangan-studio/">[09] jaritangan.studio &rarr;</a></li>
+          <li><a href="/skills/">[10] Skills &rarr;</a></li>
+          <li><a href="/tools/">[11] Tools &rarr;</a></li>
+          <li><a href="/tentang/">[12] Tentang &rarr;</a></li>
+          <li><a href="/privacy/">[13] Privacy Policy &rarr;</a></li>
         </ul>
       </div>
 
@@ -43,7 +49,7 @@
           </li>
           {{~/each}}
           <li>
-            <a class="footer-social-link" href="https://github.com/aryarifki/aryarifki.github.io" target="_blank" rel="noopener noreferrer" aria-label="Source Code of This Landing Page">
+            <a class="footer-social-link" href="https://github.com/aryarifki/adryan" target="_blank" rel="noopener noreferrer" aria-label="Source Code of This Landing Page">
               <span class="social-icon" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"></path><path d="M8 6l-6 6 6 6"></path></svg>
               </span>
@@ -70,7 +76,7 @@
       </div>
 
       <div class="footer-badges">
-        <a href="https://github.com/aryarifki/aryarifki.github.io" target="_blank" rel="noopener noreferrer" class="badge-pill" title="View the source code of this landing page on GitHub">
+        <a href="https://github.com/aryarifki/adryan" target="_blank" rel="noopener noreferrer" class="badge-pill" title="View the source code of this landing page on GitHub">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
           <span>Source Code Website</span>
           <span aria-hidden="true">&nearr;</span>

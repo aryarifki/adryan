@@ -1,0 +1,65 @@
+{{< layouts/main.dve}}
+{{#block title}}Proyek & Portofolio | {{ site.name }}{{/block}}
+{{#block body}}
+<section class="pf-hero"><div class="container">
+  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / Proyek</nav>
+  <span class="pf-eyebrow">Studi Kasus & Portofolio</span>
+  <h1 class="pf-title">Semua proyek, masing-masing punya halamannya sendiri.</h1>
+  <p class="pf-lead">Studio video, kanal edukasi, terminal data pasar, legal AI, newsroom otomatis, sampai tools terbuka. Setiap proyek di bawah ini punya halaman detail berisi penjelasan, aset, tautan resmi, dan cara menggunakannya.</p>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[01] Studio & Kanal</span>
+  <h2>Dua proyek video yang sedang berjalan</h2>
+  <div class="pf-grid">
+    <article class="pf-card">
+      <span class="pf-niche">Studio Animasi · 6 Kanal Niche</span>
+      <h3><a href="/vexy/">Vexy</a></h3>
+      <p>Studio animasi dan dokumenter video panjang dengan 62 gaya visual, menaungi enam kanal niche YouTube: Berkas Warga, Mesin Bantu, Meja Pikiran, Anatomi Pasar, Arsip Waktu, dan Pintu Sunyi.</p>
+      <div class="pf-foot"><span>6 kanal · video pertama tayang</span><a href="/vexy/">Lihat proyek &rarr;</a></div>
+    </article>
+    <article class="pf-card">
+      <img class="pf-logo" src="{{ jaritanganLogo }}" alt="Logo jaritangan.studio">
+      <span class="pf-niche">Kanal Psikologi Uang</span>
+      <h3><a href="/jaritangan-studio/">jaritangan.studio</a></h3>
+      <p>Kanal edukasi psikologi uang: membedah perilaku manusia di balik keputusan finansial dengan angka yang diverifikasi, dalam format maskot dan tipografi kinetik.</p>
+      <div class="pf-foot"><span>@jaritangan.studio</span><a href="/jaritangan-studio/">Lihat proyek &rarr;</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[02] Platform & Data</span>
+  <h2>Proyek platform yang live</h2>
+  <div class="pf-grid">
+    {{#each projects as p~}}
+    <article class="pf-card">
+      <span class="pf-niche">{{ p.tag }} // {{ p.year }}</span>
+      <h3><a href="/proyek/{{ p.slug }}/">{{ p.name }}</a></h3>
+      <p>{{ p.summary }}</p>
+      <div class="pf-foot"><span>{{ p.badge }}</span><a href="/proyek/{{ p.slug }}/">Lihat proyek &rarr;</a></div>
+    </article>
+    {{~/each}}
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[03] Terbuka untuk Dipakai</span>
+  <h2>Skills & tools publik</h2>
+  <div class="pf-grid">
+    <article class="pf-card">
+      <span class="pf-niche">Koleksi Skills Agen</span>
+      <h3><a href="/skills/">Skills</a></h3>
+      <p>Koleksi skills video dan skills OpenCode/Antigravity yang bisa kamu pasang dan pakai sendiri, lengkap dengan cara install dan atribusi sumbernya.</p>
+      <div class="pf-foot"><span>Video · OpenCode</span><a href="/skills/">Lihat koleksi &rarr;</a></div>
+    </article>
+    <article class="pf-card">
+      <span class="pf-niche">Tools Open Source</span>
+      <h3><a href="/tools/">Tools</a></h3>
+      <p>Tools dan suite produksi terbuka: studio video, newsroom, legal AI, crawler data hukum, sampai modul kernel Android.</p>
+      <div class="pf-foot"><span>GitHub · berlisensi terbuka</span><a href="/tools/">Lihat tools &rarr;</a></div>
+    </article>
+  </div>
+</div></section>
+{{/block}}
+{{/}}

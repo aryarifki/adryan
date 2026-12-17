@@ -1,0 +1,68 @@
+{{< layouts/main.dve}}
+{{#block title}}Vexy — Studio Animasi & 6 Kanal Niche | {{ site.name }}{{/block}}
+{{#block body}}
+<section class="pf-hero"><div class="container">
+  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / <a href="/proyek/">Proyek</a> / Vexy</nav>
+  <span class="pf-eyebrow">Studio Video · Animasi & Dokumenter</span>
+  <h1 class="pf-title">Vexy</h1>
+  <p class="pf-lead">Studio animasi dan dokumenter video panjang 16:9 dengan 62 gaya visual terkurasi dalam satu pipa render yang deterministik dan diawasi manusia. Dari studio ini lahir enam kanal niche YouTube, masing-masing dengan identitas, logo, dan pagar editorialnya sendiri.</p>
+  <div class="pf-meta">
+    <span class="pf-pill live">● 6 kanal tayang</span>
+    <span class="pf-pill">62 gaya visual</span>
+    <span class="pf-pill">HyperFrames</span>
+    <span class="pf-pill">Apache-2.0</span>
+  </div>
+  <div class="pf-actions">
+    <a class="pf-btn" href="https://github.com/aryarifki/Vexy" target="_blank" rel="noopener noreferrer">Repo Vexy &nearr;</a>
+    <a class="pf-btn ghost" href="https://github.com/aryarifki/Vexy-Skills" target="_blank" rel="noopener noreferrer">Vexy-Skills &nearr;</a>
+    <a class="pf-btn ghost" href="/skills/">Koleksi skills &rarr;</a>
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[01] Enam Kanal Niche</span>
+  <h2>Satu studio, enam rumah</h2>
+  <p>Keenam kanal sudah menayangkan video pertamanya pada Desember 2026. Pola terbitnya satu video panjang per minggu dengan Shorts di antaranya; narasi dan visual dibuat dengan bantuan AI dan diawasi manusia. Klik tiap kanal untuk halaman detailnya.</p>
+  <div class="pf-grid">
+    {{#each vexyChannels as c~}}
+    <article class="pf-card">
+      <img class="pf-logo" src="{{ c.logo }}" alt="Logo {{ c.name }}">
+      <span class="pf-niche">{{ c.niche }}</span>
+      <h3><a href="/vexy/{{ c.slug }}/">{{ c.name }}</a></h3>
+      <p>{{ c.desc }}</p>
+      <div class="pf-foot"><span>{{ c.handle }}</span><a href="/vexy/{{ c.slug }}/">Lihat kanal &rarr;</a></div>
+    </article>
+    {{~/each}}
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[02] Di Balik Layar</span>
+  <h2>Bagaimana Vexy bekerja</h2>
+  <p>62 gaya visualnya terbagi dalam empat keluarga teknis: Canvas 2D 16:9, Canvas 2D vertikal mode panggung, Three.js WebGL vertikal, dan komposit media/footage. Tiap gaya punya poster dan pratinjau MP4 di repo, dan semuanya dirender lewat pipa HyperFrames yang sama sehingga hasil akhirnya konsisten dan bisa dibangun ulang.</p>
+  <table class="pf-table">
+    <tr><th>Keluarga</th><th>Teknik</th><th>Jumlah gaya</th></tr>
+    <tr><td>K1</td><td>Canvas 2D 16:9</td><td>6</td></tr>
+    <tr><td>K2</td><td>Canvas 2D vertikal mode panggung</td><td>29</td></tr>
+    <tr><td>K3</td><td>Three.js WebGL vertikal</td><td>14</td></tr>
+    <tr><td>K4</td><td>Komposit media / footage</td><td>13</td></tr>
+  </table>
+  <p>Setiap kanal punya intro tenang resmi 8 detik sesudah hook mulai episode kedua, watermark logo kecil di kanan atas, dan musik yang digenerate per video agar nuansanya menyatu dengan isi. Video pertama yang sudah tayang tidak diubah.</p>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[03] Cara Menggunakan</span>
+  <h2>Pakai Vexy untuk videomu sendiri</h2>
+  <ol class="pf-steps">
+    <li>Clone repo studionya: <code>git clone https://github.com/aryarifki/Vexy</code> dan jelajahi etalase 62 gaya beserta pratinjau MP4-nya di README.</li>
+    <li>Ambil bahan gayanya dari Vexy-Skills: salin prompt gaya dari <code>prompts/styles/&lt;gaya&gt;/PROMPT.md</code>, tempel ke chat AI, ganti baris MY CONTENT dengan topik atau naskahmu.</li>
+    <li>Render dari dalam repo: masuk <code>studio/hf</code>, bangun komposisi gaya pilihanmu, render audio proseduralnya, lalu render videonya utuh atau per irisan.</li>
+  </ol>
+  <pre class="pf-code">cd studio/hf
+python3 bangun.py 05
+~/.local/bin/uv run --with playwright python audio.py 05
+python3 render.py 05 --start 0 --end 20.8 --keluar chunk-05-a.mp4</pre>
+  <p class="pf-note">Lisensi: kode Vexy berlisensi Apache-2.0. Bahan prompt dan skill di Vexy-Skills adalah kurasi dari pustaka Nafay 3D dengan atribusi yang dipertahankan; tooling dan dokumentasinya MIT. Logo dan identitas enam kanal adalah milik kanal masing-masing.</p>
+</div></section>
+{{/block}}
+{{/}}

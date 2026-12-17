@@ -1,0 +1,25 @@
+{{< layouts/main.dve}}
+{{#block title}}Tools — Tools Terbuka | {{ site.name }}{{/block}}
+{{#block body}}
+<section class="pf-hero"><div class="container">
+  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / Tools</nav>
+  <span class="pf-eyebrow">Tools Open Source</span>
+  <h1 class="pf-title">Tools terbuka, siap dipakai ulang.</h1>
+  <p class="pf-lead">Suite produksi video, newsroom otomatis, legal AI, crawler data hukum, referensi data pasar, sampai modul kernel Android. Semuanya publik di GitHub dengan lisensi terbuka dan panduan menjalankan di README masing-masing.</p>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <div class="pf-grid">
+    {{#each tools as t~}}
+    <article class="pf-card">
+      <span class="pf-niche">{{ t.category }} · {{ t.license }}</span>
+      <h3><a href="{{ t.repoUrl }}" target="_blank" rel="noopener noreferrer">{{ t.name }}</a></h3>
+      <p>{{ t.desc }}</p>
+      <p><strong>Cara pakai:</strong> {{ t.usage }}</p>
+      <div class="pf-foot"><span>GitHub</span><a href="{{ t.repoUrl }}" target="_blank" rel="noopener noreferrer">Buka repo &nearr;</a></div>
+    </article>
+    {{~/each}}
+  </div>
+</div></section>
+{{/block}}
+{{/}}

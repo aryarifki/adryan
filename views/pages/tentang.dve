@@ -1,0 +1,32 @@
+{{< layouts/main.dve}}
+{{#block title}}Tentang Adryan | {{ site.name }}{{/block}}
+{{#block body}}
+<section class="pf-hero"><div class="container">
+  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / Tentang</nav>
+  <span class="pf-eyebrow">Tentang</span>
+  <h1 class="pf-title">Halo, saya Adryan.</h1>
+  <p class="pf-lead">avenia.id adalah rumah semua proyek yang saya bangun sendiri: studio video dan kanal edukasi, terminal data pasar modal, legal AI, newsroom otomatis, dan tools terbuka. Minat saya data, hukum, pasar modal, psikologi, dan filsafat; keahlian saya data scraping, machine learning, hukum, dan trading pasar saham. Halaman ini memetakan bidang yang saya kerjakan dan bukti nyatanya.</p>
+  <div class="pf-actions">
+    <a class="pf-btn" href="/proyek/">Lihat semua proyek &rarr;</a>
+    <a class="pf-btn ghost" href="https://github.com/aryarifki" target="_blank" rel="noopener noreferrer">GitHub @aryarifki &nearr;</a>
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">Bidang Kerja</span>
+  <h2>Yang saya kerjakan</h2>
+  {{#each capabilities as cap~}}
+  <div class="pf-cap">
+    <div class="pf-cap-num">{{ cap.num }}</div>
+    <div>
+      <h3>{{ cap.name }}</h3>
+      <ul>
+        {{#each cap.points as point~}}<li>{{ point }}</li>{{~/each}}
+      </ul>
+      <div class="pf-tags">{{ cap.tags }}</div>
+    </div>
+  </div>
+  {{~/each}}
+</div></section>
+{{/block}}
+{{/}}

@@ -1,0 +1,51 @@
+{{< layouts/main.dve}}
+{{#block title}}{{ channel.name }} — Kanal Vexy | {{ site.name }}{{/block}}
+{{#block body}}
+<section class="pf-hero"><div class="container">
+  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / <a href="/vexy/">Vexy</a> / {{ channel.name }}</nav>
+  <img class="pf-logo" src="{{ channel.logo }}" alt="Logo {{ channel.name }}" width="120" height="120" style="border-radius:24px;margin-bottom:20px">
+  <span class="pf-eyebrow">{{ channel.niche }}</span>
+  <h1 class="pf-title">{{ channel.name }}</h1>
+  <p class="pf-lead">{{ channel.desc }}</p>
+  <div class="pf-meta">
+    <span class="pf-pill live">● {{ channel.status }}</span>
+    <span class="pf-pill">{{ channel.handle }}</span>
+    <span class="pf-pill">Bagian dari Vexy</span>
+  </div>
+  <div class="pf-actions">
+    <a class="pf-btn" href="{{ channel.channelUrl }}" target="_blank" rel="noopener noreferrer">Buka kanal YouTube &nearr;</a>
+    <a class="pf-btn ghost" href="{{ channel.firstVideoUrl }}" target="_blank" rel="noopener noreferrer">Tonton video pertama &nearr;</a>
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[01] Tentang Kanal Ini</span>
+  <h2>{{ channel.niche }}</h2>
+  <p>{{ channel.desc }}</p>
+  <p>{{ channel.note }}</p>
+  <p>{{ channel.name }} adalah satu dari enam kanal niche studio Vexy. Pola terbitnya satu video panjang per minggu dengan Shorts di antaranya; narasi dan visual dibuat dengan bantuan AI dan diawasi manusia, dengan intro resmi sesudah hook mulai episode kedua dan watermark logo di kanan atas.</p>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[02] Episode Pertama</span>
+  <h2>{{ channel.firstVideo }}</h2>
+  <p>Video perdana {{ channel.name }} sudah tayang publik di YouTube. Tonton langsung di kanal resminya:</p>
+  <div class="pf-actions">
+    <a class="pf-btn" href="{{ channel.firstVideoUrl }}" target="_blank" rel="noopener noreferrer">Tonton di YouTube &nearr;</a>
+    <a class="pf-btn ghost" href="/vexy/">Lihat lima kanal Vexy lainnya &rarr;</a>
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[03] Detail</span>
+  <h2>Ringkasan</h2>
+  <table class="pf-table">
+    <tr><th>Kanal</th><td>{{ channel.name }}</td></tr>
+    <tr><th>Niche</th><td>{{ channel.niche }}</td></tr>
+    <tr><th>Handle YouTube</th><td><a href="{{ channel.channelUrl }}" target="_blank" rel="noopener noreferrer">{{ channel.handle }}</a></td></tr>
+    <tr><th>Status</th><td>{{ channel.status }}</td></tr>
+    <tr><th>Studio</th><td><a href="/vexy/">Vexy</a> · <a href="https://github.com/aryarifki/Vexy" target="_blank" rel="noopener noreferrer">github.com/aryarifki/Vexy</a></td></tr>
+  </table>
+</div></section>
+{{/block}}
+{{/}}

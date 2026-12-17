@@ -1,0 +1,71 @@
+{{< layouts/main.dve}}
+{{#block title}}jaritangan.studio — Psikologi Uang | {{ site.name }}{{/block}}
+{{#block body}}
+<section class="pf-hero"><div class="container">
+  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / <a href="/proyek/">Proyek</a> / jaritangan.studio</nav>
+  <span class="pf-eyebrow">Kanal Edukasi · Psikologi Uang</span>
+  <h1 class="pf-title">jaritangan.studio</h1>
+  <p class="pf-lead">Kanal edukasi psikologi uang yang membedah perilaku manusia di balik keputusan finansial: kenapa cicilan kecil terasa murah, kenapa harga barang lebih jujur dihitung dalam jam kerja, dan kenapa rasa takut kehilangan sering mengalahkan keinginan untuk kaya. Setiap video vertikal pendek menjelaskan satu gagasan dengan angka yang diverifikasi dan visual yang tetap dapat dipahami tanpa suara.</p>
+  <div class="pf-meta">
+    <span class="pf-pill live">● Tayang</span>
+    <span class="pf-pill">@jaritangan.studio</span>
+    <span class="pf-pill">Konten edukasi, bukan nasihat keuangan</span>
+  </div>
+  <div class="pf-actions">
+    <a class="pf-btn" href="https://www.instagram.com/jaritangan.studio" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a>
+    <a class="pf-btn ghost" href="https://www.youtube.com/@jaritangan.studio" target="_blank" rel="noopener noreferrer">YouTube &nearr;</a>
+    <a class="pf-btn ghost" href="https://www.facebook.com/jaritangan.studio" target="_blank" rel="noopener noreferrer">Facebook &nearr;</a>
+    <a class="pf-btn ghost" href="https://github.com/aryarifki/Wealthnestidn" target="_blank" rel="noopener noreferrer">Repo produksi &nearr;</a>
+  </div>
+  <img class="pf-banner" src="{{ jaritanganLockup }}" alt="Logo jaritangan.studio: sidik jari dalam blok putih di latar hitam">
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[01] Dua Format Resmi</span>
+  <h2>Maskot dan Kinetik</h2>
+  <div class="pf-grid">
+    <article class="pf-card">
+      <span class="pf-niche">Format 1</span>
+      <h3>Maskot</h3>
+      <p>Motion graphics dan data di atas latar abstrak tenang, ditemani burung hantu profesor 2D yang muncul selektif. Di dalamnya ada Jejak Tape, segmen detektif yang membaca data arus broker apa adanya, tanpa sinyal beli/jual dan tanpa ramalan harga.</p>
+    </article>
+    <article class="pf-card">
+      <span class="pf-niche">Format 2</span>
+      <h3>Kinetik</h3>
+      <p>Dokumenter tipografi kinetik tanpa maskot dan tanpa caption terpisah. Narasi itu sendiri menjadi tipografi besar di tengah layar, dibangun kata demi kata bersama diagram terprogram dan foto hitam-putih berkredit.</p>
+    </article>
+    <article class="pf-card">
+      <span class="pf-niche">Seri yang Disiapkan</span>
+      <h3>Kaya Tapi Bohong</h3>
+      <p>Seri di dalam jaritangan.studio yang membedah gaya hidup terlihat kaya padahal ditopang cicilan, paylater, dan kebutuhan status, dengan angka dan tanpa menertawakan orang yang sedang kesulitan uang.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[02] Sistem Produksi Terbuka</span>
+  <h2>Produksi ditulis sebagai kode</h2>
+  <p>Sistem produksinya terbuka di repo publik Wealthnestidn, dibangun sejak era nama lama kanal ini: buku aturan brand, kit komponen Remotion, skrip suara, storyboard, dan 25 gerbang kualitas yang harus dilewati setiap video. Narasi disintesis, timing berasal dari pengenalan suara atas audio final, dan setiap elemen visual adalah komponen React, sehingga satu video dapat dibangun ulang persis dari clone segar.</p>
+  <ol class="pf-steps">
+    <li>Clone repo: <code>git clone https://github.com/aryarifki/Wealthnestidn</code></li>
+    <li>Baca urutan aturannya: <code>BRAND.md</code>, lalu <code>video/KIT.md</code>, lalu skill audit naskah dan ilustrasi dinamis di folder <code>skills/</code>.</li>
+    <li>Siapkan prasyarat: Node.js, FFmpeg, Python 3, dan kunci Gemini API milikmu sendiri untuk narasi.</li>
+    <li>Dari folder <code>video/</code>: <code>npm install</code>, <code>npm run studio</code> untuk pratinjau, <code>npm run render</code> untuk render.</li>
+    <li>Jalankan 25 gerbang kualitas dari <code>video/KIT.md</code>, termasuk uji tanpa suara, sebelum menerbitkan.</li>
+  </ol>
+  <p class="pf-note">Kode repo berlisensi Apache-2.0. Logo dan konten editorial tetap milik kanal: siapa pun yang mengkloningnya harus menggantinya dengan logo, naskah, dan kontennya sendiri.</p>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[03] Detail</span>
+  <h2>Kanal resmi</h2>
+  <table class="pf-table">
+    <tr><th>Instagram</th><td><a href="https://www.instagram.com/jaritangan.studio" target="_blank" rel="noopener noreferrer">@jaritangan.studio</a> — jaritangan.studio | Psikologi Uang</td></tr>
+    <tr><th>YouTube</th><td><a href="https://www.youtube.com/@jaritangan.studio" target="_blank" rel="noopener noreferrer">@jaritangan.studio</a></td></tr>
+    <tr><th>Facebook</th><td><a href="https://www.facebook.com/jaritangan.studio" target="_blank" rel="noopener noreferrer">facebook.com/jaritangan.studio</a></td></tr>
+    <tr><th>TikTok</th><td>@wealthnestidn (username lama, belum berganti)</td></tr>
+    <tr><th>Repo produksi</th><td><a href="https://github.com/aryarifki/Wealthnestidn" target="_blank" rel="noopener noreferrer">github.com/aryarifki/Wealthnestidn</a></td></tr>
+  </table>
+</div></section>
+{{/block}}
+{{/}}

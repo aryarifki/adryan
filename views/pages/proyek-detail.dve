@@ -1,0 +1,53 @@
+{{< layouts/main.dve}}
+{{#block title}}{{ project.name }} | {{ site.name }}{{/block}}
+{{#block body}}
+<section class="pf-hero"><div class="container">
+  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / <a href="/proyek/">Proyek</a> / {{ project.name }}</nav>
+  <span class="pf-eyebrow">{{ project.tag }} // {{ project.year }}</span>
+  <h1 class="pf-title">{{ project.name }}</h1>
+  <p class="pf-lead">{{ project.summary }}</p>
+  <div class="pf-meta">
+    <span class="pf-pill">{{ project.badge }}</span>
+    {{#if project.isDeployed}}<span class="pf-pill live">● LIVE</span>{{else}}<span class="pf-pill">SOURCE CODE</span>{{/if}}
+    {{#each project.stack as s~}}<span class="pf-pill">{{ s }}</span>{{~/each}}
+  </div>
+  <div class="pf-actions">
+    {{#if project.liveUrl}}<a class="pf-btn" href="{{ project.liveUrl }}" target="_blank" rel="noopener noreferrer">Buka versi live &nearr;</a>{{/if}}
+    {{#if project.repoUrl}}<a class="pf-btn ghost" href="{{ project.repoUrl }}" target="_blank" rel="noopener noreferrer">Repo GitHub &nearr;</a>{{/if}}
+    {{#if project.communityUrl}}<a class="pf-btn ghost" href="{{ project.communityUrl }}" target="_blank" rel="noopener noreferrer">Komunitas &nearr;</a>{{/if}}
+  </div>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[01] Tentang Proyek Ini</span>
+  <h2>Apa yang dibangun</h2>
+  <p>{{ project.summary }}</p>
+  <p>Proyek ini dibangun dan dijalankan sendiri oleh Adryan sebagai bagian dari ekosistem avenia.id. Halaman ini adalah pintu masuk resminya: versi live dan kode sumbernya tertaut di atas, dan dokumentasi teknis lengkapnya tinggal di repo.</p>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[02] Cara Menggunakan</span>
+  <h2>Mulai dari sini</h2>
+  <ol class="pf-steps">
+    {{#if project.liveUrl}}<li>Buka versi live-nya di <a href="{{ project.liveUrl }}" target="_blank" rel="noopener noreferrer">{{ project.liveUrl }}</a> dan coba langsung dari browser, tanpa install apa pun.</li>{{/if}}
+    {{#if project.repoUrl}}<li>Untuk menjalankan atau mempelajari sendiri, clone repo-nya: <code>git clone {{ project.repoUrl }}</code> lalu ikuti README di dalam repo untuk prasyarat dan perintah menjalankannya.</li>{{/if}}
+    <li>Stack yang dipakai: {{#each project.stack as s~}}{{ s }} · {{~/each}}siapkan runtime-nya sesuai README sebelum menjalankan.</li>
+    {{#if project.communityUrl}}<li>Pertanyaan dan diskusi pengguna ada di komunitas resminya yang tertaut di atas.</li>{{/if}}
+  </ol>
+</div></section>
+
+<section class="pf-section"><div class="container">
+  <span class="pf-eyebrow">[03] Detail</span>
+  <h2>Ringkasan</h2>
+  <table class="pf-table">
+    <tr><th>Nama</th><td>{{ project.name }}</td></tr>
+    <tr><th>Bidang</th><td>{{ project.tag }}</td></tr>
+    <tr><th>Tahun</th><td>{{ project.year }}</td></tr>
+    <tr><th>Status</th><td>{{#if project.isDeployed}}Live dan bisa dicoba publik{{else}}Kode sumber terbuka di GitHub{{/if}}</td></tr>
+    {{#if project.liveUrl}}<tr><th>URL live</th><td><a href="{{ project.liveUrl }}" target="_blank" rel="noopener noreferrer">{{ project.liveUrl }}</a></td></tr>{{/if}}
+    {{#if project.repoUrl}}<tr><th>Repo</th><td><a href="{{ project.repoUrl }}" target="_blank" rel="noopener noreferrer">{{ project.repoUrl }}</a></td></tr>{{/if}}
+  </table>
+  <p><a href="/proyek/">&larr; Kembali ke semua proyek</a></p>
+</div></section>
+{{/block}}
+{{/}}

@@ -12,12 +12,12 @@
     <!-- Desktop Technical Navigation -->
     <nav class="desktop-nav" aria-label="Main Navigation">
       <ul class="nav-menu">
-        <li><a class="nav-link" href="/#overview">[01] OVERVIEW</a></li>
-        <li><a class="nav-link" href="/#values">[02] PRINCIPLES</a></li>
-        <li><a class="nav-link" href="/#projects">[03] PROYEK</a></li>
-        <li><a class="nav-link" href="/#radar">[04] SPOTLIGHT</a></li>
-        <li><a class="nav-link" href="/#insights">[05] NOTES</a></li>
-        <li><a class="nav-link" href="/#dispatch">[06] NEWS</a></li>
+        <li><a class="nav-link" href="/proyek/">PROYEK</a></li>
+        <li><a class="nav-link" href="/vexy/">VEXY</a></li>
+        <li><a class="nav-link" href="/jaritangan-studio/">JARITANGAN</a></li>
+        <li><a class="nav-link" href="/skills/">SKILLS</a></li>
+        <li><a class="nav-link" href="/tools/">TOOLS</a></li>
+        <li><a class="nav-link" href="/tentang/">TENTANG</a></li>
       </ul>
     </nav>
 
