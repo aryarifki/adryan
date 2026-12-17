@@ -65,6 +65,8 @@ export function build({ quiet = false } = {}) {
     capabilities: portfolio.capabilities,
     jaritanganLogo: portfolio.jaritanganLogo,
     jaritanganLockup: portfolio.jaritanganLockup,
+    heroIllustration: portfolio.heroIllustration,
+    radarIllustration: portfolio.radarIllustration,
     lang: 'id',
     base: '/'
   }

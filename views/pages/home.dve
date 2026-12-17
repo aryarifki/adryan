@@ -7,7 +7,6 @@
      ══════════════════════════════════════════════════════════════════════ --}}
 <section class="hero-section" id="overview" aria-labelledby="hero-title">
   <div class="container">
-    <p class="hero-status reveal"><span class="hero-status-dot" aria-hidden="true"></span> Studio dan kanal berjalan &middot; dibangun dan dioperasikan sendiri</p>
 
     <h1 id="hero-title" class="hero-headline reveal">
       Saya membangun <span class="headline-accent">studio video, kanal, data,</span> dan tools yang terbuka untuk dipakai siapa pun.
@@ -72,56 +71,9 @@
       </div>
     </div>
 
-    <!-- Terminal radar: kartu visual khas avenia -->
-    <div class="hero-visual-card reveal" aria-label="A collage of three of Adryan’s projects: Terminal Avenia, Gapura Media, and Avenia Workers">
-      <div class="telemetry-header-bar">
-        <div class="terminal-dots" aria-hidden="true">
-          <div class="terminal-dot"></div>
-          <div class="terminal-dot"></div>
-          <div class="terminal-dot"></div>
-        </div>
-        <span class="mono">AVENIA_PROJECTS.LIVE</span>
-        <span class="telemetry-live mono">LIVE_STREAM</span>
-      </div>
-
-      <div class="hero-img-container">
-        <div class="hero-collage">
-          <div class="collage-panel collage-main">
-            <img src="/assets/resources/hero-foreign-flow.svg" alt="A screenshot of Terminal Avenia: a BBCA candlestick chart and the cumulative foreign flow of the last 100 days" width="1080" height="930" loading="eager">
-            <span class="collage-chip mono">TERMINAL AVENIA</span>
-          </div>
-          <div class="collage-side">
-            <div class="collage-panel collage-gapura">
-              <img src="/assets/resources/gapura-cover.svg" alt="A Gapura Media carousel cover: Prabowo orders a total transformation of Garuda Indonesia" width="720" height="900" loading="lazy">
-              <span class="collage-chip mono">GAPURA MEDIA</span>
-            </div>
-            <div class="collage-panel">
-              <img src="/assets/resources/bot-chat.svg" alt="An illustration of a Telegram chat with the Avenia Workers bot reporting server status" width="720" height="440" loading="lazy">
-              <span class="collage-chip mono">AVENIA WORKERS</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="telemetry-ticker-grid">
-        <div class="ticker-item">
-          <span>TERMINAL AVENIA</span>
-          <span class="ticker-bull">LIVE</span>
-        </div>
-        <div class="ticker-item">
-          <span>GAPURA MEDIA</span>
-          <span class="ticker-bull">PUBLISHES AUTOMATICALLY</span>
-        </div>
-        <div class="ticker-item">
-          <span>BOT WORKERS</span>
-          <span class="ticker-neutral">ONLINE 24/7</span>
-        </div>
-        <div class="ticker-item">
-          <span>INFRASTRUCTURE</span>
-          <span class="ticker-neutral">RECOVERS ITSELF</span>
-        </div>
-      </div>
-    </div>
+    <figure class="flow-figure reveal">
+      <img src="{{ heroIllustration }}" alt="Ilustrasi studio video, enam kanal, data pasar, newsroom, dan tools terbuka milik Adryan" width="1200" height="675" fetchpriority="high" decoding="async">
+    </figure>
   </div>
 </section>
 
@@ -317,7 +269,7 @@
       <h2 id="radar-heading" class="section-title">See the mutations for yourself, not by hearsay</h2>
       <p class="section-desc">
         This is a glimpse of my flagship project, The Invest Owl: a KSEI ownership mutation radar that maps the central custodian index to ultimate beneficial owner (UBO) networks.
-        Type an entity name or a type to filter the table directly. Please try it yourself.
+        The illustration below shows how hidden ownership connections are traced and examined.
       </p>
     </div>
 
@@ -331,46 +283,9 @@
       {{~/each}}
     </div>
 
-    <div class="data-card reveal" aria-label="KSEI Mutation Radar (sample data)">
-      <div class="data-card-header">
-        <span class="mono">SAMPLE_KSEI_MUTATION_RADAR</span>
-        <span class="mono data-card-live">LIVE_STREAM</span>
-      </div>
-
-      <div class="radar-tools">
-        <label class="radar-search-label" for="radar-search">Filter entities</label>
-        <input type="search" id="radar-search" class="radar-search" placeholder="Try: foreign, accum, ubo…" autocomplete="off">
-        <span class="radar-count mono" id="radar-count" role="status"></span>
-      </div>
-
-      <div class="table-responsive">
-        <table class="table-simulated" id="radar-table">
-          <thead>
-            <tr>
-              <th scope="col">ENTITY / BROKER</th>
-              <th scope="col">TYPE</th>
-              <th scope="col">MUTATION</th>
-              <th scope="col">STATUS</th>
-            </tr>
-          </thead>
-          <tbody>
-            {{#each kseiMutations as km~}}
-            <tr>
-              <td>{{ km.entity }}</td>
-              <td>{{ km.type }}</td>
-              <td>{{ km.mutation }}</td>
-              <td><span class="{{ km.statusClass }}">{{ km.status }}</span></td>
-            </tr>
-            {{~/each}}
-          </tbody>
-        </table>
-      </div>
-      <p class="radar-empty" id="radar-empty" hidden>No entity matches. Please try another keyword.</p>
-
-      <div class="network-graph-card">
-        <img src="/assets/resources/top10-grup-mtd.svg" alt="The top 10 conglomerate groups on the IDX ranked by average MTD: Hashim, Happy Hapsoro, SSI Group, Low Tuck Kwong, Lo Kheng Hong, MNC, Provident, Panin, Danantara, Astra" width="1080" height="632" loading="lazy">
-      </div>
-    </div>
+    <figure class="flow-figure reveal">
+      <img src="{{ radarIllustration }}" alt="Ilustrasi radar data kepemilikan dan jaringan UBO yang dibedah dengan kaca pembesar" width="960" height="540" loading="lazy" decoding="async">
+    </figure>
 
     <ul class="telemetry-list reveal">
       <li class="telemetry-item">

@@ -2044,3 +2044,7 @@ body::before {
 .hero-id-card h2 a:hover{color:var(--accent-amber-strong)}
 .hero-id-card p{color:var(--text-muted);margin:0;flex:1;line-height:1.65}
 @media(max-width:900px){.hero-identity-grid{grid-template-columns:1fr}}
+
+/* ── Ilustrasi Flow beranda (hero & radar) ── */
+.flow-figure { margin: 0; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); box-shadow: 0 34px 70px -34px rgba(120, 72, 20, 0.45); background: #f7ead9; }
+.flow-figure img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
