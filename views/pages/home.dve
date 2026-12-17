@@ -1,5 +1,5 @@
 {{< layouts/main.dve}}
-{{#block title}}{{ site.name }}: Projects by Adryan across Data, Media, and Automation{{/block}}
+{{#block title}}{{ site.name }}: Studio Video, Kanal, Data, dan Tools Terbuka oleh Adryan{{/block}}
 {{#block body}}
 
 {{!-- ══════════════════════════════════════════════════════════════════════
@@ -7,43 +7,68 @@
      ══════════════════════════════════════════════════════════════════════ --}}
 <section class="hero-section" id="overview" aria-labelledby="hero-title">
   <div class="container">
+    <p class="hero-status reveal"><span class="hero-status-dot" aria-hidden="true"></span> Studio dan kanal berjalan &middot; dibangun dan dioperasikan sendiri</p>
+
     <h1 id="hero-title" class="hero-headline reveal">
-      Hello, I am Adryan. These are <span class="headline-accent">all the projects</span> I have built.
+      Saya membangun <span class="headline-accent">studio video, kanal, data,</span> dan tools yang terbuka untuk dipakai siapa pun.
     </h1>
 
     <p class="hero-one-liner reveal">
-      Welcome to avenia.id, one roof for everything I have developed. Inside you will find a capital market data terminal,
-      an AI newsroom that publishes news on its own every day, a Telegram bot, and a legal data crawler.
-      The fields differ, but all of them share one thing in common: I built them, I run them, and I maintain them myself. Please have a look around. Everything is live and open for you to try.
+      Halo, saya Adryan. Di bawah satu atap avenia.my.id ada studio animasi Vexy dengan enam kanal niche yang sudah tayang,
+      kanal psikologi uang jaritangan.studio, terminal data pasar, newsroom AI yang terbit sendiri setiap hari,
+      dan koleksi skills serta tools terbuka yang bisa langsung kamu pakai. Semuanya nyata, berjalan, dan bisa kamu periksa sendiri.
     </p>
 
     <div class="hero-cta-group reveal">
-      <a href="#projects" class="btn-primary" aria-label="Explore the projects by Adryan">
-        <span>Explore My Projects</span>
-        <span aria-hidden="true">&darr;</span>
+      <a href="/proyek/" class="btn-primary" aria-label="Lihat semua proyek Adryan">
+        <span>Lihat Semua Proyek</span>
+        <span aria-hidden="true">&rarr;</span>
       </a>
-      <a href="https://terminal.avenia.my.id/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">
-        <span>My flagship: Terminal Avenia &nearr;</span>
+      <a href="/skills/" class="btn-secondary-link">
+        <span>Ambil Skills &amp; Tools Terbuka &nearr;</span>
       </a>
     </div>
 
-    <!-- Strip statistik: angka besar bergaya bukti sosial, animasi count-up -->
-    <div class="stats-strip reveal" aria-label="Adryan’s projects in numbers">
-      <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="7">0</span></span>
-        <span class="stat-lbl">Projects I Built and Run</span>
-      </div>
-      <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="4">0</span></span>
-        <span class="stat-lbl">Fields I Work In</span>
-      </div>
-      <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="890">0</span>+</span>
-        <span class="stat-lbl">IDX Issuers Indexed</span>
-      </div>
+    <!-- Kartu identitas: studio, kanal, dan koleksi terbuka -->
+    <div class="hero-identity-grid reveal" aria-label="Identitas utama Adryan">
+      <article class="hero-id-card">
+        <span class="pf-niche">Studio Animasi &middot; 6 Kanal Niche</span>
+        <h2><a href="/vexy/">Vexy</a></h2>
+        <p>Satu studio, enam rumah: Berkas Warga, Mesin Bantu, Meja Pikiran, Anatomi Pasar, Arsip Waktu, dan Pintu Sunyi. Video pertama tiap kanal sudah tayang.</p>
+        <div class="pf-foot"><span>62 gaya visual</span><a href="/vexy/">Lihat studio &rarr;</a></div>
+      </article>
+      <article class="hero-id-card">
+        <img class="pf-logo" src="{{ jaritanganLogo }}" alt="Logo jaritangan.studio">
+        <span class="pf-niche">Kanal Psikologi Uang</span>
+        <h2><a href="/jaritangan-studio/">jaritangan.studio</a></h2>
+        <p>Memahami uang dari sisi perilaku manusia, dalam format maskot dan tipografi kinetik. Seri berikutnya: Kaya Tapi Bohong.</p>
+        <div class="pf-foot"><span>@jaritangan.studio</span><a href="/jaritangan-studio/">Lihat kanal &rarr;</a></div>
+      </article>
+      <article class="hero-id-card">
+        <span class="pf-niche">Terbuka Untuk Dipakai</span>
+        <h2><a href="/skills/">Skills &amp; Tools</a></h2>
+        <p>Koleksi skills video dan agen AI, plus tools terbuka dari pipa produksi saya sendiri, lengkap dengan cara memasang dan memakainya.</p>
+        <div class="pf-foot"><span><a href="/skills/">Skills</a> &middot; <a href="/tools/">Tools</a></span><a href="/tools/">Lihat tools &rarr;</a></div>
+      </article>
+    </div>
+
+    <!-- Strip statistik: angka terverifikasi dari data portofolio -->
+    <div class="stats-strip reveal" aria-label="Angka-angka avenia.my.id">
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="6">0</span></span>
-        <span class="stat-lbl">Automated Publications per Day</span>
+        <span class="stat-lbl">Kanal Vexy Sudah Tayang</span>
+      </div>
+      <div class="stat-cell">
+        <span class="stat-val mono"><span data-count="62">0</span></span>
+        <span class="stat-lbl">Gaya Visual Terkurasi</span>
+      </div>
+      <div class="stat-cell">
+        <span class="stat-val mono"><span data-count="350">0</span>+</span>
+        <span class="stat-lbl">Skill Agen Terkurasi</span>
+      </div>
+      <div class="stat-cell">
+        <span class="stat-val mono"><span data-count="10">0</span></span>
+        <span class="stat-lbl">Tools Terbuka</span>
       </div>
     </div>
 
@@ -103,8 +128,8 @@
 <!-- Pita berjalan: kosakata ekosistem -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span class="marquee-chunk mono">BANDARMOLOGI ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ SMART MONEY ✦ TELEGRAM BOTS ✦ LEGAL DATA ✦ FOREIGN FLOW ✦ AUTOMATION ✦ KSEI MUTATION ✦ AUTONOMOUS SYSTEMS ✦&nbsp;</span>
-    <span class="marquee-chunk mono">BANDARMOLOGI ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ SMART MONEY ✦ TELEGRAM BOTS ✦ LEGAL DATA ✦ FOREIGN FLOW ✦ AUTOMATION ✦ KSEI MUTATION ✦ AUTONOMOUS SYSTEMS ✦&nbsp;</span>
+    <span class="marquee-chunk mono">VEXY ✦ JARITANGAN.STUDIO ✦ PSIKOLOGI UANG ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ BANDARMOLOGI ✦ SKILLS TERBUKA ✦ TOOLS TERBUKA ✦ LEGAL DATA ✦ AUTOMATION ✦&nbsp;</span>
+    <span class="marquee-chunk mono">VEXY ✦ JARITANGAN.STUDIO ✦ PSIKOLOGI UANG ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ BANDARMOLOGI ✦ SKILLS TERBUKA ✦ TOOLS TERBUKA ✦ LEGAL DATA ✦ AUTOMATION ✦&nbsp;</span>
   </div>
 </div>
 
