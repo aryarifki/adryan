@@ -78,7 +78,7 @@
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>
         </div>
         <div class="principle-content">
-          <h2 class="principle-title">Free of Invasive Trackers</h2>
+          <h2 class="principle-title">No Invasive Trackers</h2>
           <p class="principle-desc">No advertising cookies from third parties and no tracking pixels across sites. Local storage is used only for user interface preferences.</p>
         </div>
       </div>
@@ -103,16 +103,16 @@
       <ol class="toc-list">
         <li><a href="#section-1">[01] Introduction and Identity of the Operator</a></li>
         <li><a href="#section-2">[02] Scope of the Services</a></li>
-        <li><a href="#section-3">[03] Types of Data Collected and How They Are Collected</a></li>
-        <li><a href="#section-4">[04] Purposes and Legal Bases of Data Processing (PDP Law)</a></li>
+        <li><a href="#section-3">[03] Data We Collect and How We Collect It</a></li>
+        <li><a href="#section-4">[04] Purposes and Legal Basis for Processing (PDP Law)</a></li>
         <li><a href="#section-5">[05] Use of Cookies and Local Storage</a></li>
         <li><a href="#section-6">[06] Data Storage, Security, and Retention</a></li>
-        <li><a href="#section-7">[07] Third Party Service Providers and Infrastructure</a></li>
+        <li><a href="#section-7">[07] Third-Party Service Providers and Infrastructure</a></li>
         <li><a href="#section-8">[08] Your Rights as a Personal Data Subject</a></li>
-        <li><a href="#section-9">[09] Privacy Policy for the Protection of Children</a></li>
+        <li><a href="#section-9">[09] Children's Privacy</a></li>
         <li><a href="#section-10">[10] Links to External Sites and Services</a></li>
-        <li><a href="#section-11">[11] Updates and the History of Changes to This Policy</a></li>
-        <li><a href="#section-12">[12] Communication Channels and Contact Information</a></li>
+        <li><a href="#section-11">[11] Updates to This Policy</a></li>
+        <li><a href="#section-12">[12] How to Contact Us</a></li>
       </ol>
     </nav>
 
@@ -161,7 +161,7 @@
       <section class="legal-block" id="section-3" aria-labelledby="heading-s3">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[03]</span>
-          <h2 id="heading-s3" class="legal-sec-title">Types of Data Collected and How They Are Collected</h2>
+          <h2 id="heading-s3" class="legal-sec-title">Data We Collect and How We Collect It</h2>
         </div>
         <div class="legal-prose">
           <p>
@@ -202,7 +202,7 @@
       <section class="legal-block" id="section-4" aria-labelledby="heading-s4">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[04]</span>
-          <h2 id="heading-s4" class="legal-sec-title">Purposes and Legal Bases of Data Processing (PDP Law)</h2>
+          <h2 id="heading-s4" class="legal-sec-title">Purposes and Legal Basis for Processing (PDP Law)</h2>
         </div>
         <div class="legal-prose">
           <p>
@@ -259,7 +259,7 @@
       <section class="legal-block" id="section-7" aria-labelledby="heading-s7">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[07]</span>
-          <h2 id="heading-s7" class="legal-sec-title">Third Party Service Providers and Infrastructure</h2>
+          <h2 id="heading-s7" class="legal-sec-title">Third-Party Service Providers and Infrastructure</h2>
         </div>
         <div class="legal-prose">
           <p>
@@ -294,7 +294,7 @@
             <li><strong>Right to Withdraw Consent:</strong> To withdraw, at any time, the consent to the processing of personal data that you previously gave to us.</li>
           </ol>
           <p>
-            To submit a request to exercise the rights above, please contact us through the official channels listed in Section [12]. We will process your request no later than 3 x 24 working hours, in accordance with the applicable provisions.
+            To submit a request to exercise the rights above, please contact us through the official channels listed in Section [12]. We will process your request within 3 x 24 working hours, in accordance with the applicable provisions.
           </p>
         </div>
       </section>
@@ -303,7 +303,7 @@
       <section class="legal-block" id="section-9" aria-labelledby="heading-s9">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[09]</span>
-          <h2 id="heading-s9" class="legal-sec-title">Privacy Policy for the Protection of Children</h2>
+          <h2 id="heading-s9" class="legal-sec-title">Children's Privacy</h2>
         </div>
         <div class="legal-prose">
           <p>
@@ -335,7 +335,7 @@
       <section class="legal-block" id="section-11" aria-labelledby="heading-s11">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[11]</span>
-          <h2 id="heading-s11" class="legal-sec-title">Updates and the History of Changes to This Policy</h2>
+          <h2 id="heading-s11" class="legal-sec-title">Updates to This Policy</h2>
         </div>
         <div class="legal-prose">
           <p>
@@ -351,7 +351,7 @@
       <section class="legal-block" id="section-12" aria-labelledby="heading-s12">
         <div class="legal-block-header">
           <span class="legal-sec-num mono">[12]</span>
-          <h2 id="heading-s12" class="legal-sec-title">Communication Channels and Contact Information</h2>
+          <h2 id="heading-s12" class="legal-sec-title">How to Contact Us</h2>
         </div>
         <div class="legal-prose">
           <p>

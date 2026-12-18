@@ -67,7 +67,7 @@ export function build({ quiet = false } = {}) {
     jaritanganLockup: portfolio.jaritanganLockup,
     heroIllustration: portfolio.heroIllustration,
     radarIllustration: portfolio.radarIllustration,
-    lang: 'id',
+    lang: 'en',
     base: '/'
   }
 
@@ -79,7 +79,7 @@ export function build({ quiet = false } = {}) {
       t,
       canonical: `${data.site.url}/`
     },
-    'home:id'
+    'home:en'
   )
 
   writeFileSync(join(distDir, 'index.html'), homeHtml)
@@ -99,7 +99,7 @@ export function build({ quiet = false } = {}) {
       t: privacyT,
       canonical: `${data.site.url}/privacy/`
     },
-    'privacy:id'
+    'privacy:en'
   )
 
   mkdirSync(join(distDir, 'privacy'), { recursive: true })
@@ -119,12 +119,12 @@ export function build({ quiet = false } = {}) {
 
   // 3. Halaman portofolio per project (pola studi kasus: indeks + detail per URL)
   const pageRoutes = [
-    { route: 'proyek', template: proyek, title: `Proyek & Portofolio | ${data.site.name}`, description: 'Semua proyek Adryan dengan halaman detailnya masing-masing: studio video Vexy, jaritangan.studio, terminal data pasar, legal AI, newsroom, skills, dan tools terbuka.' },
-    { route: 'vexy', template: vexy, title: `Vexy — Studio Animasi & 6 Kanal Niche | ${data.site.name}`, description: 'Vexy adalah studio animasi dan dokumenter 62 gaya visual yang menaungi enam kanal niche YouTube: Berkas Warga, Mesin Bantu, Meja Pikiran, Anatomi Pasar, Arsip Waktu, dan Pintu Sunyi.' },
-    { route: 'jaritangan-studio', template: jaritangan, title: `jaritangan.studio — Psikologi Uang | ${data.site.name}`, description: 'jaritangan.studio adalah kanal edukasi psikologi uang format maskot dan tipografi kinetik, dengan sistem produksi terbuka berbasis Remotion.' },
-    { route: 'skills', template: skillsPage, title: `Skills — Koleksi Skills Video & OpenCode | ${data.site.name}`, description: 'Koleksi skills video dan skills OpenCode/Antigravity yang bisa dipasang dan dipakai sendiri, lengkap dengan cara install dan atribusi sumbernya.' },
-    { route: 'tools', template: toolsPage, title: `Tools — Tools Terbuka | ${data.site.name}`, description: 'Tools open source Adryan: studio video, newsroom otomatis, legal AI, crawler data hukum, referensi data pasar, dan modul kernel Android.' },
-    { route: 'tentang', template: tentang, title: `Tentang Adryan | ${data.site.name}`, description: 'Tentang Adryan dan bidang kerjanya: studio video, data pasar modal, legal AI, newsroom, agent skills, dan infrastruktur Android.' }
+    { route: 'proyek', template: proyek, title: `Projects & Portfolio | ${data.site.name}`, description: "All of Adryan's projects, each with its own detail page: the Vexy video studio, jaritangan.studio, a market data terminal, legal AI, a newsroom, skills, and open tools." },
+    { route: 'vexy', template: vexy, title: `Vexy — Animation Studio & 6 Niche Channels | ${data.site.name}`, description: 'Vexy is an animation and documentary studio with 62 visual styles, home to six niche YouTube channels: Berkas Warga, Mesin Bantu, Meja Pikiran, Anatomi Pasar, Arsip Waktu, and Pintu Sunyi.' },
+    { route: 'jaritangan-studio', template: jaritangan, title: `jaritangan.studio — Money Psychology | ${data.site.name}`, description: 'jaritangan.studio is a money psychology education channel in mascot and kinetic typography formats, with an open production system built on Remotion.' },
+    { route: 'skills', template: skillsPage, title: `Skills — Video & OpenCode Skills Collection | ${data.site.name}`, description: 'A collection of video skills and OpenCode/Antigravity skills you can install and use yourself, complete with installation instructions and source attribution.' },
+    { route: 'tools', template: toolsPage, title: `Tools — Open Tools | ${data.site.name}`, description: "Adryan's open-source tools: a video studio, an automated newsroom, legal AI, a legal data crawler, a market data reference, and an Android kernel module." },
+    { route: 'tentang', template: tentang, title: `About Adryan | ${data.site.name}`, description: "About Adryan and his fields of work: video studio, capital market data, legal AI, newsroom, agent skills, and Android infrastructure." }
   ]
 
   const sitemapUrls = [`${data.site.url}/`, `${data.site.url}/privacy/`]
@@ -133,7 +133,7 @@ export function build({ quiet = false } = {}) {
     const html = dve.render(
       page.template,
       { ...sharedContext, t: { ...t, title: page.title, description: page.description }, canonical: `${data.site.url}/${page.route}/` },
-      `${page.route}:id`
+      `${page.route}:en`
     )
     mkdirSync(join(distDir, page.route), { recursive: true })
     writeFileSync(join(distDir, page.route, 'index.html'), html)
@@ -152,7 +152,7 @@ export function build({ quiet = false } = {}) {
         t: { ...t, title: `${project.name} | ${data.site.name}`, description: project.summary },
         canonical: `${data.site.url}/proyek/${project.slug}/`
       },
-      `proyek-${project.slug}:id`
+      `proyek-${project.slug}:en`
     )
     mkdirSync(join(distDir, 'proyek', project.slug), { recursive: true })
     writeFileSync(join(distDir, 'proyek', project.slug, 'index.html'), html)
@@ -167,10 +167,10 @@ export function build({ quiet = false } = {}) {
       {
         ...sharedContext,
         channel,
-        t: { ...t, title: `${channel.name} — Kanal Vexy | ${data.site.name}`, description: channel.desc },
+        t: { ...t, title: `${channel.name} — Vexy Channel | ${data.site.name}`, description: channel.desc },
         canonical: `${data.site.url}/vexy/${channel.slug}/`
       },
-      `vexy-${channel.slug}:id`
+      `vexy-${channel.slug}:en`
     )
     mkdirSync(join(distDir, 'vexy', channel.slug), { recursive: true })
     writeFileSync(join(distDir, 'vexy', channel.slug, 'index.html'), html)
@@ -183,18 +183,18 @@ export function build({ quiet = false } = {}) {
     '# avenia.id — Projects by Adryan',
     '',
     '## Projects',
-    `- [Vexy](${data.site.url}/vexy/): Studio animasi dan dokumenter 62 gaya visual dengan enam kanal niche YouTube.`,
+    `- [Vexy](${data.site.url}/vexy/): Animation and documentary studio with 62 visual styles and six niche YouTube channels.`,
     ...portfolio.vexyChannels.map((c) => `- [${c.name}](${data.site.url}/vexy/${c.slug}/): ${c.desc}`),
-    `- [jaritangan.studio](${data.site.url}/jaritangan-studio/): Kanal edukasi psikologi uang format maskot dan tipografi kinetik.`,
+    `- [jaritangan.studio](${data.site.url}/jaritangan-studio/): Money psychology education channel in mascot and kinetic typography formats.`,
     ...data.projects.map((p) => `- [${p.name}](${data.site.url}/proyek/${p.slug}/): ${p.summary}`),
     '',
     '## Skills & Tools',
-    `- [Skills](${data.site.url}/skills/): Koleksi skills video dan OpenCode/Antigravity siap pasang.`,
-    `- [Tools](${data.site.url}/tools/): Tools open source Adryan di GitHub.`,
+    `- [Skills](${data.site.url}/skills/): Ready-to-install collection of video and OpenCode/Antigravity skills.`,
+    `- [Tools](${data.site.url}/tools/): Adryan's open-source tools on GitHub.`,
     '',
     '## Pages',
-    `- [Tentang](${data.site.url}/tentang/): Tentang Adryan dan bidang kerjanya.`,
-    `- [Privacy Policy](${data.site.url}/privacy/): Kebijakan privasi avenia.id.`,
+    `- [About](${data.site.url}/tentang/): About Adryan and his fields of work.`,
+    `- [Privacy Policy](${data.site.url}/privacy/): The avenia.id privacy policy.`,
     ''
   ].join('\n')
   writeFileSync(join(distDir, 'llms.txt'), llms)

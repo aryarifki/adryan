@@ -1,48 +1,48 @@
 {{< layouts/main.dve}}
-{{#block title}}{{ channel.name }} — Kanal Vexy | {{ site.name }}{{/block}}
+{{#block title}}{{ channel.name }} — A Vexy Channel | {{ site.name }}{{/block}}
 {{#block body}}
 <section class="pf-hero"><div class="container">
-  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / <a href="/vexy/">Vexy</a> / {{ channel.name }}</nav>
-  <img class="pf-logo" src="{{ channel.logo }}" alt="Logo {{ channel.name }}" width="120" height="120" style="border-radius:24px;margin-bottom:20px">
+  <nav class="pf-breadcrumb"><a href="/">Home</a> / <a href="/vexy/">Vexy</a> / {{ channel.name }}</nav>
+  <img class="pf-logo" src="{{ channel.logo }}" alt="{{ channel.name }} logo" width="120" height="120" style="border-radius:24px;margin-bottom:20px">
   <span class="pf-eyebrow">{{ channel.niche }}</span>
   <h1 class="pf-title">{{ channel.name }}</h1>
   <p class="pf-lead">{{ channel.desc }}</p>
   <div class="pf-meta">
     <span class="pf-pill live">● {{ channel.status }}</span>
     <span class="pf-pill">{{ channel.handle }}</span>
-    <span class="pf-pill">Bagian dari Vexy</span>
+    <span class="pf-pill">Part of Vexy</span>
   </div>
   <div class="pf-actions">
-    <a class="pf-btn" href="{{ channel.channelUrl }}" target="_blank" rel="noopener noreferrer">Buka kanal YouTube &nearr;</a>
-    <a class="pf-btn ghost" href="{{ channel.firstVideoUrl }}" target="_blank" rel="noopener noreferrer">Tonton video pertama &nearr;</a>
+    <a class="pf-btn" href="{{ channel.channelUrl }}" target="_blank" rel="noopener noreferrer">Open the YouTube channel &nearr;</a>
+    <a class="pf-btn ghost" href="{{ channel.firstVideoUrl }}" target="_blank" rel="noopener noreferrer">Watch the first video &nearr;</a>
   </div>
 </div></section>
 
 <section class="pf-section"><div class="container">
-  <span class="pf-eyebrow">[01] Tentang Kanal Ini</span>
+  <span class="pf-eyebrow">[01] About This Channel</span>
   <h2>{{ channel.niche }}</h2>
   <p>{{ channel.desc }}</p>
   <p>{{ channel.note }}</p>
-  <p>{{ channel.name }} adalah satu dari enam kanal niche studio Vexy. Pola terbitnya satu video panjang per minggu dengan Shorts di antaranya; narasi dan visual dibuat dengan bantuan AI dan diawasi manusia, dengan intro resmi sesudah hook mulai episode kedua dan watermark logo di kanan atas.</p>
+  <p>{{ channel.name }} is one of the six niche channels of the Vexy studio. Its publishing pattern is one long video a week with Shorts in between; the narration and visuals are made with AI assistance under human supervision, with the official intro after the hook from the second episode onward and a logo watermark in the top right.</p>
 </div></section>
 
 <section class="pf-section"><div class="container">
-  <span class="pf-eyebrow">[02] Episode Pertama</span>
+  <span class="pf-eyebrow">[02] First Episode</span>
   <h2>{{ channel.firstVideo }}</h2>
-  <p>Video perdana {{ channel.name }} sudah tayang publik di YouTube. Tonton langsung di kanal resminya:</p>
+  <p>The debut video from {{ channel.name }} is already public on YouTube. Watch it on the official channel:</p>
   <div class="pf-actions">
-    <a class="pf-btn" href="{{ channel.firstVideoUrl }}" target="_blank" rel="noopener noreferrer">Tonton di YouTube &nearr;</a>
-    <a class="pf-btn ghost" href="/vexy/">Lihat lima kanal Vexy lainnya &rarr;</a>
+    <a class="pf-btn" href="{{ channel.firstVideoUrl }}" target="_blank" rel="noopener noreferrer">Watch on YouTube &nearr;</a>
+    <a class="pf-btn ghost" href="/vexy/">See the other five Vexy channels &rarr;</a>
   </div>
 </div></section>
 
 <section class="pf-section"><div class="container">
-  <span class="pf-eyebrow">[03] Detail</span>
-  <h2>Ringkasan</h2>
+  <span class="pf-eyebrow">[03] Details</span>
+  <h2>Summary</h2>
   <table class="pf-table">
-    <tr><th>Kanal</th><td>{{ channel.name }}</td></tr>
+    <tr><th>Channel</th><td>{{ channel.name }}</td></tr>
     <tr><th>Niche</th><td>{{ channel.niche }}</td></tr>
-    <tr><th>Handle YouTube</th><td><a href="{{ channel.channelUrl }}" target="_blank" rel="noopener noreferrer">{{ channel.handle }}</a></td></tr>
+    <tr><th>YouTube handle</th><td><a href="{{ channel.channelUrl }}" target="_blank" rel="noopener noreferrer">{{ channel.handle }}</a></td></tr>
     <tr><th>Status</th><td>{{ channel.status }}</td></tr>
     <tr><th>Studio</th><td><a href="/vexy/">Vexy</a> · <a href="https://github.com/aryarifki/Vexy" target="_blank" rel="noopener noreferrer">github.com/aryarifki/Vexy</a></td></tr>
   </table>

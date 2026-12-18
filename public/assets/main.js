@@ -163,7 +163,7 @@
       var input = newsletterForm.querySelector('input[type="email"]');
       if (input && input.value) {
         if (newsletterFeedback) {
-          newsletterFeedback.textContent = '✓ Terima kasih! Alamat ' + input.value + ' telah terdaftar pada Data Dispatch mingguan.';
+          newsletterFeedback.textContent = '✓ Thank you! ' + input.value + ' has been subscribed to the weekly Data Dispatch.';
           newsletterFeedback.style.display = 'block';
         }
         input.value = '';
@@ -181,7 +181,7 @@
     var target = parseInt(el.getAttribute('data-count'), 10);
     if (isNaN(target)) return;
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      el.textContent = target.toLocaleString('id-ID');
+      el.textContent = target.toLocaleString('en-US');
       return;
     }
     var duration = 1400;
@@ -190,7 +190,7 @@
       if (!startTime) startTime = now;
       var progress = Math.min((now - startTime) / duration, 1);
       var eased = 1 - Math.pow(1 - progress, 3);
-      el.textContent = Math.round(target * eased).toLocaleString('id-ID');
+      el.textContent = Math.round(target * eased).toLocaleString('en-US');
       if (progress < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);

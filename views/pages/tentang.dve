@@ -1,20 +1,20 @@
 {{< layouts/main.dve}}
-{{#block title}}Tentang Adryan | {{ site.name }}{{/block}}
+{{#block title}}About Adryan | {{ site.name }}{{/block}}
 {{#block body}}
 <section class="pf-hero"><div class="container">
-  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / Tentang</nav>
-  <span class="pf-eyebrow">Tentang</span>
-  <h1 class="pf-title">Halo, saya Adryan.</h1>
-  <p class="pf-lead">avenia.id adalah rumah semua proyek yang saya bangun sendiri: studio video dan kanal edukasi, terminal data pasar modal, legal AI, newsroom otomatis, dan tools terbuka. Minat saya data, hukum, pasar modal, psikologi, dan filsafat; keahlian saya data scraping, machine learning, hukum, dan trading pasar saham. Halaman ini memetakan bidang yang saya kerjakan dan bukti nyatanya.</p>
+  <nav class="pf-breadcrumb"><a href="/">Home</a> / About</nav>
+  <span class="pf-eyebrow">About</span>
+  <h1 class="pf-title">Hi, I'm Adryan.</h1>
+  <p class="pf-lead">avenia.id is home to every project I build myself: a video studio and education channels, a capital market data terminal, legal AI, an automated newsroom, and open tools. My interests are data, law, capital markets, psychology, and philosophy; my expertise covers data scraping, machine learning, law, and stock market trading. This page maps the fields I work in and the concrete evidence for them.</p>
   <div class="pf-actions">
-    <a class="pf-btn" href="/proyek/">Lihat semua proyek &rarr;</a>
+    <a class="pf-btn" href="/proyek/">See all projects &rarr;</a>
     <a class="pf-btn ghost" href="https://github.com/aryarifki" target="_blank" rel="noopener noreferrer">GitHub @aryarifki &nearr;</a>
   </div>
 </div></section>
 
 <section class="pf-section"><div class="container">
-  <span class="pf-eyebrow">Bidang Kerja</span>
-  <h2>Yang saya kerjakan</h2>
+  <span class="pf-eyebrow">Fields of Work</span>
+  <h2>What I do</h2>
   {{#each capabilities as cap~}}
   <div class="pf-cap">
     <div class="pf-cap-num">{{ cap.num }}</div>

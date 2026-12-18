@@ -1,11 +1,11 @@
 {{< layouts/main.dve}}
-{{#block title}}Tools — Tools Terbuka | {{ site.name }}{{/block}}
+{{#block title}}Tools — Open Tools | {{ site.name }}{{/block}}
 {{#block body}}
 <section class="pf-hero"><div class="container">
-  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / Tools</nav>
-  <span class="pf-eyebrow">Tools Open Source</span>
-  <h1 class="pf-title">Tools terbuka, siap dipakai ulang.</h1>
-  <p class="pf-lead">Suite produksi video, newsroom otomatis, legal AI, crawler data hukum, referensi data pasar, sampai modul kernel Android. Semuanya publik di GitHub dengan lisensi terbuka dan panduan menjalankan di README masing-masing.</p>
+  <nav class="pf-breadcrumb"><a href="/">Home</a> / Tools</nav>
+  <span class="pf-eyebrow">Open Source Tools</span>
+  <h1 class="pf-title">Open tools, ready to reuse.</h1>
+  <p class="pf-lead">A video production suite, an automated newsroom, legal AI, a legal data crawler, market data references, and an Android kernel module. All of them are public on GitHub under open licenses, with run instructions in each README.</p>
 </div></section>
 
 <section class="pf-section"><div class="container">
@@ -15,8 +15,8 @@
       <span class="pf-niche">{{ t.category }} · {{ t.license }}</span>
       <h3><a href="{{ t.repoUrl }}" target="_blank" rel="noopener noreferrer">{{ t.name }}</a></h3>
       <p>{{ t.desc }}</p>
-      <p><strong>Cara pakai:</strong> {{ t.usage }}</p>
-      <div class="pf-foot"><span>GitHub</span><a href="{{ t.repoUrl }}" target="_blank" rel="noopener noreferrer">Buka repo &nearr;</a></div>
+      <p><strong>How to use:</strong> {{ t.usage }}</p>
+      <div class="pf-foot"><span>GitHub</span><a href="{{ t.repoUrl }}" target="_blank" rel="noopener noreferrer">Open repo &nearr;</a></div>
     </article>
     {{~/each}}
   </div>

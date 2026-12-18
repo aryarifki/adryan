@@ -1,11 +1,11 @@
 {{< layouts/main.dve}}
-{{#block title}}Skills — Koleksi Skills Video & OpenCode | {{ site.name }}{{/block}}
+{{#block title}}Skills — Video & OpenCode Skills Collection | {{ site.name }}{{/block}}
 {{#block body}}
 <section class="pf-hero"><div class="container">
-  <nav class="pf-breadcrumb"><a href="/">Beranda</a> / Skills</nav>
-  <span class="pf-eyebrow">Koleksi Skills Agen</span>
-  <h1 class="pf-title">Skills yang bisa kamu pasang dan pakai.</h1>
-  <p class="pf-lead">Koleksi skills untuk produksi video dan skills OpenCode/Antigravity yang Adryan publikasikan di GitHub. Sebagian karya sendiri, sebagian kurasi dari sumber terbuka; atribusi tiap koleksi dinyatakan terang-terangan di kartunya, lengkap dengan cara install-nya.</p>
+  <nav class="pf-breadcrumb"><a href="/">Home</a> / Skills</nav>
+  <span class="pf-eyebrow">Agent Skills Collection</span>
+  <h1 class="pf-title">Skills you can install and use.</h1>
+  <p class="pf-lead">A collection of video production skills and OpenCode/Antigravity skills that Adryan publishes on GitHub. Some are his own work, some are curated from open sources; each collection's attribution is stated plainly on its card, along with how to install it.</p>
 </div></section>
 
 <section class="pf-section"><div class="container">
@@ -15,24 +15,24 @@
       <span class="pf-niche">{{ s.category }}</span>
       <h3>{{ s.name }}</h3>
       <p>{{ s.desc }}</p>
-      <p><strong>Atribusi:</strong> {{ s.attribution }}</p>
-      <p><strong>Lisensi:</strong> {{ s.license }}</p>
+      <p><strong>Attribution:</strong> {{ s.attribution }}</p>
+      <p><strong>License:</strong> {{ s.license }}</p>
       <ol class="pf-steps">
         {{#each s.steps as step~}}<li>{{ step }}</li>{{~/each}}
       </ol>
-      <div class="pf-foot"><span>{{ s.repoUrl }}</span><a href="{{ s.repoUrl }}" target="_blank" rel="noopener noreferrer">Buka repo &nearr;</a></div>
+      <div class="pf-foot"><span>{{ s.repoUrl }}</span><a href="{{ s.repoUrl }}" target="_blank" rel="noopener noreferrer">Open repo &nearr;</a></div>
     </article>
     {{~/each}}
   </div>
 </div></section>
 
 <section class="pf-section"><div class="container">
-  <span class="pf-eyebrow">Stack yang Dipakai</span>
-  <h2>Skills pihak ketiga di dapur produksi</h2>
-  <p>Selain koleksi di atas, produksi harian Adryan memakai skills terbuka karya orang lain, antara lain Matt Pocock Skills, GStack, Superpowers, BMAD Method, Ponytail, Taste Skills, Impeccable, Humanizer, dan Marketing Skills. Itu karya para pembuatnya masing-masing dan tidak diklaim di sini; tautan sumbernya ada di repo masing-masing di GitHub.</p>
+  <span class="pf-eyebrow">The Stack in Use</span>
+  <h2>Third-party skills in the production kitchen</h2>
+  <p>Beyond the collections above, Adryan's daily production uses open skills made by others, including Matt Pocock Skills, GStack, Superpowers, BMAD Method, Ponytail, Taste Skills, Impeccable, Humanizer, and Marketing Skills. Those are the work of their respective creators and are not claimed here; links to their sources are in their own GitHub repos.</p>
   <div class="pf-actions">
-    <a class="pf-btn ghost" href="/tools/">Lihat tools terbuka &rarr;</a>
-    <a class="pf-btn ghost" href="/vexy/">Lihat studio Vexy &rarr;</a>
+    <a class="pf-btn ghost" href="/tools/">See the open tools &rarr;</a>
+    <a class="pf-btn ghost" href="/vexy/">See the Vexy studio &rarr;</a>
   </div>
 </div></section>
 {{/block}}

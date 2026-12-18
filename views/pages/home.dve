@@ -1,5 +1,5 @@
 {{< layouts/main.dve}}
-{{#block title}}{{ site.name }}: Studio Video, Kanal, Data, dan Tools Terbuka oleh Adryan{{/block}}
+{{#block title}}{{ site.name }}: Video Studio, Channels, Data, and Open Tools by Adryan{{/block}}
 {{#block body}}
 
 {{!-- ══════════════════════════════════════════════════════════════════════
@@ -9,70 +9,70 @@
   <div class="container">
 
     <h1 id="hero-title" class="hero-headline reveal">
-      Saya membangun <span class="headline-accent">studio video, kanal, data,</span> dan tools yang terbuka untuk dipakai siapa pun.
+      I build a <span class="headline-accent">video studio, channels, data,</span> and tools that are open for anyone to use.
     </h1>
 
     <p class="hero-one-liner reveal">
-      Halo, saya Adryan. Di bawah satu atap avenia.my.id ada studio animasi Vexy dengan enam kanal niche yang sudah tayang,
-      kanal psikologi uang jaritangan.studio, terminal data pasar, newsroom AI yang terbit sendiri setiap hari,
-      dan koleksi skills serta tools terbuka yang bisa langsung kamu pakai. Semuanya nyata, berjalan, dan bisa kamu periksa sendiri.
+      Hi, I'm Adryan. Under one roof at avenia.my.id you'll find Vexy, an animation studio with six niche channels already live,
+      jaritangan.studio, a channel about the psychology of money, a market data terminal, an AI newsroom that publishes on its own every day,
+      and a collection of open skills and tools you can start using right away. Everything is real, running, and open for you to inspect yourself.
     </p>
 
     <div class="hero-cta-group reveal">
-      <a href="/proyek/" class="btn-primary" aria-label="Lihat semua proyek Adryan">
-        <span>Lihat Semua Proyek</span>
+      <a href="/proyek/" class="btn-primary" aria-label="View all of Adryan's projects">
+        <span>View All Projects</span>
         <span aria-hidden="true">&rarr;</span>
       </a>
       <a href="/skills/" class="btn-secondary-link">
-        <span>Ambil Skills &amp; Tools Terbuka &nearr;</span>
+        <span>Get the Open Skills &amp; Tools &nearr;</span>
       </a>
     </div>
 
     <!-- Kartu identitas: studio, kanal, dan koleksi terbuka -->
-    <div class="hero-identity-grid reveal" aria-label="Identitas utama Adryan">
+    <div class="hero-identity-grid reveal" aria-label="Adryan's main projects and channels">
       <article class="hero-id-card">
-        <span class="pf-niche">Studio Animasi &middot; 6 Kanal Niche</span>
+        <span class="pf-niche">Animation Studio &middot; 6 Niche Channels</span>
         <h2><a href="/vexy/">Vexy</a></h2>
-        <p>Satu studio, enam rumah: Berkas Warga, Mesin Bantu, Meja Pikiran, Anatomi Pasar, Arsip Waktu, dan Pintu Sunyi. Video pertama tiap kanal sudah tayang.</p>
-        <div class="pf-foot"><span>62 gaya visual</span><a href="/vexy/">Lihat studio &rarr;</a></div>
+        <p>One studio, six homes: Berkas Warga, Mesin Bantu, Meja Pikiran, Anatomi Pasar, Arsip Waktu, and Pintu Sunyi. The first video on each channel is already live.</p>
+        <div class="pf-foot"><span>62 visual styles</span><a href="/vexy/">View the studio &rarr;</a></div>
       </article>
       <article class="hero-id-card">
         <img class="pf-logo" src="{{ jaritanganLogo }}" alt="Logo jaritangan.studio">
-        <span class="pf-niche">Kanal Psikologi Uang</span>
+        <span class="pf-niche">Money Psychology Channel</span>
         <h2><a href="/jaritangan-studio/">jaritangan.studio</a></h2>
-        <p>Memahami uang dari sisi perilaku manusia, dalam format maskot dan tipografi kinetik. Seri berikutnya: Kaya Tapi Bohong.</p>
-        <div class="pf-foot"><span>@jaritangan.studio</span><a href="/jaritangan-studio/">Lihat kanal &rarr;</a></div>
+        <p>Understanding money through human behaviour, in mascot and kinetic typography formats. Next series: Kaya Tapi Bohong (Rich but Lying).</p>
+        <div class="pf-foot"><span>@jaritangan.studio</span><a href="/jaritangan-studio/">View the channel &rarr;</a></div>
       </article>
       <article class="hero-id-card">
-        <span class="pf-niche">Terbuka Untuk Dipakai</span>
+        <span class="pf-niche">Open for Anyone to Use</span>
         <h2><a href="/skills/">Skills &amp; Tools</a></h2>
-        <p>Koleksi skills video dan agen AI, plus tools terbuka dari pipa produksi saya sendiri, lengkap dengan cara memasang dan memakainya.</p>
-        <div class="pf-foot"><span><a href="/skills/">Skills</a> &middot; <a href="/tools/">Tools</a></span><a href="/tools/">Lihat tools &rarr;</a></div>
+        <p>A collection of video and AI agent skills, plus open tools from my own production pipeline, complete with how to install and use them.</p>
+        <div class="pf-foot"><span><a href="/skills/">Skills</a> &middot; <a href="/tools/">Tools</a></span><a href="/tools/">View the tools &rarr;</a></div>
       </article>
     </div>
 
     <!-- Strip statistik: angka terverifikasi dari data portofolio -->
-    <div class="stats-strip reveal" aria-label="Angka-angka avenia.my.id">
+    <div class="stats-strip reveal" aria-label="avenia.my.id in numbers">
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="6">0</span></span>
-        <span class="stat-lbl">Kanal Vexy Sudah Tayang</span>
+        <span class="stat-lbl">Vexy Channels Live</span>
       </div>
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="62">0</span></span>
-        <span class="stat-lbl">Gaya Visual Terkurasi</span>
+        <span class="stat-lbl">Curated Visual Styles</span>
       </div>
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="350">0</span>+</span>
-        <span class="stat-lbl">Skill Agen Terkurasi</span>
+        <span class="stat-lbl">Curated Agent Skills</span>
       </div>
       <div class="stat-cell">
         <span class="stat-val mono"><span data-count="10">0</span></span>
-        <span class="stat-lbl">Tools Terbuka</span>
+        <span class="stat-lbl">Open Tools</span>
       </div>
     </div>
 
     <figure class="flow-figure reveal">
-      <img src="{{ heroIllustration }}" alt="Ilustrasi studio video, enam kanal, data pasar, newsroom, dan tools terbuka milik Adryan" width="1200" height="675" fetchpriority="high" decoding="async">
+      <img src="{{ heroIllustration }}" alt="Illustration of Adryan's video studio, six channels, market data, newsroom, and open tools" width="1200" height="675" fetchpriority="high" decoding="async">
     </figure>
   </div>
 </section>
@@ -80,8 +80,8 @@
 <!-- Pita berjalan: kosakata ekosistem -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span class="marquee-chunk mono">VEXY ✦ JARITANGAN.STUDIO ✦ PSIKOLOGI UANG ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ BANDARMOLOGI ✦ SKILLS TERBUKA ✦ TOOLS TERBUKA ✦ LEGAL DATA ✦ AUTOMATION ✦&nbsp;</span>
-    <span class="marquee-chunk mono">VEXY ✦ JARITANGAN.STUDIO ✦ PSIKOLOGI UANG ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ BANDARMOLOGI ✦ SKILLS TERBUKA ✦ TOOLS TERBUKA ✦ LEGAL DATA ✦ AUTOMATION ✦&nbsp;</span>
+    <span class="marquee-chunk mono">VEXY ✦ JARITANGAN.STUDIO ✦ MONEY PSYCHOLOGY ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ BANDARMOLOGI ✦ OPEN SKILLS ✦ OPEN TOOLS ✦ LEGAL DATA ✦ AUTOMATION ✦&nbsp;</span>
+    <span class="marquee-chunk mono">VEXY ✦ JARITANGAN.STUDIO ✦ MONEY PSYCHOLOGY ✦ GAPURA MEDIA ✦ NEWSROOM AI ✦ BANDARMOLOGI ✦ OPEN SKILLS ✦ OPEN TOOLS ✦ LEGAL DATA ✦ AUTOMATION ✦&nbsp;</span>
   </div>
 </div>
 
@@ -145,22 +145,22 @@
     <!-- Studio & Kanal: Vexy + jaritangan.studio -->
     <div class="pf-grid reveal" style="margin:0 0 28px">
       <article class="pf-card">
-        <span class="pf-niche">Studio Animasi · 6 Kanal Niche</span>
+        <span class="pf-niche">Animation Studio · 6 Niche Channels</span>
         <h3><a href="/vexy/">Vexy</a></h3>
-        <p>Enam kanal niche YouTube dari satu studio animasi 62 gaya visual: Berkas Warga, Mesin Bantu, Meja Pikiran, Anatomi Pasar, Arsip Waktu, dan Pintu Sunyi.</p>
-        <div class="pf-foot"><span>Video pertama tayang</span><a href="/vexy/">Lihat studio &rarr;</a></div>
+        <p>Six niche YouTube channels from one animation studio with 62 visual styles: Berkas Warga, Mesin Bantu, Meja Pikiran, Anatomi Pasar, Arsip Waktu, and Pintu Sunyi.</p>
+        <div class="pf-foot"><span>First videos live</span><a href="/vexy/">View the studio &rarr;</a></div>
       </article>
       <article class="pf-card">
         <img class="pf-logo" src="{{ jaritanganLogo }}" alt="Logo jaritangan.studio">
-        <span class="pf-niche">Kanal Psikologi Uang</span>
+        <span class="pf-niche">Money Psychology Channel</span>
         <h3><a href="/jaritangan-studio/">jaritangan.studio</a></h3>
-        <p>Kanal edukasi psikologi uang format maskot dan tipografi kinetik, diproduksi sebagai kode dan terbuka di GitHub.</p>
-        <div class="pf-foot"><span>@jaritangan.studio</span><a href="/jaritangan-studio/">Lihat kanal &rarr;</a></div>
+        <p>A money psychology education channel in mascot and kinetic typography formats, produced as code and open on GitHub.</p>
+        <div class="pf-foot"><span>@jaritangan.studio</span><a href="/jaritangan-studio/">View the channel &rarr;</a></div>
       </article>
       <article class="pf-card">
-        <span class="pf-niche">Terbuka untuk Dipakai</span>
+        <span class="pf-niche">Open for Anyone to Use</span>
         <h3><a href="/skills/">Skills & Tools</a></h3>
-        <p>Koleksi skills video dan OpenCode serta tools open source yang bisa kamu pasang dan pakai sendiri.</p>
+        <p>A collection of video and OpenCode skills and open-source tools you can install and use yourself.</p>
         <div class="pf-foot"><span>GitHub</span><a href="/skills/">Skills</a><a href="/tools/">Tools &rarr;</a></div>
       </article>
     </div>
@@ -284,7 +284,7 @@
     </div>
 
     <figure class="flow-figure reveal">
-      <img src="{{ radarIllustration }}" alt="Ilustrasi radar data kepemilikan dan jaringan UBO yang dibedah dengan kaca pembesar" width="960" height="540" loading="lazy" decoding="async">
+      <img src="{{ radarIllustration }}" alt="Illustration of an ownership data radar and a UBO network examined under a magnifying glass" width="960" height="540" loading="lazy" decoding="async">
     </figure>
 
     <ul class="telemetry-list reveal">
