@@ -54,19 +54,19 @@
     <!-- Strip statistik: angka terverifikasi dari data portofolio -->
     <div class="stats-strip reveal" aria-label="avenia.my.id in numbers">
       <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="6">0</span></span>
+        <span class="stat-val mono"><span data-count="6">6</span></span>
         <span class="stat-lbl">Vexy Channels Live</span>
       </div>
       <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="62">0</span></span>
+        <span class="stat-val mono"><span data-count="62">62</span></span>
         <span class="stat-lbl">Curated Visual Styles</span>
       </div>
       <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="350">0</span>+</span>
+        <span class="stat-val mono"><span data-count="350">350</span>+</span>
         <span class="stat-lbl">Curated Agent Skills</span>
       </div>
       <div class="stat-cell">
-        <span class="stat-val mono"><span data-count="10">0</span></span>
+        <span class="stat-val mono"><span data-count="10">10</span></span>
         <span class="stat-lbl">Open Tools</span>
       </div>
     </div>
